@@ -29,7 +29,7 @@ Science-based, nutrient-dense meal recipes optimized for bioavailability, food s
 - [Egg and Avocado Toast](./egg_avocado_toast.en.md)
 - [Chicken and Vegetable Soup](./chicken_vegetable_soup.en.md)
 - [Tuna Salad with Mixed Greens](./tuna_salad.en.md)
-- [Vegetable and Bean Chili](./vegetable_bean_chili.en.md)
+- [Vegetable and Bean Chili](./vegetable_bean_chili.md)
 - [Whole Grain Pasta with Vegetables](./whole_grain_pasta.en.md)
 - [Mackerel with Roasted Vegetables](./mackerel_roasted_veggies.en.md)
 - [Lentil and Vegetable Curry](./lentil_curry.en.md)
@@ -61,3 +61,4 @@ Science-based, nutrient-dense meal recipes optimized for bioavailability, food s
 - [Turkey and Vegetable Stir-Fry](./turkey_vegetable_stir_fry.en.md)
 - [Black Bean and Vegetable Soup](./black_bean_vegetable_soup.en.md)
 - [Baked Fish with Vegetables](./baked_fish_vegetables.en.md)
+- [Narcissus Eggs with Leeks and Spinach](./narcissus_eggs.en.md)

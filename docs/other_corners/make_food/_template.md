@@ -1,126 +1,39 @@
-# Meal Name
-
-## Scientific Rationale & Nutrient Synergy
-
-A detailed, evidence-based explanation of:
-- Each ingredient’s nutritional role
-- Key vitamins, minerals, amino acids, and bioactive compounds
-- Why these ingredients were combined
-- How preparation methods influence nutrient availability
-
-### Key Synergies & Bioavailability Mechanisms
-List and explain all known synergies in this meal, such as:
-- Fat-soluble vitamin absorption (A, D, E, K)
-- Vitamin–mineral interactions (e.g., vitamin C and iron)
-- Compounds that enhance or inhibit absorption
-- Protein quality and amino acid complementarity
-
-## Ingredients (Base Recipe)
-
-a list of all the ingredients.
-
-1. ...
-2. ...
-3. ...
-
-## Preparation Method
-
-Step-by-step preparation instructions.
-Include cooking techniques that preserve or enhance nutrients where relevant.
-
-1. ...
-2. ...
-3. ...
-
-## Optional Modifications & Variations
-
-Optional, clearly separated changes that:
-- Improve nutrient density
-- Adjust macronutrient balance
-- Support dietary preferences (e.g., higher protein, lower glycemic load)
-
-* ...
-* ...
-* ...
-
-## Nutritional Values (Estimated — Base Recipe Only)
-
-Approximate nutritional values for the base meal.
-Values should be presented as realistic ranges.
-
-* ...
-* ...
-* ...
-
-(for example:)
-
-* Energy (kcal): ~...
-* Protein: ~... g
-* Carbohydrates: ~... g
-* Dietary Fiber: ~... g
-* Fat: ~... g
-* Key Micronutrients (if relevant): e.g., Iron, Calcium, Magnesium, Vitamin A, Vitamin C
-
+---
+title: "Dish name"
+description: "One plain sentence: what it is and why you would make it."
+tags:
+  - topic:cooking
+  - type:recipe
+  - status:seedling
 ---
 
-# שם המנה
+# Dish name
 
-## רציונל מדעי וסינרגיה תזונתית
+Two or three sentences: what it is, where it comes from, when you would want it.
 
-הסבר מבוסס־מדע הכולל:
-- תפקידו התזונתי של כל מרכיב
-- ויטמינים, מינרלים, חומצות אמינו ורכיבים ביואקטיביים מרכזיים
-- מדוע שולבו המרכיבים יחד
-- השפעת שיטות ההכנה על זמינות הרכיבים התזונתיים
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| number | minutes | time, with soaking | days | Not cooked yet |
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
-פירוט והסבר של סינרגיות ידועות במנה, לדוגמה:
-- ספיגת ויטמינים מסיסי שומן (A, D, E, K)
-- אינטראקציות בין ויטמינים למינרלים (כגון ויטמין C וברזל)
-- חומרים המשפרים או מעכבים ספיגה
-- איכות חלבון והשלמת חומצות אמינו
+**Contains:** common allergens, or "none of the common ones".
 
-## מצרכים (מתכון בסיס)
+## What you need
+Grams first, then cups or spoons. In the order you use them. Mark what is optional. End with the pan or pot, and its size.
 
-רשימת כל המרכיבים במתכון הבסיסי.
+## How to make it
+Numbered steps, one thing at a time. Heat, time, and what to look, smell or listen for.
 
-1. ...
-2. ...
-3. ...
+## Why it works
+One to three short notes. Each explains a step you just did or something surprising, with the source linked on the words it supports.
 
-## אופן ההכנה
+## Make it yours
+Two to four swaps with amounts, and what each one changes.
 
-שלבים מסודרים להכנת המנה.
-יש לציין טכניקות בישול המשפיעות על הערך התזונתי, במידת הצורך.
+## What's in a portion
+Energy, protein, carbohydrate, fibre, fat, salt or sodium. Add another only if this dish is truly rich in it. Say how it was worked out.
 
-1. ...
-2. ...
-3. ...
+## From my kitchen
+Empty until Sean cooks it: "Not cooked yet. Notes will go here."
 
-## התאמות ושינויים אופציונליים
-
-שינויים אופציונליים שניתן לבצע:
-- לשיפור צפיפות תזונתית
-- להתאמת מאקרונוטריאנטים
-- להעדפות תזונתיות שונות
-
-* ...
-* ...
-* ...
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית בטווחים סבירים.
-
-* ...
-* ...
-* ...
-
-(לדוגמא:)
-
-* אנרגיה (קק"ל): ~...
-* חלבון: ~... גרם
-* פחמימות: ~... גרם
-* סיבים תזונתיים: ~... גרם
-* שומן: ~... גרם
-* מיקרונוטריאנטים מרכזיים (במידת הצורך)
+## Sources
+The eight or fewer that a reader would most want to open, each with a few words on what it supports. A link in the text need not be repeated here. Then one honest line on how the page was made, for example: "Drafted with AI, checked against the sources above, not yet cooked by Sean." Change it to fit what really happened.
