@@ -4,6 +4,10 @@
 
 Wannabe Polymath is a personal knowledge base documenting one learner's journey across many disciplines, organized into themed "Corners": the Observatory (reference), the Academy (tutorials, how-to guides, explanations), the Round Table (problem analyses), the Incubator (projects), the Bazaar (researched recommendations), the Hall of Fame (inspiring figures), and Other Corners.
 
+## Topics (one subject across the Corners)
+
+- [Woodworking](https://Sh4peSh1fter.github.io/wannabepolymath/topics/woodworking/)
+
 ## Observatory (reference)
 
 - [Overview](https://Sh4peSh1fter.github.io/wannabepolymath/observatory/)

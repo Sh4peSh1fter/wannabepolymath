@@ -2843,6 +2843,13 @@
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/round_table/transportation/"/>
     </url>
     <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/topics/woodworking/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/topics/woodworking/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/topics/woodworking/"/>
+    </url>
+    <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/404/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -5869,5 +5876,12 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/round_table/transportation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/round_table/transportation/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/topics/woodworking/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/topics/woodworking/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/topics/woodworking/"/>
     </url>
 </urlset>
