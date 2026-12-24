@@ -59,6 +59,14 @@ When creating a new field, copy `docs/observatory/_templates/field_template/` an
 
 For new Corners, `docs/_templates/corner_template/` is the starting point.
 
+### Topic pages and the sketchbook look
+
+`docs/topics/<topic>.en.md` gathers one subject from every Corner on a single page; `topics/woodworking.en.md` is the first one, so mirror it. The Corner pages stay where they are: a topic page links to them and never copies them. Add each topic page to `nav:` under **Topics**, and add new pages on that subject to its lists by hand. If a Corner has nothing on the topic yet, say so on the page.
+
+The front pages (`index.en.md`, `index.he.md`) and topic pages use the `sk-` blocks styled in `docs/assets/stylesheets/sketchbook.css`, which also holds the site's colors (`primary: custom` in `mkdocs.yml`). The drawings in `docs/assets/sketches/` are redrawn from `docs/_assets/home/banners.drawio`. "Let me wander" on the front page picks from the hidden link list in `index.en.md`.
+
+The Hebrew side has its own `nav:` (under the `he` locale of the `i18n` plugin) that lists only pages with a `.he.md` file. Add a page there when its Hebrew version exists.
+
 ### The Academy content-type pattern
 
 The Academy is organized by **content type**, following the **[Diátaxis](https://diataxis.fr/)** framework — each type serves a distinct reader need (learning / doing / understanding) and must stay out of the others' way (blurring the modes is the #1 failure mode). The *reference* quadrant of Diátaxis lives in the Observatory, not the Academy. Six top-level types, one folder each under `docs/academy/`:

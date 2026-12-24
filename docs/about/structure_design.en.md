@@ -74,6 +74,8 @@ As we become more professional in the topics, we write blogs and lessons in the 
 If we stumble upon things we need and should get, we list them in the `Bazaar`.  
 Throught the journey we also meet inspiring people which we put in the `Hall of Fame`.
 
+![Line of Thought](../_assets/home/line_of_thought.png){: .center }
+
 ## Navigation Structure
 
 The navigation structure is effected from the content types and themes, and we have few options to go with:
