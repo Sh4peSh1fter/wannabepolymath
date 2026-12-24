@@ -1,140 +1,85 @@
 ---
 title: "Tofu Stir-Fry with Vegetables"
-description: "Tofu Stir-Fry with Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Crisp cornstarch-coated tofu with broccoli, mushrooms, ginger and a glossy soy sauce."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Tofu Stir-Fry with Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+Most disappointing tofu is wet tofu. This one skips the famous half hour under a stack of cookbooks. A towel and a few spoons of cornstarch do the work.
 
-This plant-based meal combines soy protein with a variety of vegetables to create a nutritionally complete dish. The combination provides complete protein, various vitamins and minerals, and supports optimal nutrient absorption through strategic food pairings and cooking methods.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 50 minutes | 50 minutes | 2 days in the fridge | Not cooked yet |
 
-Tofu (made from soybeans) provides complete plant protein with all essential amino acids, isoflavones (phytoestrogens with potential health benefits), calcium (when made with calcium sulfate), iron (non-heme), and various minerals. The variety of vegetables provides different micronutrients: broccoli contributes vitamin C, vitamin K, and sulforaphane; bell peppers provide vitamin C and carotenoids; carrots contribute beta-carotene; and mushrooms provide B vitamins and selenium.
+**Contains:** soy, wheat (in most soy sauce). Sesame if you add the seeds.
 
-The stir-fry cooking method uses high heat for short duration, which helps preserve heat-sensitive nutrients like vitamin C while making other nutrients more bioavailable. The combination of protein and vegetables creates a balanced meal with good satiety.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 600 g firm tofu (look for a calcium salt on the label), in 2 cm cubes
+- 24 g (3 tablespoons) cornstarch
+- 48 g (3 tablespoons) soy sauce
+- 1 tablespoon rice vinegar, or lemon juice
+- 80 ml (⅓ cup) water
+- 48 g (3½ tablespoons) olive or other cooking oil
+- 200 g mushrooms, sliced
+- 150 g red pepper (1 medium), in strips
+- 400 g broccoli, in small florets
+- 150 g carrots (1 big one), in thin sticks
+- 3 garlic cloves, chopped
+- 15 g (1 heaped tablespoon) grated ginger
+- Optional: 2 spring onions and 1 tablespoon of sesame seeds
 
-- **Complete Plant Protein**: Tofu provides all essential amino acids, making it a complete protein source suitable for plant-based diets.
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (broccoli, bell peppers) enhances absorption of non-heme iron from tofu.
-- **Calcium Bioavailability**: When tofu is made with calcium sulfate, it provides bioavailable calcium. Vitamin D (if present) and adequate protein support calcium absorption.
-- **Isoflavone Benefits**: Soy isoflavones may have various health benefits, though research shows mixed results. The presence of these compounds adds to the nutritional profile.
-- **Antioxidant Synergy**: Various antioxidants from vegetables (vitamin C, sulforaphane, carotenoids) work together to reduce oxidative stress.
-- **Fiber and Gut Health**: The combination of vegetables provides both soluble and insoluble fiber, supporting digestive health.
+A wide non-stick frying pan, and a wok or a second wide pan.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200–250 g firm or extra-firm tofu, pressed and cubed
-2. 200 g broccoli florets
-3. 1 medium bell pepper (any color), sliced
-4. 1 medium carrot, julienned or sliced
-5. 100–150 g mushrooms, sliced
-6. 2–3 cloves garlic, minced
-7. 1 tablespoon fresh ginger, grated
-8. 2–3 tablespoons soy sauce or tamari
-9. 1 tablespoon rice vinegar
-10. 1–2 tablespoons sesame oil or vegetable oil
-11. 1 teaspoon cornstarch (optional, for thickening)
-12. Green onions, sliced, for garnish
+1. **Dry the tofu.** Lay the cubes on a clean towel, put another on top, and press gently with your hands. Leave them there while you chop the vegetables.
+2. **Mix the sauce** in a cup: soy sauce, vinegar, water, and 1 teaspoon of the cornstarch.
+3. **Coat the tofu.** Put the rest of the cornstarch in a bowl and toss the cubes in it, half at a time, until they look lightly dusted.
+4. **Fry it.** Use 2½ tablespoons of the oil and work in two batches, with half of it for each. Heat it in the non-stick pan over medium-high heat. Add the cubes with space between them, and leave them 3 minutes. Turn, and cook 6 to 8 minutes in all, until crisp and gold on most sides. Move them to a plate.
+5. **Mushrooms and pepper.** Heat half a tablespoon of oil in the wok over high heat. Toss them 3 minutes, until the mushrooms shrink. Move them to a second plate, away from the crisp tofu.
+6. **Broccoli and carrots.** Add the last half tablespoon of oil. Toss 1 minute, add 3 tablespoons of water, and cover for 2 minutes, until the broccoli is bright green.
+7. **Garlic and ginger.** Let the water cook off, make a space in the middle, and stir them there for 30 seconds.
+8. **Finish.** Put the mushrooms and pepper back. Stir the sauce again and pour it in. Bubble for 1 minute, until glossy. Fold in the tofu at the very end and serve at once, before the crust goes soft.
+9. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until steaming. The crunch won't survive, but the taste will.
 
-## Preparation Method
+## Why it works
 
-1. Press tofu to remove excess water: wrap in paper towels and place a weight on top for 15–30 minutes. Cut into 1–2 cm cubes.
-2. Heat oil in a large wok or skillet over high heat.
-3. Add tofu cubes and cook for 5–7 minutes, turning occasionally, until golden brown on all sides. Remove and set aside.
-4. In the same pan, add a bit more oil if needed, then add garlic and ginger. Stir for 30 seconds until fragrant.
-5. Add harder vegetables first (broccoli, carrots) and stir-fry for 2–3 minutes.
-6. Add softer vegetables (bell peppers, mushrooms) and continue stir-frying for another 2–3 minutes until vegetables are tender but still crisp.
-7. Return tofu to the pan. Add soy sauce and rice vinegar, stirring to combine.
-8. If using cornstarch for thickening, mix with a small amount of water and add to the pan, stirring until sauce thickens.
-9. Remove from heat, garnish with sliced green onions, and serve immediately over brown rice or quinoa if desired.
+**Starch instead of a brick.** Cornstarch [drinks up much of the water on the outside and turns into a crisp shell in hot oil](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34). Skipping the press keeps the middle soft.
 
-## Optional Modifications & Variations
+**Leave the tofu alone.** In an ordinary pan it [sticks at first, and lets go when that side is ready](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265). Non-stick forgives more, but the crust still needs the quiet time.
 
-* **Enhanced Protein**: Add edamame or additional tofu for more protein content.
-* **Increased Vegetables**: Include snow peas, bok choy, or water chestnuts for additional variety and nutrients.
-* **Spice Variations**: Add chili flakes, sriracha, or Szechuan peppercorns for heat and additional flavor complexity.
-* **Lower Sodium**: Use low-sodium soy sauce or tamari, or reduce soy sauce quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last minute of cooking for additional vitamins and minerals.
+**Read the label.** Tofu set with a calcium salt, such as calcium sulfate, is [a good source of calcium, about 250 mg in half a cup](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). Tofu set with something else may not be.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal (without rice).
+- **Less salt:** use reduced-salt soy sauce. Nearly all the sodium here comes from the soy sauce.
+- **Baked tofu:** in place of step 4, toss the coated cubes with 2½ tablespoons of oil and bake them on a lined tray, in one layer, at 200°C for 25 to 30 minutes, turning once. Less watching, a slightly drier bite.
+- **Hot:** add ½ teaspoon of chili flakes with the garlic.
 
-* Energy (kcal): ~300–400
-* Protein: ~20–25 g
-* Carbohydrates: ~15–20 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~15–20 g
-* Key Micronutrients: Iron (~4–5 mg), Calcium (~200–300 mg, if calcium-set tofu), Vitamin C (~80–100 mg), Vitamin K (~100–150 μg), Folate (~60–80 μg)
+## What's in a portion
 
----
+One of 4 portions, without rice, with all the oil and soy sauce counted:
 
-# טיגון מוקפץ טofו עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 430 kcal | 32 g | 26 g, fibre included | 9 g | 26 g | 740 mg (1.9 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Tofu set with a calcium salt also brings calcium: about 300 mg here, going by the NIH figure below. Brands differ a lot, so go by your label. Added up from USDA figures for each ingredient. Vinegar, spring onions and seeds are left out. Add about 220 kcal for 60 g of dry rice each.
 
-ארוחה צמחית זו משלבת חלבון סויה עם מגוון ירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, ויטמינים ומינרלים שונים ותומך בספיגת רכיבים תזונתיים אופטימלית דרך שילובי מזון אסטרטגיים ושיטות בישול.
+## From my kitchen
 
-טofו (עשוי מפולי סויה) מספק חלבון צמחי מלא עם כל חומצות האמינו החיוניות, איזופלבונים (פיטואסטרוגנים עם יתרונות בריאותיים פוטנציאליים), סידן (כאשר עשוי עם סולפט סידן), ברזל (לא-הים) ומינרלים שונים. מגוון הירקות מספק מיקרונוטריאנטים שונים: ברוקולי תורם ויטמין C, ויטמין K וסולפוראפן; פלפלים מספקים ויטמין C וקרוטנואידים; גזר תורם בטא-קרוטן; ופטריות מספקות ויטמיני B וסלניום.
+Not cooked yet. Notes will go here.
 
-שיטת הבישול טיגון מוקפץ משתמשת בחום גבוה למשך קצר, מה שעוזר לשמר רכיבים תזונתיים רגישי חום כמו ויטמין C תוך הפיכת רכיבים תזונתיים אחרים לזמינים יותר ביולוגית. השילוב של חלבון וירקות יוצר ארוחה מאוזנת עם שובע טוב.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Atlanta Journal-Constitution: Just add starch](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): cornstarch in place of pressing
+- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): why you wait before turning
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון צמחי מלא**: טofו מספק כל חומצות אמינו חיוניות, הופך אותו למקור חלבון מלא מתאים לתזונות צמחיות.
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (ברוקולי, פלפלים) משפר ספיגת ברזל לא-הים מטofו.
-- **זמינות ביולוגית של סידן**: כאשר טofו עשוי עם סולפט סידן, הוא מספק סידן זמין ביולוגית. ויטמין D (אם קיים) וחלבון מספק תומכים בספיגת סידן.
-- **יתרונות איזופלבונים**: איזופלבוני סויה עשויים להיות בעלי יתרונות בריאותיים שונים, אם כי מחקר מראה תוצאות מעורבות. נוכחות תרכובות אלה מוסיפה לפרופיל התזונתי.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות (ויטמין C, סולפוראפן, קרוטנואידים) עובדים יחד להפחתת לחץ חמצוני.
-- **סיבים ובריאות מעי**: השילוב של ירקות מספק גם סיבים מסיסים וגם לא מסיסים, תומך בבריאות מערכת עיכול.
-
-## מצרכים (מתכון בסיס)
-
-1. 200–250 גרם טofו קשיח או קשיח מאוד, לחוץ וחתוך לקוביות
-2. 200 גרם פרחי ברוקולי
-3. 1 פלפל בינוני (כל צבע), חתוך לפרוסות
-4. 1 גזר בינוני, חתוך לג'וליאן או פרוסות
-5. 100–150 גרם פטריות, חתוכות לפרוסות
-6. 2–3 שיני שום, קצוצות
-7. 1 כף ג'ינג'ר טרי, מגורר
-8. 2–3 כפות רוטב סויה או טאמארי
-9. 1 כף חומץ אורז
-10. 1–2 כפות שמן שומשום או שמן ירקות
-11. 1 כפית קורנפלור (אופציונלי, לעיבוי)
-12. בצל ירוק, חתוך לפרוסות, לעיטור
-
-## אופן ההכנה
-
-1. לוחצים טofו להסרת מים עודפים: עוטפים בנייר מגבת ומניחים משקל מעל ל־15–30 דקות. חותכים לקוביות של 1–2 ס"מ.
-2. מחממים שמן בווק גדול או מחבת על אש גבוהה.
-3. מוסיפים קוביות טofו ומבשלים 5–7 דקות, הופכים מדי פעם, עד השחמה זהובה מכל הצדדים. מסירים ומניחים בצד.
-4. באותה מחבת, מוסיפים עוד קצת שמן אם נדרש, אז מוסיפים שום וג'ינג'ר. מערבבים 30 שניות עד ריחניות.
-5. מוסיפים ירקות קשים קודם (ברוקולי, גזר) וטוגנים מוקפצים 2–3 דקות.
-6. מוסיפים ירקות רכים יותר (פלפלים, פטריות) וממשיכים טיגון מוקפץ עוד 2–3 דקות עד שהירקות רכים אך עדיין פריכים.
-7. מחזירים טofו למחבת. מוסיפים רוטב סויה וחומץ אורז, מערבבים לאיחוד.
-8. אם משתמשים בקורנפלור לעיבוי, מערבבים עם כמות קטנה של מים ומוסיפים למחבת, מערבבים עד שהרוטב מתעבה.
-9. מסירים מהאש, מעוטרים בבצל ירוק חתוך ומגישים מיד מעל אורז חום או קינואה אם רצוי.
-
-## התאמות ושינויים אופציונליים
-
-* **חלבון משופר**: הוספת אדממה או טofו נוסף ליותר תכולת חלבון.
-* **ירקות מוגברים**: כלילת אפונה סינית, בוק צ'וי או אגוזי מים למגוון ורכיבים תזונתיים נוספים.
-* **וריאציות תבלינים**: הוספת פתיתי צ'ילי, סריראצ'ה או פלפלי סצ'ואן לחום ומורכבות טעם נוספת.
-* **נתרן נמוך יותר**: שימוש ברוטב סויה דל נתרן או טאמארי, או הפחתת כמות רוטב סויה.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) בדקה האחרונה של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה (ללא אורז).
-
-* אנרגיה (קק"ל): ~300–400
-* חלבון: ~20–25 גרם
-* פחמימות: ~15–20 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~15–20 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), סידן (~200–300 מ"ג, אם טofו מוגדר סידן), ויטמין C (~80–100 מ"ג), ויטמין K (~100–150 מיקרוגרם), פולאט (~60–80 מיקרוגרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

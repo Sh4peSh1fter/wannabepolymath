@@ -1,136 +1,84 @@
 ---
 title: "Lentil and Vegetable Soup"
-description: "Lentil and Vegetable Soup — a nutrient-dense, science-based healthy recipe."
+description: "A tomato and bay lentil soup in the spirit of Greek fakes, with olive oil and vinegar at the end."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Lentil and Vegetable Soup
 
-## Scientific Rationale & Nutrient Synergy
+Greeks call lentil soup *fakes*, said ["fahk-ess"](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393), with a straight face if you can manage it. The word simply means lentils. This is a cousin of it: tomatoes, a bay leaf, and a splash of vinegar in the bowl.
 
-This plant-based soup combines lentils with a variety of vegetables to create a nutrient-dense meal rich in protein, fiber, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 25 minutes | About 1¼ hours, plus 5 hours of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Lentils provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), potassium, and magnesium. Vegetables contribute various micronutrients: carrots provide beta-carotene, celery contributes vitamin K, onions provide quercetin and prebiotic fiber, and tomatoes provide lycopene and vitamin C.
+**Contains:** celery.
 
-The combination creates a balanced meal with good satiety. The vitamin C from vegetables enhances absorption of non-heme iron from lentils.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried brown or green lentils
+- 40 g (3 tablespoons) olive oil: 2 for the pot, 1 for the end
+- 200 g onion (1 large), diced
+- 200 g carrots (2 medium), diced
+- 100 g celery (2 stalks), diced
+- 6 g (1 teaspoon) fine salt
+- 4 garlic cloves, chopped
+- 1 bay leaf
+- 1 teaspoon dried oregano or thyme
+- 400 g (1 can) chopped tomatoes
+- ½ teaspoon black pepper
+- 1 tablespoon red wine vinegar, or lemon juice
+- Optional: a handful of parsley or dill, chopped
 
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (tomatoes, bell peppers) enhances absorption of non-heme iron from lentils. The acidic cooking environment further supports iron bioavailability.
-- **Fiber and Gut Health**: The combination of soluble fiber from lentils and insoluble fiber from vegetables supports digestive health and provides prebiotic substrates.
-- **Beta-Carotene Absorption**: The minimal fat content in the soup can be enhanced with healthy fats to improve beta-carotene absorption from carrots.
-- **Antioxidant Synergy**: Various antioxidants from vegetables work together to reduce oxidative stress.
-- **Protein and Satiety**: The combination of protein from lentils and fiber from both lentils and vegetables promotes satiety and helps regulate appetite.
+A heavy 4-litre pot with a lid.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried brown or green lentils, rinsed
-2. 2 medium carrots, diced
-3. 2 stalks celery, diced
-4. 1 large onion, diced
-5. 2 medium tomatoes, diced
-6. 3–4 cloves garlic, minced
-7. 1.5 liters vegetable stock or water
-8. 2 tablespoons olive oil
-9. 1 bay leaf
-10. Fresh herbs (thyme, parsley, or dill)
-11. Salt and black pepper, to taste
-12. Fresh lemon juice, to taste
+1. **Soak the lentils.** Rinse them, cover with 1 litre of cold water, and leave 5 hours or overnight, in the fridge if it's hot. Raw lentils carry lectins, natural proteins that can make you sick. [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Drain and rinse.
+2. **Soften the vegetables.** Warm 2 tablespoons of the oil over medium heat. Cook the onion, carrots, celery and salt for 10 minutes. Add the garlic and stir 1 minute.
+3. **Boil for 30 minutes.** Add the lentils, bay leaf, oregano and 1.2 litres of fresh water. Bring to a boil and skim the foam. Keep it bubbling, lid ajar, for 30 minutes, until a lentil squashes with no chalk in the middle.
+4. **Now the tomatoes.** Add them and the pepper. Simmer 15 minutes more, until the soup turns brick red and a little thick.
+5. **Fish out the bay leaf.** It never gets soft, and nobody wants it in their throat.
+6. **Finish off the heat.** Stir in the last tablespoon of oil and the vinegar. Taste for salt. Scatter the herbs.
+7. **Put the rest away** in shallow boxes, in the fridge within two hours. [Eat within 48 hours, or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until it steams.
 
-## Preparation Method
+## Why it works
 
-1. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-2. Add garlic, carrots, and celery, continue sautéing for another 5 minutes until vegetables begin to soften.
-3. Add tomatoes and cook for 2–3 minutes until they begin to break down.
-4. Add rinsed lentils, vegetable stock or water, and bay leaf. Bring to a boil.
-5. Reduce heat to low, cover, and simmer for 30–40 minutes until lentils are tender.
-6. Remove bay leaf, season with salt, black pepper, and fresh lemon juice to taste.
-7. Add fresh herbs just before serving.
-8. Serve hot, optionally with whole grain bread for complete protein complementarity.
+**The order matters.** Tomatoes and vinegar are sour, and [acid slows beans down](https://www.saveur.com/article/Techniques/Good-Beans). Lentils are close relatives, so they soften in plain water first.
 
-## Optional Modifications & Variations
+**Oil and vinegar at the end.** In one Greek family's version, [half a cup more olive oil goes in off the heat, and a splash of vinegar in each bowl](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393). The oil carries the smell and the vinegar cuts through all that earthiness. This page uses a tablespoon of each.
 
-* **Enhanced Vegetables**: Add bell peppers, sweet potatoes, or leafy greens for more variety and nutrients.
-* **Higher Protein**: Increase lentil quantity or add additional legumes for more protein.
-* **Spice Variations**: Add turmeric, cumin, or other spices for additional flavor and potential health benefits.
-* **Lower Sodium**: Use low-sodium vegetable stock or water, and reduce salt quantity.
-* **Additional Micronutrients**: Include spinach or kale in the last 5 minutes of cooking for additional vitamins and minerals.
+**Tomatoes like oil too.** Lycopene is what makes them red. In a small study, people ate cooked tomatoes every day. [With olive oil in the pan, the main form of lycopene in their blood rose by 82%. Without it, it hardly changed](https://pubmed.ncbi.nlm.nih.gov/15927929/). Whether that does anything for your health is a separate question.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+- **Sharper:** put the vinegar bottle on the table and let everyone fight it out.
+- **Greens:** add 150 g of chopped kale in step 4.
+- **Salty top:** crumble 25 g of feta on each bowl. It adds about 65 kcal and nearly 300 mg of sodium, and it contains milk.
 
-* Energy (kcal): ~200–250
-* Protein: ~12–15 g
-* Carbohydrates: ~30–35 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~5–7 g
-* Key Micronutrients: Iron (~3–4 mg), Folate (~120–150 μg), Vitamin A (~600–800 μg RAE), Vitamin C (~25–35 mg), Potassium (~400–500 mg)
+## What's in a portion
 
----
+One of 4 portions, without bread, with all the oil and salt counted:
 
-# מרק עדשים וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 370 kcal | 18 g | 55 g, fibre included | 11 g | 11 g | 760 mg (2.0 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient, using dried lentils and canned tomatoes. Herbs, pepper and vinegar are left out.
 
-מרק צמחי זה משלבת עדשים עם מגוון ירקות ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+## From my kitchen
 
-עדשים מספקות חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), אשלגן ומגנזיום. ירקות תורמים מיקרונוטריאנטים שונים: גזר מספק בטא-קרוטן, סלרי תורם ויטמין K, בצלים מספקים קוורצטין וסיבים פריביוטיים, ועגבניות מספקות ליקופן וויטמין C.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מירקות משפר ספיגת ברזל לא-הים מעדשים.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [SBS Food: Why I love fakes](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): the name, the oil and the vinegar
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
+- [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (עגבניות, פלפלים) משפר ספיגת ברזל לא-הים מעדשים. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים מעדשים וסיבים לא מסיסים מירקות תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית במרק יכולה להיות משופרת עם שומנים בריאים לשיפור ספיגת בטא-קרוטן מגזר.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות עובדים יחד להפחתת לחץ חמצוני.
-- **חלבון ושובע**: השילוב של חלבון מעדשים וסיבים גם מעדשים וגם מירקות מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) עדשים חומות או ירוקות יבשות, שטופות
-2. 2 גזרים בינוניים, חתוכים לקוביות
-3. 2 גבעולי סלרי, חתוכים לקוביות
-4. 1 בצל גדול, חתוך לקוביות
-5. 2 עגבניות בינוניות, חתוכות לקוביות
-6. 3–4 שיני שום, קצוצות
-7. 1.5 ליטר ציר ירקות או מים
-8. 2 כפות שמן זית
-9. 1 עלה דפנה
-10. עשבי תיבול טריים (טימין, פטרוזיליה או שמיר)
-11. מלח ופלפל שחור, לפי הטעם
-12. מיץ לימון טרי, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-2. מוסיפים שום, גזר וסלרי, ממשיכים לטגן עוד 5 דקות עד שהירקות מתחילים להתרכך.
-3. מוסיפים עגבניות ומבשלים 2–3 דקות עד שהן מתחילות להתפרק.
-4. מוסיפים עדשים שטופות, ציר ירקות או מים, ועלה דפנה. מביאים לרתיחה.
-5. מנמיכים לאש נמוכה, מכסים ומבשלים 30–40 דקות עד שהעדשים רכות.
-6. מסירים עלה דפנה, מתבלים במלח, פלפל שחור ומיץ לימון טרי לפי הטעם.
-7. מוסיפים עשבי תיבול טריים ממש לפני ההגשה.
-8. מגישים חם, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת פלפלים, בטטות או ירקות עלים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות עדשים או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת כורכום, כמון או תבלינים אחרים לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **נתרן נמוך יותר**: שימוש בציר ירקות דל נתרן או מים, והפחתת כמות מלח.
-* **מיקרונוטריאנטים נוספים**: כלילת תרד או קייל ב־5 הדקות האחרונות של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~200–250
-* חלבון: ~12–15 גרם
-* פחמימות: ~30–35 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~5–7 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~3–4 מ"ג), פולאט (~120–150 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין C (~25–35 מ"ג), אשלגן (~400–500 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

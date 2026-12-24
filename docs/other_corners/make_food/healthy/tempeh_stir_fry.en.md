@@ -1,136 +1,84 @@
 ---
 title: "Tempeh and Vegetable Stir-Fry"
-description: "Tempeh and Vegetable Stir-Fry — a nutrient-dense, science-based healthy recipe."
+description: "Nutty golden tempeh with broccoli, peppers, ginger and soy, fast once the tempeh has had its bath."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Tempeh and Vegetable Stir-Fry
 
-## Scientific Rationale & Nutrient Synergy
+Tempeh is whole soybeans pressed into a cake and held together by a friendly mould. It comes from Java, where it was [first written about in the 1600s](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q). It's firmer and nuttier than tofu, and some people find it bitter. There's a simple fix for that.
 
-This plant-based meal combines fermented soy protein with vegetables to create a nutritionally complete dish. The combination provides complete protein, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 40 minutes | 45 minutes | 2 days in the fridge | Not cooked yet |
 
-Tempeh (fermented soybeans) provides complete plant protein with all essential amino acids, probiotics from fermentation, isoflavones, fiber, and various minerals. Fermentation improves digestibility and may enhance nutrient bioavailability. Vegetables provide various micronutrients: broccoli contributes vitamin C and sulforaphane, bell peppers provide vitamin C and carotenoids, and mushrooms provide B vitamins and selenium.
+**Contains:** soy, wheat (in most soy sauce). Sesame if you add the seeds.
 
-The combination creates a balanced meal with good satiety. The fermentation process in tempeh may enhance mineral absorption and provides beneficial probiotics.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 400 g tempeh, in 2 cm cubes or thin strips
+- 40 g (3 tablespoons) olive or other cooking oil
+- 400 g broccoli, in small florets
+- 150 g carrots (1 big one), in thin sticks
+- 200 g mushrooms, sliced
+- 150 g red pepper (1 medium), in strips
+- 3 garlic cloves, chopped
+- 15 g (1 heaped tablespoon) grated ginger
+- 48 g (3 tablespoons) soy sauce
+- 1 tablespoon rice vinegar, or lemon juice
+- 2 tablespoons water
+- Optional: 2 spring onions and 1 tablespoon of sesame seeds
 
-- **Complete Plant Protein**: Tempeh provides all essential amino acids, making it a complete protein source suitable for plant-based diets.
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (broccoli, bell peppers) enhances absorption of non-heme iron from tempeh.
-- **Probiotic Benefits**: The fermentation process in tempeh provides beneficial bacteria that support gut health and may enhance nutrient absorption.
-- **Fiber and Gut Health**: The combination of fiber from tempeh and vegetables supports digestive health.
-- **Antioxidant Synergy**: Various antioxidants from vegetables (vitamin C, sulforaphane, carotenoids) work together to reduce oxidative stress.
+A small pot, and a wok or your widest frying pan. Everything chopped before the heat goes on.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200–250 g tempeh, cut into cubes or strips
-2. 200 g broccoli florets
-3. 1 bell pepper (any color), sliced
-4. 100–150 g mushrooms, sliced
-5. 1 medium carrot, julienned
-6. 2–3 cloves garlic, minced
-7. 1 tablespoon fresh ginger, grated
-8. 2–3 tablespoons soy sauce or tamari
-9. 1 tablespoon rice vinegar
-10. 1–2 tablespoons sesame oil or vegetable oil
-11. Optional: green onions, sesame seeds
+1. **Simmer the tempeh** in water to cover for 10 minutes. Drain it, then pat it very dry with a towel. Wet tempeh spits and won't brown.
+2. **Mix the sauce** in a cup: soy sauce, vinegar and water.
+3. **Brown the tempeh.** Heat 2 tablespoons of the oil over medium-high heat. Spread the pieces in one layer and leave them 3 minutes, then turn. Give them 6 to 8 minutes in all, until golden on most sides. If they don't fit in one layer, do it in two batches, with half of this oil for each. Move it to a plate.
+4. **Mushrooms and pepper.** Turn the heat to high and add half of the last tablespoon of oil. Toss them 3 minutes, until the mushrooms shrink. Move them to the plate.
+5. **Broccoli and carrots.** Add the last of the oil. Toss 1 minute, add 3 tablespoons of water, and cover for 2 minutes, until the broccoli is bright green.
+6. **Garlic and ginger.** Let the water cook off, make a space in the middle, and stir them there for 30 seconds.
+7. **Finish.** Everything goes back in. Pour in the sauce and toss 1 minute, until it's mostly soaked up. Top with spring onions and seeds.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until steaming.
 
-## Preparation Method
+## Why it works
 
-1. Cut tempeh into cubes or strips (approximately 2 cm pieces).
-2. Heat oil in a large wok or skillet over medium-high heat.
-3. Add tempeh and cook for 5–7 minutes, turning occasionally, until golden brown on all sides. Remove and set aside.
-4. In the same pan, add a bit more oil if needed, then add garlic and ginger. Stir for 30 seconds until fragrant.
-5. Add harder vegetables first (broccoli, carrots) and stir-fry for 2–3 minutes.
-6. Add softer vegetables (bell peppers, mushrooms) and continue stir-frying for another 2–3 minutes until vegetables are tender but still crisp.
-7. Return tempeh to the pan. Add soy sauce and rice vinegar, stirring to combine.
-8. Cook for another minute until everything is well combined and heated through.
-9. Remove from heat, optionally garnish with green onions and sesame seeds, and serve immediately over brown rice or quinoa if desired.
+**The bath.** [A short simmer softens tempeh's bitter taste](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh). Ten minutes also warms the middle, so in the pan you only have to think about the crust.
 
-## Optional Modifications & Variations
+**A fermented food, but not a vitamin B12 food.** You may read that tempeh is a vegan source of B12. The US National Institutes of Health lists it at [0.1 microgram for half a cup, 3% of a day's worth](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/). If you eat vegan, look to [fortified food](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/) or a supplement.
 
-* **Enhanced Vegetables**: Add snow peas, bok choy, or water chestnuts for additional variety and nutrients.
-* **Higher Protein**: Increase tempeh quantity or add additional protein sources.
-* **Spice Variations**: Add chili flakes, sriracha, or Szechuan peppercorns for heat and additional flavor complexity.
-* **Lower Sodium**: Use low-sodium soy sauce or tamari, or reduce soy sauce quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last minute of cooking for additional vitamins and minerals.
+**Small groups in a hot pan.** Grace Young, who writes books about the wok, warns that [crowding takes down the heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat). That's why the vegetables go in by turns.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal (without rice).
+- **Less salt:** use reduced-salt soy sauce. Nearly all the sodium here comes from the soy sauce.
+- **Without wheat:** use tamari marked gluten-free, and check the tempeh too, since some kinds are made with grains.
+- **Sticky and sweet:** stir 1 tablespoon of honey or date syrup into the sauce. It adds about 15 kcal each.
 
-* Energy (kcal): ~350–450
-* Protein: ~25–30 g
-* Carbohydrates: ~20–25 g
-* Dietary Fiber: ~8–10 g
-* Fat: ~15–20 g
-* Key Micronutrients: Iron (~4–5 mg), Calcium (~100–150 mg), Vitamin C (~80–100 mg), Magnesium (~100–120 mg), Folate (~60–80 μg)
+## What's in a portion
 
----
+One of 4 portions, without rice, with all the oil and soy sauce counted:
 
-# טיגון מוקפץ טמפה עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 360 kcal | 27 g | 24 g, fibre included | 5 g | 22 g | 730 mg (1.9 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+The fibre is really higher, because USDA gives no fibre figure for tempeh and we left it at zero. Added up from USDA figures for each ingredient. Vinegar, spring onions and sesame seeds are left out. Add about 220 kcal for 60 g of dry rice each.
 
-ארוחה צמחית זו משלבת חלבון סויה מותסס עם ירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-טמפה (פולי סויה מותססים) מספק חלבון צמחי מלא עם כל חומצות האמינו החיוניות, פרוביוטיקה מהתססה, איזופלבונים, סיבים ומינרלים שונים. התססה משפרת עיכול ועשויה לשפר זמינות ביולוגית של רכיבים תזונתיים. ירקות מספקים מיקרונוטריאנטים שונים: ברוקולי תורם ויטמין C וסולפוראפן, פלפלים מספקים ויטמין C וקרוטנואידים, ופטריות מספקות ויטמיני B וסלניום.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. תהליך התססה בטמפה עשוי לשפר ספיגת מינרלים ומספק חיידקים מועילים.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Google Arts & Culture: 400 years of tempeh](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): its first mention, in Java
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+- [NIH: Vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/): the table with tempeh in it
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון צמחי מלא**: טמפה מספק כל חומצות אמינו חיוניות, הופך אותו למקור חלבון מלא מתאים לתזונות צמחיות.
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (ברוקולי, פלפלים) משפר ספיגת ברזל לא-הים מטמפה.
-- **יתרונות פרוביוטיים**: תהליך התססה בטמפה מספק חיידקים מועילים התומכים בבריאות מעי ועשויים לשפר ספיגת רכיבים תזונתיים.
-- **סיבים ובריאות מעי**: השילוב של סיבים מטמפה וירקות תומך בבריאות מערכת עיכול.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות (ויטמין C, סולפוראפן, קרוטנואידים) עובדים יחד להפחתת לחץ חמצוני.
-
-## מצרכים (מתכון בסיס)
-
-1. 200–250 גרם טמפה, חתוך לקוביות או רצועות
-2. 200 גרם פרחי ברוקולי
-3. 1 פלפל (כל צבע), חתוך לפרוסות
-4. 100–150 גרם פטריות, חתוכות לפרוסות
-5. 1 גזר בינוני, חתוך לג'וליאן
-6. 2–3 שיני שום, קצוצות
-7. 1 כף ג'ינג'ר טרי, מגורר
-8. 2–3 כפות רוטב סויה או טאמארי
-9. 1 כף חומץ אורז
-10. 1–2 כפות שמן שומשום או שמן ירקות
-11. אופציונלי: בצל ירוק, זרעי שומשום
-
-## אופן ההכנה
-
-1. חותכים טמפה לקוביות או רצועות (כ־2 ס"מ).
-2. מחממים שמן בווק גדול או מחבת על אש בינונית-גבוהה.
-3. מוסיפים טמפה ומבשלים 5–7 דקות, הופכים מדי פעם, עד השחמה זהובה מכל הצדדים. מסירים ומניחים בצד.
-4. באותה מחבת, מוסיפים עוד קצת שמן אם נדרש, אז מוסיפים שום וג'ינג'ר. מערבבים 30 שניות עד ריחניות.
-5. מוסיפים ירקות קשים קודם (ברוקולי, גזר) וטוגנים מוקפצים 2–3 דקות.
-6. מוסיפים ירקות רכים יותר (פלפלים, פטריות) וממשיכים טיגון מוקפץ עוד 2–3 דקות עד שהירקות רכים אך עדיין פריכים.
-7. מחזירים טמפה למחבת. מוסיפים רוטב סויה וחומץ אורז, מערבבים לאיחוד.
-8. מבשלים עוד דקה אחת עד שהכול מתחבר היטב ומחומם.
-9. מסירים מהאש, אופציונלית מעוטרים בבצל ירוק וזרעי שומשום, ומגישים מיד מעל אורז חום או קינואה אם רצוי.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת אפונה סינית, בוק צ'וי או אגוזי מים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות טמפה או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פתיתי צ'ילי, סריראצ'ה או פלפלי סצ'ואן לחום ומורכבות טעם נוספת.
-* **נתרן נמוך יותר**: שימוש ברוטב סויה דל נתרן או טאמארי, או הפחתת כמות רוטב סויה.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) בדקה האחרונה של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה (ללא אורז).
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~25–30 גרם
-* פחמימות: ~20–25 גרם
-* סיבים תזונתיים: ~8–10 גרם
-* שומן: ~15–20 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), סידן (~100–150 מ"ג), ויטמין C (~80–100 מ"ג), מגנזיום (~100–120 מ"ג), פולאט (~60–80 מיקרוגרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

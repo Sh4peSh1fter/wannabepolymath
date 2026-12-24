@@ -1,144 +1,87 @@
 ---
 title: "Lentil and Spinach Curry"
-description: "Lentil and Spinach Curry — a nutrient-dense, science-based healthy recipe."
+description: "A light, very green lentil curry with a whole heap of spinach, a little coconut milk and lemon at the end."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Lentil and Spinach Curry
 
-## Scientific Rationale & Nutrient Synergy
+Four hundred grams of spinach looks like a mistake until it hits the pot. Two minutes later it's a few green ribbons. This curry has half the coconut milk of [its creamier sister](./lentil_curry.md), so the lemon and the greens do the talking.
 
-This plant-based curry combines lentils with dark leafy greens and spices to create a nutrient-dense meal rich in protein, fiber, iron, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 40 minutes | About 1 hour, plus 5 hours of soaking | 2 days in the fridge | Not cooked yet |
 
-Lentils provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), potassium, and magnesium. Spinach contributes iron, vitamin K, folate, vitamin A (as beta-carotene), vitamin C, and various antioxidants including lutein and zeaxanthin.
+**Contains:** none of the common ones.
 
-Spices (turmeric, cumin, coriander) provide bioactive compounds including curcumin. The combination of vitamin C from spinach with non-heme iron from lentils significantly improves iron absorption.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried brown or green lentils
+- 20 g (1½ tablespoons) olive or coconut oil
+- 200 g onion (1 large), diced
+- 6 g (1 teaspoon) fine salt
+- 4 garlic cloves, chopped
+- 15 g (1 heaped tablespoon) grated ginger
+- 1 teaspoon ground cumin
+- 1 teaspoon ground coriander
+- 1 teaspoon ground turmeric
+- ½ teaspoon black pepper
+- 250 g tomatoes (2 medium), diced
+- 100 ml (a quarter of a can) full-fat coconut milk
+- 400 g fresh spinach, washed and roughly chopped
+- 1 lemon
 
-- **Iron Absorption Enhancement**: Vitamin C from spinach enhances absorption of non-heme iron from lentils. The acidic cooking environment further supports iron bioavailability.
-- **Curcumin Bioavailability**: Black pepper (piperine) enhances curcumin absorption from turmeric, making anti-inflammatory benefits more accessible.
-- **Protein Complementarity**: When served with whole grains (rice, quinoa), lentils and grains complement each other's amino acid profiles, creating a more complete protein source.
-- **Fiber and Gut Health**: The combination of soluble fiber from lentils and insoluble fiber from spinach supports digestive health and provides prebiotic substrates.
-- **Antioxidant Synergy**: Various antioxidants from spinach (vitamin C, lutein, zeaxanthin, quercetin) work together to reduce oxidative stress.
+A heavy 5-litre pot with a lid, a 3-litre pot for the lentils, and a sieve.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried brown or green lentils, rinsed
-2. 200 g fresh spinach, roughly chopped
-3. 1 large onion, diced
-4. 3–4 cloves garlic, minced
-5. 1 tablespoon fresh ginger, grated
-6. 2 medium tomatoes, diced
-7. 200 ml coconut milk (light or full-fat)
-8. 1 teaspoon ground turmeric
-9. 1 teaspoon ground cumin
-10. 1 teaspoon ground coriander
-11. ½ teaspoon ground black pepper
-12. 1–2 tablespoons coconut oil or olive oil
-13. Salt, to taste
-14. Fresh cilantro, for garnish
+1. **Soak the lentils.** Rinse them, cover with 1 litre of cold water, and leave 5 hours or overnight, in the fridge if it's hot. Raw lentils carry lectins, natural proteins that can make you sick. [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf).
+2. **Boil them for 30 minutes.** Drain, rinse, and put them in the smaller pot with 1.5 litres of fresh water. Keep it bubbling. They are ready when one squashes easily, with no chalk in the middle. Keep 250 ml of the water and drain the rest.
+3. **Build the base while they boil.** Warm the oil in the big pot over medium heat. Cook the onion and salt for 8 to 10 minutes, until golden at the edges.
+4. **Wake up the spices.** Stir in the garlic and ginger for 1 minute, then the cumin, coriander, turmeric and pepper for 30 seconds.
+5. **Cook down the tomatoes** for 6 to 8 minutes, until they fall apart.
+6. **Bring it together.** Add the lentils, the coconut milk and the 250 ml of cooking water. Bubble gently for 8 minutes. It should look a little too wet, because the lentils keep drinking.
+7. **Add the spinach in five or six big handfuls**, waiting for each to sink before the next. Stir 2 minutes after the last one, until it's all wilted and still bright. Turn off the heat.
+8. **Lemon at the table.** Squeeze a quarter over each bowl. Taste for salt.
+9. **Put the rest away** in shallow boxes, in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until it steams.
 
-## Preparation Method
+## Why it works
 
-1. Rinse lentils thoroughly under cold water.
-2. Heat oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic and ginger, stir for 1 minute until fragrant.
-4. Add turmeric, cumin, coriander, and black pepper. Stir for 30 seconds to release flavors and enhance curcumin bioavailability.
-5. Add tomatoes and cook for 2–3 minutes until they begin to break down.
-6. Add lentils and coconut milk, plus enough water to cover (approximately 500 ml).
-7. Bring to a boil, then reduce heat to low, cover, and simmer for 25–30 minutes until lentils are tender.
-8. Add spinach in the last 5 minutes of cooking to preserve vitamin C and other heat-sensitive nutrients.
-9. Season with salt to taste.
-10. Serve hot, garnished with fresh cilantro, optionally with brown rice or quinoa for complete protein complementarity.
+**The lemon has a job.** The iron in lentils and spinach is [the kind the body finds harder to take up](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). [Vitamin C helps with that, and long cooking destroys some of it](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). So it goes on last, off the heat.
 
-## Optional Modifications & Variations
+**Don't count on it for calcium.** Spinach holds plenty of calcium but hardly lets go of it: [the body takes up about 5% of it, against 27% from milk](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). Eat it because it's good, and look for calcium somewhere else, like kale or yogurt.
 
-* **Enhanced Vegetables**: Add bell peppers, carrots, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Serve with quinoa or add additional legumes for more protein.
-* **Spice Variations**: Add garam masala, cardamom, or chili powder for additional flavor complexity.
-* **Lower Fat**: Use light coconut milk or reduce coconut milk quantity.
-* **Additional Micronutrients**: Include other leafy greens (kale, Swiss chard) for additional vitamins and minerals.
+**Spinach goes in last** because it needs only heat, not time. Give it ten minutes and you have khaki.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4 servings).
+- **Frozen spinach:** use 300 g, weighed frozen, then thawed and squeezed. Add it in step 7 and cook 4 minutes.
+- **Kale instead:** use 250 g, stems out, sliced thin. Add it in step 6 with 100 ml more water.
+- **No coconut:** leave it out, and keep 350 ml of the lentil water in step 2 to use in step 6. Stir in 60 g of plain yogurt off the heat, and then it contains milk.
 
-* Energy (kcal): ~250–300
-* Protein: ~15–18 g
-* Carbohydrates: ~35–40 g
-* Dietary Fiber: ~12–15 g
-* Fat: ~8–10 g
-* Key Micronutrients: Iron (~5–6 mg), Folate (~200–250 μg), Vitamin K (~200–300 μg), Vitamin A (~800–1000 μg RAE), Vitamin C (~40–50 mg)
+## What's in a portion
 
----
+One of 4 portions, without rice, with all the oil and salt counted:
 
-# קארי עדשים ותרד
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 380 kcal | 20 g | 54 g, fibre included | 11 g | 12 g | 670 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+It also has about 9 mg of iron, though the lentil water takes some of it down the sink. Added up from USDA figures for each ingredient, using dried lentils. Black pepper and lemon are left out.
 
-קארי צמחי זה משלבת עדשים עם ירקות עלים כהים ותבלינים ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים, ברזל ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+## From my kitchen
 
-עדשים מספקות חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), אשלגן ומגנזיום. תרד תורם ברזל, ויטמין K, פולאט, ויטמין A (כבטא-קרוטן), ויטמין C ונוגדי חמצון שונים כולל לוטאין וזאקסנטין.
+Not cooked yet. Notes will go here.
 
-תבלינים (כורכום, כמון, כוסברה) מספקים תרכובות ביואקטיביות כולל כורכומין. השילוב של ויטמין C מתרד עם ברזל לא-הים מעדשים משפר משמעותית ספיגת ברזל.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): spinach against milk
+- [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/): iron from plants
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what it does for iron, and what heat does to it
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **שיפור ספיגת ברזל**: ויטמין C מתרד משפר ספיגת ברזל לא-הים מעדשים. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **זמינות ביולוגית של כורכומין**: פלפל שחור (פיפרין) משפר ספיגת כורכומין מכורכום, הופך יתרונות אנטי-דלקתיים לזמינים יותר.
-- **השלמת חלבון**: כאשר מוגש עם דגנים מלאים (אורז, קינואה), עדשים ודגנים משלימים זה את זה בפרופילי חומצות אמינו, יוצרים מקור חלבון מלא יותר.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים מעדשים וסיבים לא מסיסים מתרד תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מתרד (ויטמין C, לוטאין, זאקסנטין, קוורצטין) עובדים יחד להפחתת לחץ חמצוני.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) עדשים חומות או ירוקות יבשות, שטופות
-2. 200 גרם תרד טרי, חתוך גס
-3. 1 בצל גדול, חתוך לקוביות
-4. 3–4 שיני שום, קצוצות
-5. 1 כף ג'ינג'ר טרי, מגורר
-6. 2 עגבניות בינוניות, חתוכות לקוביות
-7. 200 מ"ל חלב קוקוס (דל שומן או מלא)
-8. 1 כפית כורכום טחון
-9. 1 כפית כמון טחון
-10. 1 כפית כוסברה טחונה
-11. ½ כפית פלפל שחור טחון
-12. 1–2 כפות שמן קוקוס או שמן זית
-13. מלח, לפי הטעם
-14. כוסברה טרייה, לעיטור
-
-## אופן ההכנה
-
-1. שוטפים עדשים היטב תחת מים קרים.
-2. מחממים שמן בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום וג'ינג'ר, מערבבים דקה אחת עד ריחניות.
-4. מוסיפים כורכום, כמון, כוסברה ופלפל שחור. מערבבים 30 שניות לשחרור טעמים ושיפור זמינות ביולוגית של כורכומין.
-5. מוסיפים עגבניות ומבשלים 2–3 דקות עד שהן מתחילות להתפרק.
-6. מוסיפים עדשים וחלב קוקוס, פלוס מספיק מים לכיסוי (כ־500 מ"ל).
-7. מביאים לרתיחה, מנמיכים לאש נמוכה, מכסים ומבשלים 25–30 דקות עד שהעדשים רכות.
-8. מוסיפים תרד ב־5 הדקות האחרונות של הבישול כדי לשמר ויטמין C ורכיבים תזונתיים רגישי חום אחרים.
-9. מתבלים במלח לפי הטעם.
-10. מגישים חם, מעוטרים בכוסברה טרייה, אופציונלית עם אורז חום או קינואה להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת פלפלים, גזר או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגשה עם קינואה או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת גאראם מסאלה, הל או אבקת צ'ילי למורכבות טעם נוספת.
-* **שומן נמוך יותר**: שימוש בחלב קוקוס דל שומן או הפחתת כמות חלב קוקוס.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים אחרים (קייל, מנגולד) לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4 מנות).
-
-* אנרגיה (קק"ל): ~250–300
-* חלבון: ~15–18 גרם
-* פחמימות: ~35–40 גרם
-* סיבים תזונתיים: ~12–15 גרם
-* שומן: ~8–10 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~5–6 מ"ג), פולאט (~200–250 מיקרוגרם), ויטמין K (~200–300 מיקרוגרם), ויטמין A (~800–1000 מיקרוגרם RAE), ויטמין C (~40–50 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

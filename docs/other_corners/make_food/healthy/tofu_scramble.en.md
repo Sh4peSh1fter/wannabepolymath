@@ -1,134 +1,82 @@
 ---
 title: "Tofu Scramble with Vegetables"
-description: "Tofu Scramble with Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "A golden vegan scramble with peppers, mushrooms and spinach, ready in 35 minutes."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Tofu Scramble with Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+It looks like scrambled eggs, and that's where the trouble starts. Think of it as its own thing: soft, savoury, a little nutty, and very happy on toast. Turmeric does the acting.
 
-This plant-based breakfast combines soy protein with vegetables to create a nutrient-dense meal. The combination provides complete protein, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 2 | 35 minutes | 35 minutes | 2 days in the fridge | Not cooked yet |
 
-Tofu provides complete plant protein with all essential amino acids, isoflavones, calcium (when made with calcium sulfate), iron (non-heme), and various minerals. Vegetables provide various micronutrients: bell peppers contribute vitamin C and carotenoids, spinach provides iron and vitamin K, mushrooms provide B vitamins and selenium, and onions provide quercetin and prebiotic fiber.
+**Contains:** soy.
 
-The combination creates a balanced meal with good satiety. The vitamin C from vegetables enhances absorption of non-heme iron from tofu.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 400 g firm tofu (look for a calcium salt on the label, see below)
+- 27 g (2 tablespoons) olive oil
+- 100 g onion (1 small), diced
+- 150 g mushrooms, sliced
+- 150 g red pepper (1 medium), diced
+- 3 g (½ teaspoon) fine salt
+- 2 garlic cloves, chopped
+- ½ teaspoon ground turmeric
+- ½ teaspoon black pepper
+- 100 g fresh spinach, washed and roughly chopped
+- Optional: 1 tablespoon nutritional yeast
+- Optional: a pinch of black salt (kala namak), for the egg smell
 
-- **Complete Plant Protein**: Tofu provides all essential amino acids, making it a complete protein source suitable for plant-based diets.
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (bell peppers, spinach) enhances absorption of non-heme iron from tofu.
-- **Calcium Bioavailability**: When tofu is made with calcium sulfate, it provides bioavailable calcium. Adequate protein supports calcium absorption.
-- **Fiber and Gut Health**: Vegetables provide fiber that supports digestive health.
-- **Antioxidant Synergy**: Various antioxidants from vegetables work together to reduce oxidative stress.
+A wide frying pan, non-stick if you have one.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200–250 g firm or extra-firm tofu, pressed and crumbled
-2. 1 bell pepper (any color), diced
-3. 100 g fresh spinach, roughly chopped
-4. 100 g mushrooms, sliced
-5. 1 small onion, diced
-6. 2–3 cloves garlic, minced
-7. 1–2 tablespoons olive oil or coconut oil
-8. 1 teaspoon turmeric (for color and potential health benefits)
-9. 1 teaspoon nutritional yeast (optional, for flavor)
-10. Salt and black pepper, to taste
+1. **Dry and tear the tofu.** Pour off the water and pat the block dry. Break it with your hands into rough pieces, some as big as a walnut. They get smaller in the pan. No pressing needed.
+2. **Brown the mushrooms.** Heat 1 tablespoon of oil over medium-high heat. Add the mushrooms and leave them 3 minutes, then stir and cook 2 minutes more, until they stop leaking and turn brown.
+3. **Add the onion and pepper** with the salt. Cook 5 minutes, until soft.
+4. **Make room for the tofu.** Push the vegetables to the side and add the last tablespoon of oil. Put the tofu in it, with the garlic, turmeric and black pepper on top. Stir just until everything is yellow.
+5. **Cook 5 to 6 minutes**, turning it over now and then rather than stirring all the time. You want some golden edges and no puddle in the pan.
+6. **Spinach last.** Add it and turn for 1 to 2 minutes, until wilted.
+7. **Finish off the heat** with the nutritional yeast and the black salt, if you use them. Taste for salt.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until steaming.
 
-## Preparation Method
+## Why it works
 
-1. Press tofu to remove excess water: wrap in paper towels and place a weight on top for 15–30 minutes. Crumble into small pieces.
-2. Heat oil in a large skillet over medium heat.
-3. Add onions and sauté for 2–3 minutes until translucent.
-4. Add garlic and mushrooms, cook for another 2–3 minutes until mushrooms begin to release their liquid.
-5. Add bell peppers and cook for 2–3 minutes until slightly softened.
-6. Add crumbled tofu, turmeric, and nutritional yeast (if using). Cook for 5–7 minutes, stirring occasionally, until tofu is heated through and slightly browned.
-7. Add spinach in the last 2 minutes of cooking, stirring until wilted.
-8. Season with salt and black pepper to taste.
-9. Serve immediately, optionally with whole grain toast.
+**The label matters.** Tofu is soy milk that something made set. When that something is a calcium salt, such as calcium sulfate, the tofu is a good source of calcium: [about 250 mg in half a cup](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). Set with something else, it may have little.
 
-## Optional Modifications & Variations
+**The egg trick is sulphur.** Black salt [holds sulphur compounds that smell like egg](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/). Use a little at the end. A lot is overpowering.
 
-* **Enhanced Vegetables**: Add tomatoes, zucchini, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Increase tofu quantity or add additional protein sources.
-* **Spice Variations**: Add cumin, paprika, or chili flakes for additional flavor complexity.
-* **Lower Calorie**: Reduce oil quantity and increase vegetable content.
-* **Additional Micronutrients**: Include other leafy greens or vegetables for additional vitamins and minerals.
+**Leave it alone.** Tofu is mostly water. It browns only where it sits still long enough to dry.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **On toast:** 2 slices of wholewheat bread a person (80 g) add about 200 kcal and 10 g of protein. Then it contains gluten.
+- **As shakshuka's cousin:** use 200 g of chopped tomatoes in place of the spinach, and cook 5 minutes more, until thick.
+- **For four:** double everything and use two pans. One full pan will boil.
 
-* Energy (kcal): ~250–350
-* Protein: ~18–22 g
-* Carbohydrates: ~15–20 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~12–15 g
-* Key Micronutrients: Iron (~4–5 mg), Calcium (~200–300 mg, if calcium-set tofu), Vitamin C (~60–80 mg), Vitamin K (~100–150 μg), Folate (~60–80 μg)
+## What's in a portion
 
----
+One of 2 portions, without toast, with all the oil and salt counted:
 
-# טיגון מוקפץ טofו עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 480 kcal | 40 g | 20 g, fibre included | 9 g | 32 g | 660 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Tofu set with a calcium salt also brings calcium: about 400 mg here, going by the NIH figure below. Brands differ a lot, so go by your label. Added up from USDA figures for each ingredient. Turmeric, pepper, nutritional yeast and black salt are left out.
 
-ארוחת בוקר צמחית זו משלבת חלבון סויה עם ירקות ליצירת ארוחה צפופה תזונתית. השילוב מספק חלבון מלא, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-טofו מספק חלבון צמחי מלא עם כל חומצות האמינו החיוניות, איזופלבונים, סידן (כאשר עשוי עם סולפט סידן), ברזל (לא-הים) ומינרלים שונים. ירקות מספקים מיקרונוטריאנטים שונים: פלפלים תורמים ויטמין C וקרוטנואידים, תרד מספק ברזל וויטמין K, פטריות מספקות ויטמיני B וסלניום, ובצלים מספקים קוורצטין וסיבים פריביוטיים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מירקות משפר ספיגת ברזל לא-הים מטofו.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
+- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): the colour and the egg smell
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון צמחי מלא**: טofו מספק כל חומצות אמינו חיוניות, הופך אותו למקור חלבון מלא מתאים לתזונות צמחיות.
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (פלפלים, תרד) משפר ספיגת ברזל לא-הים מטofו.
-- **זמינות ביולוגית של סידן**: כאשר טofו עשוי עם סולפט סידן, הוא מספק סידן זמין ביולוגית. חלבון מספק תומך בספיגת סידן.
-- **סיבים ובריאות מעי**: ירקות מספקים סיבים התומכים בבריאות מערכת עיכול.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות עובדים יחד להפחתת לחץ חמצוני.
-
-## מצרכים (מתכון בסיס)
-
-1. 200–250 גרם טofו קשיח או קשיח מאוד, לחוץ ומפורר
-2. 1 פלפל (כל צבע), חתוך לקוביות
-3. 100 גרם תרד טרי, חתוך גס
-4. 100 גרם פטריות, חתוכות לפרוסות
-5. 1 בצל קטן, חתוך לקוביות
-6. 2–3 שיני שום, קצוצות
-7. 1–2 כפות שמן זית או שמן קוקוס
-8. 1 כפית כורכום (לצבע ויתרונות בריאותיים פוטנציאליים)
-9. 1 כפית שמרים תזונתיים (אופציונלי, לטעם)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. לוחצים טofו להסרת מים עודפים: עוטפים בנייר מגבת ומניחים משקל מעל ל־15–30 דקות. מפוררים לחתיכות קטנות.
-2. מחממים שמן במחבת גדולה על אש בינונית.
-3. מוסיפים בצלים ומטגנים 2–3 דקות עד שקיפות.
-4. מוסיפים שום ופטריות, מבשלים עוד 2–3 דקות עד שהפטריות מתחילות לשחרר את הנוזל שלהן.
-5. מוסיפים פלפלים ומבשלים 2–3 דקות עד התרככות קלה.
-6. מוסיפים טofו מפורר, כורכום ושמרים תזונתיים (אם משתמשים). מבשלים 5–7 דקות, מערבבים מדי פעם, עד שהטofו מחומם וצריבה קלה.
-7. מוסיפים תרד ב־2 הדקות האחרונות של הבישול, מערבבים עד התרככות.
-8. מתבלים במלח ופלפל שחור לפי הטעם.
-9. מגישים מיד, אופציונלית עם טוסט דגנים מלאים.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת עגבניות, קישואים או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות טofו או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת כמון, פפריקה או פתיתי צ'ילי למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים אחרים או ירקות לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~250–350
-* חלבון: ~18–22 גרם
-* פחמימות: ~15–20 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), סידן (~200–300 מ"ג, אם טofו מוגדר סידן), ויטמין C (~60–80 מ"ג), ויטמין K (~100–150 מיקרוגרם), פולאט (~60–80 מיקרוגרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

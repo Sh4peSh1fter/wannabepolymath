@@ -1,134 +1,83 @@
 ---
 title: "Tempeh and Vegetable Bowl"
-description: "Tempeh and Vegetable Bowl — a nutrient-dense, science-based healthy recipe."
+description: "Honey and soy glazed tempeh over brown rice with bright, just-steamed vegetables."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Tempeh and Vegetable Bowl
 
-## Scientific Rationale & Nutrient Synergy
+The calm version of [the tempeh stir-fry](./tempeh_stir_fry.md). The rice cooks by itself, the vegetables steam in five minutes, and only the tempeh asks for your attention, because the glaze goes from sticky to burnt quite suddenly.
 
-This plant-based bowl combines fermented soy protein with whole grains and vegetables to create a nutritionally complete meal. The combination provides complete protein, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 35 minutes | 55 minutes | Tempeh and vegetables 2 days, rice 1 day | Not cooked yet |
 
-Tempeh (fermented soybeans) provides complete plant protein with all essential amino acids, probiotics from fermentation, isoflavones, fiber, and various minerals. Whole grains (such as brown rice or quinoa) contribute complex carbohydrates, B vitamins, and additional protein that complements the tempeh protein. Vegetables provide various micronutrients: broccoli contributes vitamin C and sulforaphane, bell peppers provide vitamin C and carotenoids, and carrots provide beta-carotene.
+**Contains:** soy, wheat (in most soy sauce), sesame.
 
-The combination creates a balanced meal with excellent protein quality. The fermentation process in tempeh may enhance mineral absorption and provides beneficial probiotics.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 240 g (1¼ cups) brown rice
+- 400 g tempeh, in 1 cm slices
+- 48 g (3 tablespoons) soy sauce
+- 21 g (1 tablespoon) honey, or date syrup to keep it vegan
+- 1 tablespoon rice vinegar, or lemon juice
+- 40 g (3 tablespoons) olive oil
+- 3 garlic cloves, chopped
+- 400 g broccoli, in florets
+- 200 g carrots (2 medium), in thin coins
+- 150 g red pepper (1 medium), in thin strips
+- 12 g (4 teaspoons) sesame seeds
+- Optional: 2 spring onions, sliced
 
-- **Complete Plant Protein**: Both tempeh and quinoa (if used) provide complete proteins, ensuring optimal amino acid availability.
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (broccoli, bell peppers) enhances absorption of non-heme iron from tempeh.
-- **Probiotic Benefits**: The fermentation process in tempeh provides beneficial bacteria that support gut health and may enhance nutrient absorption.
-- **Beta-Carotene Absorption**: Healthy fats (from olive oil or avocado) enhance absorption of beta-carotene from carrots.
-- **Fiber and Gut Health**: The combination of fiber from tempeh, whole grains, and vegetables supports digestive health.
+A 2-litre pot for the rice, a wide pot with a lid, and a wide frying pan.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200–250 g tempeh, cut into cubes or strips
-2. 100–150 g (½–¾ cup) uncooked brown rice or quinoa
-3. 200 g broccoli florets
-4. 1 bell pepper (any color), sliced
-5. 1 medium carrot, julienned or sliced
-6. 2–3 tablespoons olive oil or sesame oil
-7. 2–3 cloves garlic, minced
-8. 2 tablespoons soy sauce or tamari
-9. 1 tablespoon rice vinegar
-10. Optional: sesame seeds, green onions
+1. **Start the rice.** Cook it as the packet says, usually 40 to 45 minutes with the lid on.
+2. **Simmer the tempeh** in the wide pot, in water to cover, for 10 minutes. Drain and pat it very dry. Rinse the pot, you need it again.
+3. **Mix the glaze** in a cup: soy sauce, honey, vinegar and 1 tablespoon of water.
+4. **Brown the tempeh.** About 15 minutes before the rice is done, heat 2 tablespoons of the oil over medium-high heat. Cook the slices 3 to 4 minutes a side, until golden. Use two batches if they don't lie flat.
+5. **Steam the vegetables meanwhile.** Bring 1 cm of water to a boil in the wide pot, with a steamer basket if you have one. Add the carrots, cover, and wait 2 minutes. Add the broccoli and cover 3 minutes more, until bright green and just tender. Drain, and toss with the last tablespoon of oil and the raw red pepper.
+6. **Glaze.** Turn the heat under the tempeh to low. Add the garlic and stir 30 seconds. Put all the slices back, pour in the glaze, and turn the heat up to medium. Turn the slices for 3 to 4 minutes, until it bubbles thickly and coats them. Take it off the heat while it still runs a little.
+7. **Build the bowls.** Rice, vegetables, tempeh, then whatever is left in the pan. Sesame seeds and spring onions on top.
+8. **Store the rice apart.** It goes in the fridge [quickly, ideally within an hour, and is eaten within a day. Reheat it only once](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice). The rest gets two hours to cool and [48 to be eaten](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely).
 
-## Preparation Method
+## Why it works
 
-1. Cook brown rice or quinoa according to package instructions until tender. Allow to cool slightly.
-2. Cut tempeh into cubes or strips (approximately 2 cm pieces).
-3. Heat 1 tablespoon oil in a large skillet over medium-high heat.
-4. Add tempeh and cook for 5–7 minutes, turning occasionally, until golden brown on all sides. Remove and set aside.
-5. In the same pan, add remaining oil if needed, then add garlic and stir for 30 seconds.
-6. Add vegetables (broccoli, bell pepper, carrot) and stir-fry for 4–5 minutes until tender but still crisp.
-7. Return tempeh to the pan. Add soy sauce and rice vinegar, stirring to combine.
-8. To assemble bowls: place cooked grains as base, top with tempeh and vegetables.
-9. Optionally garnish with sesame seeds and green onions before serving.
+**The bath before the pan.** [A short simmer softens tempeh's bitter taste](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh), and it warms the middle too.
 
-## Optional Modifications & Variations
+**Honey late.** Honey can burn while the tempeh is still browning. So the browning comes first, and the glaze gets a few minutes at the end.
 
-* **Enhanced Vegetables**: Add additional vegetables such as mushrooms, snow peas, or bok choy for more variety and nutrients.
-* **Higher Protein**: Increase tempeh quantity or add additional protein sources.
-* **Spice Variations**: Add chili flakes, sriracha, or ginger for heat and additional flavor complexity.
-* **Lower Sodium**: Use low-sodium soy sauce or tamari, or reduce soy sauce quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) or avocado for additional vitamins and minerals.
+**A short steam, a little water.** Vitamin C [dissolves in water and is hurt by heat](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Steaming or microwaving may keep more of it than a long boil. The pepper stays raw, which keeps it crunchy too.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Faster:** use 240 g of bulgur or quinoa for the rice. Both are done in about 15 minutes, so simmer the tempeh first and start the grain when you start browning. Bulgur contains gluten.
+- **Peanut sauce:** lift out the tempeh, take the pan off the heat, and stir 2 tablespoons of peanut butter and 3 tablespoons of hot water into what's left. It adds about 50 kcal each, and contains peanuts.
+- **Tofu instead:** use 400 g of firm tofu, skip step 2, and pat it dry.
 
-* Energy (kcal): ~500–600
-* Protein: ~30–35 g
-* Carbohydrates: ~50–60 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~18–22 g
-* Key Micronutrients: Iron (~5–6 mg), Calcium (~150–200 mg), Vitamin C (~80–100 mg), Magnesium (~120–150 mg), Folate (~80–100 μg)
+## What's in a portion
 
----
+One of 4 portions, with the rice and all the oil and soy sauce counted:
 
-# קערת טמפה וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 610 kcal | 30 g | 74 g, fibre included | 7 g | 25 g | 740 mg (1.9 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+The fibre is really higher, because USDA gives no fibre figure for tempeh and we left it at zero. Added up from USDA figures for each ingredient. Vinegar and spring onions are left out.
 
-קערה צמחית זו משלבת חלבון סויה מותסס עם דגנים מלאים וירקות ליצירת ארוחה תזונתית מלאה. השילוב מספק חלבון מלא, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-טמפה (פולי סויה מותססים) מספק חלבון צמחי מלא עם כל חומצות האמינו החיוניות, פרוביוטיקה מהתססה, איזופלבונים, סיבים ומינרלים שונים. דגנים מלאים (כמו אורז חום או קינואה) תורמים פחמימות מורכבות, ויטמיני B וחלבון נוסף המשלים את חלבון הטמפה. ירקות מספקים מיקרונוטריאנטים שונים: ברוקולי תורם ויטמין C וסולפוראפן, פלפלים מספקים ויטמין C וקרוטנואידים, וגזר מספק בטא-קרוטן.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם איכות חלבון מעולה. תהליך התססה בטמפה עשוי לשפר ספיגת מינרלים ומספק חיידקים מועילים.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what heat and water do to it
+- [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): the other leftovers
 
-- **חלבון צמחי מלא**: גם טמפה וגם קינואה (אם משתמשים) מספקים חלבונים מלאים, מוודאים זמינות אופטימלית של חומצות אמינו.
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (ברוקולי, פלפלים) משפר ספיגת ברזל לא-הים מטמפה.
-- **יתרונות פרוביוטיים**: תהליך התססה בטמפה מספק חיידקים מועילים התומכים בבריאות מעי ועשויים לשפר ספיגת רכיבים תזונתיים.
-- **ספיגת בטא-קרוטן**: שומנים בריאים (משמן זית או אבוקדו) משפרים ספיגת בטא-קרוטן מגזר.
-- **סיבים ובריאות מעי**: השילוב של סיבים מטמפה, דגנים מלאים וירקות תומך בבריאות מערכת עיכול.
-
-## מצרכים (מתכון בסיס)
-
-1. 200–250 גרם טמפה, חתוך לקוביות או רצועות
-2. 100–150 גרם (½–¾ כוס) אורז חום או קינואה לא מבושלים
-3. 200 גרם פרחי ברוקולי
-4. 1 פלפל (כל צבע), חתוך לפרוסות
-5. 1 גזר בינוני, חתוך לג'וליאן או פרוסות
-6. 2–3 כפות שמן זית או שמן שומשום
-7. 2–3 שיני שום, קצוצות
-8. 2 כפות רוטב סויה או טאמארי
-9. 1 כף חומץ אורז
-10. אופציונלי: זרעי שומשום, בצל ירוק
-
-## אופן ההכנה
-
-1. מבשלים אורז חום או קינואה לפי הוראות האריזה עד רכות. נותנים להתקרר מעט.
-2. חותכים טמפה לקוביות או רצועות (כ־2 ס"מ).
-3. מחממים 1 כף שמן במחבת גדולה על אש בינונית-גבוהה.
-4. מוסיפים טמפה ומבשלים 5–7 דקות, הופכים מדי פעם, עד השחמה זהובה מכל הצדדים. מסירים ומניחים בצד.
-5. באותה מחבת, מוסיפים שמן נוסף אם נדרש, אז מוסיפים שום ומערבבים 30 שניות.
-6. מוסיפים ירקות (ברוקולי, פלפל, גזר) וטוגנים מוקפצים 4–5 דקות עד רכות אך עדיין פריכים.
-7. מחזירים טמפה למחבת. מוסיפים רוטב סויה וחומץ אורז, מערבבים לאיחוד.
-8. להרכבת קערות: מניחים דגנים מבושלים כבסיס, מניחים מעל טמפה וירקות.
-9. אופציונלית מעוטרים בזרעי שומשום ובצל ירוק לפני ההגשה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו פטריות, אפונה סינית או בוק צ'וי למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות טמפה או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פתיתי צ'ילי, סריראצ'ה או ג'ינג'ר לחום ומורכבות טעם נוספת.
-* **נתרן נמוך יותר**: שימוש ברוטב סויה דל נתרן או טאמארי, או הפחתת כמות רוטב סויה.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) או אבוקדו לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~500–600
-* חלבון: ~30–35 גרם
-* פחמימות: ~50–60 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~18–22 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~5–6 מ"ג), סידן (~150–200 מ"ג), ויטמין C (~80–100 מ"ג), מגנזיום (~120–150 מ"ג), פולאט (~80–100 מיקרוגרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

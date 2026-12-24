@@ -1,136 +1,83 @@
 ---
 title: "Lentil Soup with Spinach and Turmeric"
-description: "Lentil Soup with Spinach and Turmeric — a nutrient-dense, science-based healthy recipe."
+description: "A golden one-pot lentil soup with carrots, turmeric and spinach, sharpened with lemon."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Lentil Soup with Spinach and Turmeric
 
-## Scientific Rationale & Nutrient Synergy
+Lentil stew is old enough to be in Genesis, where [Esau sells his birthright for a bowl of it](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl). This one won't cost you that much. It's one pot, golden from the turmeric, thick enough for a cold evening.
 
-This plant-based soup combines legumes, leafy greens, and spices to create a nutrient-dense meal rich in protein, fiber, iron, folate, and anti-inflammatory compounds. The combination optimizes mineral absorption and provides a complete amino acid profile when properly combined.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 25 minutes | About 1¼ hours, plus 5 hours of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Lentils provide high-quality plant protein, complex carbohydrates, dietary fiber (both soluble and insoluble), folate, iron (non-heme), potassium, and magnesium. They contain relatively low levels of phytates compared to other legumes, improving mineral bioavailability. Spinach contributes iron, vitamin K, folate, vitamin A (as beta-carotene), vitamin C, and various antioxidants including lutein and zeaxanthin.
+**Contains:** celery.
 
-Turmeric contains curcumin, a bioactive compound with demonstrated anti-inflammatory properties in research. The addition of black pepper (piperine) enhances curcumin bioavailability significantly. The combination of vitamin C from vegetables with non-heme iron from lentils improves iron absorption, while the fat content (from olive oil) enhances absorption of fat-soluble vitamins.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried brown or green lentils
+- 27 g (2 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 200 g carrots (2 medium), diced
+- 100 g celery (2 stalks), diced
+- 6 g (1 teaspoon) fine salt
+- 3 garlic cloves, chopped
+- 1 teaspoon ground turmeric
+- ½ teaspoon black pepper
+- 200 g fresh spinach, washed and roughly chopped
+- 30 ml (2 tablespoons) lemon juice, from 1 lemon
 
-- **Iron Absorption Enhancement**: Vitamin C from spinach and other vegetables enhances absorption of non-heme iron from lentils. The acidic cooking environment further supports iron bioavailability.
-- **Curcumin Bioavailability**: Black pepper's piperine enhances curcumin absorption from turmeric by up to 2000%, making the anti-inflammatory benefits more accessible.
-- **Protein Complementarity**: While lentils provide good protein, combining with whole grains (if served with bread) creates a more complete amino acid profile.
-- **Fat-Soluble Vitamin Absorption**: Olive oil enhances absorption of beta-carotene from spinach and other vegetables, converting it to vitamin A more efficiently.
-- **Folate Preservation**: Gentle cooking methods preserve folate content, which is important for DNA synthesis and cell division.
+A heavy 4-litre pot with a lid.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried brown or green lentils, rinsed
-2. 1 large onion, diced
-3. 2–3 cloves garlic, minced
-4. 2 medium carrots, diced
-5. 2 stalks celery, diced
-6. 200 g fresh spinach, roughly chopped
-7. 1 teaspoon ground turmeric
-8. ½ teaspoon ground black pepper
-9. 2 tablespoons olive oil
-10. 1.5 liters vegetable stock or water
-11. Salt, to taste
-12. Fresh lemon juice, to taste
+1. **Soak the lentils.** Rinse them, cover with 1 litre of cold water, and leave 5 hours or overnight, in the fridge if it's hot. Raw lentils carry lectins, natural proteins that can make you sick. [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Drain and rinse.
+2. **Soften the vegetables.** Warm the oil over medium heat. Cook the onion, carrots, celery and salt for 10 minutes, until the onion is see-through and the carrots smell sweet.
+3. **Add the garlic, turmeric and pepper.** Stir for 1 minute. Turmeric stains, so mind your sleeves and your wooden spoon.
+4. **Boil for 30 minutes.** Add the lentils and 1.5 litres of fresh water. Bring to a boil and skim the foam. Keep it bubbling with the lid ajar for 30 minutes. Squash a lentil: no chalk in the middle. If there is, give it 5 to 10 minutes more.
+5. **Thicken.** Mash a few ladlefuls against the side of the pot, or give it three short pulses with a stick blender.
+6. **Spinach last.** Stir it in for 2 minutes, until wilted.
+7. **Lemon off the heat.** Turn off the flame, add the juice, and taste for salt.
+8. **Put the rest away** in shallow boxes, in the fridge within two hours. [Eat within 48 hours, or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until it steams, and add fresh lemon.
 
-## Preparation Method
+## Why it works
 
-1. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-2. Add garlic, carrots, and celery, and continue sautéing for another 5 minutes until vegetables begin to soften.
-3. Add turmeric and black pepper, stir for 30 seconds to release flavors and enhance curcumin bioavailability.
-4. Add rinsed lentils and vegetable stock or water. Bring to a boil, then reduce heat to low.
-5. Cover and simmer for 30–40 minutes, or until lentils are tender but not mushy.
-6. Add spinach in the last 5 minutes of cooking to preserve vitamin C and other heat-sensitive nutrients.
-7. Season with salt and fresh lemon juice to taste before serving.
-8. Serve hot, optionally with whole grain bread for complete protein complementarity.
+**Water is enough.** Ten quiet minutes with onion, carrot and celery make their own stock. Stock cubes work too, but they're salty, so leave out the teaspoon of salt and taste at the end. Check the packet too, because many contain gluten, milk or soy.
 
-## Optional Modifications & Variations
+**The lemon wakes up the iron.** Lentils have a good amount, [in a form the body finds harder to take up](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). [Vitamin C helps, and heat destroys some of it](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). That's why the juice goes in after the flame is off.
 
-* **Enhanced Protein**: Add cooked quinoa or serve with whole grain bread to create complete protein complementarity.
-* **Increased Micronutrients**: Include additional vegetables such as sweet potatoes for beta-carotene or tomatoes for lycopene and vitamin C.
-* **Higher Fat Content**: Increase olive oil or add avocado for enhanced fat-soluble vitamin absorption.
-* **Spice Variations**: Add cumin, coriander, or ginger for additional anti-inflammatory compounds and flavor complexity.
-* **Creamier Texture**: Blend a portion of the soup for a creamier consistency while maintaining fiber content.
+**Turmeric makes it golden, and that's plenty.** The US centre that looks into it says [we don't know enough to be sure it helps with any health purpose](https://www.nccih.nih.gov/health/turmeric).
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4 servings).
+- **Red lentils:** cook them the same way, stir every few minutes because they stick, and skip step 5. They fall apart by themselves.
+- **Smoother:** blend the whole pot before the spinach goes in, and stir in 100 ml more water.
+- **With bread:** a 40 g slice of wholewheat adds about 100 kcal and 5 g of protein. Then it contains gluten, and some breads have sesame, milk or soy.
 
-* Energy (kcal): ~250–300
-* Protein: ~15–18 g
-* Carbohydrates: ~35–40 g
-* Dietary Fiber: ~12–15 g
-* Fat: ~8–10 g
-* Key Micronutrients: Iron (~4–5 mg), Folate (~150–200 μg), Vitamin K (~200–300 μg), Vitamin A (~600–800 μg RAE), Vitamin C (~25–35 mg)
+## What's in a portion
 
----
+One of 4 portions, without bread, with all the oil and salt counted:
 
-# מרק עדשים עם תרד וכורכום
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 340 kcal | 18 g | 53 g, fibre included | 11 g | 8 g | 680 mg (1.8 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+It also has about 6 mg of iron. Added up from USDA figures for each ingredient, using dried lentils. Black pepper is left out.
 
-מרק צמחי זה משלבת קטניות, ירקות עלים ותבלינים ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים, ברזל, פולאט ותרכובות אנטי-דלקתיות. השילוב ממטב ספיגת מינרלים ומספק פרופיל חומצות אמינו מלא כאשר משולב כראוי.
+## From my kitchen
 
-עדשים מספקות חלבון צמחי איכותי, פחמימות מורכבות, סיבים תזונתיים (מסיסים ולא מסיסים), פולאט, ברזל (לא-הים), אשלגן ומגנזיום. הן מכילות רמות נמוכות יחסית של פיטטים בהשוואה לקטניות אחרות, משפרות זמינות ביולוגית של מינרלים. תרד תורם ברזל, ויטמין K, פולאט, ויטמין A (כבטא-קרוטן), ויטמין C ונוגדי חמצון שונים כולל לוטאין וזאקסנטין.
+Not cooked yet. Notes will go here.
 
-כורכום מכיל כורכומין, תרכובת ביואקטיבית עם תכונות אנטי-דלקתיות מוכחות במחקר. הוספת פלפל שחור (פיפרין) משפרת זמינות ביולוגית של כורכומין משמעותית. השילוב של ויטמין C מירקות עם ברזל לא-הים מעדשים משפר ספיגת ברזל, בעוד שתכולת השומן (משמן זית) משפרת ספיגת ויטמינים מסיסי שומן.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [The Forward: Lentils in the Bible and the bowl](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): Esau's bad deal
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why lemon
+- [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **שיפור ספיגת ברזל**: ויטמין C מתרד וירקות אחרים משפר ספיגת ברזל לא-הים מעדשים. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **זמינות ביולוגית של כורכומין**: פיפרין בפלפל שחור משפר ספיגת כורכומין מכורכום עד 2000%, הופך את היתרונות האנטי-דלקתיים לזמינים יותר.
-- **השלמת חלבון**: בעוד שעדשים מספקות חלבון טוב, שילוב עם דגנים מלאים (אם מוגש עם לחם) יוצר פרופיל חומצות אמינו מלא יותר.
-- **ספיגת ויטמינים מסיסי שומן**: שמן זית משפר ספיגת בטא-קרוטן מתרד וירקות אחרים, ממיר אותו לוויטמין A ביעילות רבה יותר.
-- **שימור פולאט**: שיטות בישול עדינות שומרות על תכולת פולאט, החשוב לסינתזת DNA וחלוקת תאים.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) עדשים חומות או ירוקות יבשות, שטופות
-2. 1 בצל גדול, חתוך לקוביות
-3. 2–3 שיני שום, קצוצות
-4. 2 גזרים בינוניים, חתוכים לקוביות
-5. 2 גבעולי סלרי, חתוכים לקוביות
-6. 200 גרם תרד טרי, חתוך גס
-7. 1 כפית כורכום טחון
-8. ½ כפית פלפל שחור טחון
-9. 2 כפות שמן זית
-10. 1.5 ליטר ציר ירקות או מים
-11. מלח, לפי הטעם
-12. מיץ לימון טרי, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-2. מוסיפים שום, גזר וסלרי, ממשיכים לטגן עוד 5 דקות עד שהירקות מתחילים להתרכך.
-3. מוסיפים כורכום ופלפל שחור, מערבבים 30 שניות לשחרור טעמים ושיפור זמינות ביולוגית של כורכומין.
-4. מוסיפים עדשים שטופות וציר ירקות או מים. מביאים לרתיחה, מנמיכים לאש נמוכה.
-5. מכסים ומבשלים 30–40 דקות, עד שהעדשים מתרככות אך לא רכות מדי.
-6. מוסיפים תרד ב־5 הדקות האחרונות של הבישול כדי לשמר ויטמין C ורכיבים תזונתיים רגישי חום אחרים.
-7. מתבלים במלח ומיץ לימון טרי לפי הטעם לפני ההגשה.
-8. מגישים חם, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **חלבון משופר**: הוספת קינואה מבושלת או הגשה עם לחם דגנים מלאים ליצירת השלמת חלבון מלאה.
-* **מיקרונוטריאנטים מוגברים**: כלילת ירקות נוספים כמו בטטות לבטא-קרוטן או עגבניות לליקופן וויטמין C.
-* **תכולת שומן גבוהה יותר**: הגדלת שמן זית או הוספת אבוקדו לספיגת ויטמינים מסיסי שומן משופרת.
-* **וריאציות תבלינים**: הוספת כמון, כוסברה או ג'ינג'ר לתרכובות אנטי-דלקתיות נוספות ומורכבות טעם.
-* **מרקם קרמי יותר**: טחינת חלק מהמרק למרקם קרמי יותר תוך שמירה על תכולת סיבים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4 מנות).
-
-* אנרגיה (קק"ל): ~250–300
-* חלבון: ~15–18 גרם
-* פחמימות: ~35–40 גרם
-* סיבים תזונתיים: ~12–15 גרם
-* שומן: ~8–10 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), פולאט (~150–200 מיקרוגרם), ויטמין K (~200–300 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין C (~25–35 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
