@@ -1,136 +1,78 @@
 ---
 title: "Roasted Cabbage with Tahini, Sumac, and Fresh Herbs"
-description: "Roasted Cabbage with Tahini, Sumac, and Fresh Herbs — a nutrient-dense, science-based healthy recipe."
+description: "Cabbage wedges steamed and then browned in one hot oven, under tahini, sumac and parsley."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Roasted Cabbage with Tahini, Sumac, and Fresh Herbs
 
-## Scientific Rationale & Nutrient Synergy
+Cabbage is the cheapest thing in the shop and gets treated like it. Give it 40 minutes in a hot oven and the edges go dark and sweet, while the middle turns soft enough to cut with a fork. Tahini does the rest.
 
-Roasted cabbage provides a nutrient-dense vegetable base rich in glucosinolates, vitamin K, vitamin C, and fiber. The roasting method enhances bioavailability of certain compounds while preserving heat-stable nutrients. Tahini contributes healthy fats, calcium, magnesium, and protein, creating a complete meal that supports fat-soluble vitamin absorption and provides sustained satiety.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 6 as a side, 3 as dinner | 15 minutes | 1 hour | 2 days in the fridge, tahini apart | Not cooked yet |
 
-Cabbage contains glucosinolates, sulfur-containing compounds that, when broken down through enzymatic activity (activated during the resting period), form bioactive metabolites including sulforaphane, which has demonstrated anti-inflammatory and antioxidant properties in research. The moderate heat of roasting (180°C) preserves vitamin C better than boiling while enhancing the bioavailability of carotenoids and other fat-soluble compounds.
+**Contains:** sesame.
 
-Tahini, made from sesame seeds, provides monounsaturated and polyunsaturated fats that enhance absorption of fat-soluble vitamins (A, D, E, K) present in cabbage. It also contributes significant amounts of calcium, magnesium, and zinc in bioavailable forms. Sumac adds antioxidants (polyphenols) and vitamin C, while fresh herbs like parsley provide additional vitamin K, folate, and antioxidants.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 1 white cabbage, about 1.2 kg
+- 40 g (3 tablespoons) olive oil
+- 6 g (1 teaspoon) fine salt
+- ½ teaspoon black pepper
+- 120 g (½ cup) raw tahini
+- 45 ml (3 tablespoons) lemon juice, from 1 to 2 lemons
+- About 100 ml of cold water
+- 2 teaspoons sumac
+- 15 g parsley (a handful), chopped
 
-- **Fat-Soluble Vitamin Absorption**: Tahini's healthy fats enhance absorption of vitamin K from cabbage and any fat-soluble vitamins from other ingredients.
-- **Calcium-Magnesium Balance**: Tahini provides both calcium and magnesium in favorable ratios, supporting bone health and muscle function.
-- **Enzymatic Activation**: The 30–60 minute resting period before roasting allows myrosinase enzymes to activate, converting glucosinolates into bioactive isothiocyanates (like sulforaphane) before heat deactivates the enzymes.
-- **Antioxidant Synergy**: Sumac's polyphenols combine with cabbage's vitamin C and glucosinolate metabolites to create a multi-layered antioxidant defense system.
-- **Protein Complementarity**: While cabbage provides some amino acids, tahini's protein profile complements it, though neither is a complete protein source alone.
+A big baking tray, baking foil, and a bowl for the tahini.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-### Cabbage
+1. **Heat the oven** to 220°C, with the tray inside.
+2. **Cut the cabbage** through the core into 6 wedges. Leave the core in, because it holds the leaves together. Save a few raw leaves for the end, and rinse them.
+3. **Oil and season.** Brush the wedges all over with the oil, and get some between the leaves. Sprinkle with 5 g of the salt (a little under a teaspoon) and the pepper.
+4. **Steam-roast.** Take out the hot tray and put it on the stove top. Lay the wedges on it with tongs, cut side down. With oven gloves on, press the foil tightly over the edges. Roast 20 minutes.
+5. **Brown.** Take off the foil, away from your face, because the steam is hot. Roast 10 minutes. Turn the wedges and roast 10 to 15 minutes more, until the edges are dark brown and a knife slides into the core.
+6. **Make the tahini meanwhile.** Mix the tahini, lemon juice and the last pinch of salt. It will seize up and look ruined. Keep going, and add the water a spoon at a time until it pours like thick cream.
+7. **Serve.** Tahini over the wedges, then sumac, parsley, and the raw leaves you saved, sliced as thin as you can.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Eat them cold, or heat them until they steam.
 
-1. 1 head white or red cabbage (approximately 1–1.5 kg)
-2. 3 tablespoons high-quality olive oil
-3. Salt and black pepper, to taste
+## Why it works
 
-### For Serving (per portion, approximately ⅙ of cabbage)
+**Foil, then no foil.** Cabbage is dense. Under the cover it steams until tender. Uncovered, the oiled leaves that touch the tray [brown and turn nutty and sweet](https://www.americastestkitchen.com/articles/7788-how-to-roast-cabbage). The method comes from America's Test Kitchen, with a cooler oven, since theirs is at 260°C.
 
-1. 3–4 tablespoons tahini salad (made from raw tahini, water, lemon juice, and salt)
-2. 1 teaspoon sumac
-3. 1 tablespoon chopped fresh herbs (parsley recommended)
+**Should it rest first?** You may have read that cut cabbage should wait before cooking, so that it forms more of its sulphur compounds. In one test on broccoli, [chopped into 2 mm bits, it held 2.8 times as much sulforaphane when it waited 90 minutes before the pan](https://www.sciencealert.com/scientists-found-a-new-healthier-way-to-cook-broccoli). We found no such test on big roasted wedges, so this recipe skips the wait. Cooking time matters more clearly: when twelve people ate cabbage microwaved for 2 minutes, [their bodies took up about three times as much of one such compound as from cabbage microwaved for 5½](https://www.cambridge.org/core/product/53A08B58EEEB15554919AD9C467CF974/core-reader). A long roast probably leaves little. So roast it for the taste, and eat some raw on top.
 
-## Preparation Method
+## Make it yours
 
-1. Cut the cabbage into thick steaks or wedges (a whole cabbage can be divided into 6 wedges). Maintain a substantial portion of the core intact to keep leaves held together during cooking.
-2. Place the cabbage pieces on a baking sheet lined with parchment paper.
-3. **Important**: Wait 30–60 minutes before seasoning and roasting to allow enzymatic activity (myrosinase activation) that converts glucosinolates into bioactive compounds.
-4. After resting, season the cabbage with olive oil, salt, and black pepper, ensuring even coverage.
-5. Preheat the oven to 180°C (356°F), fan-assisted (convection).
-6. Cover the cabbage loosely with an additional sheet of parchment paper to prevent excessive browning or burning of leaf edges.
-7. Roast for 25–30 minutes, or until the cabbage is tender and lightly golden.
-8. About 5 minutes before the end of roasting, remove the top parchment paper if extra color is desired.
-9. To serve, drizzle with tahini and finish with sumac and fresh herbs.
+- **Red cabbage:** same method, 5 to 10 minutes longer under the foil.
+- **As dinner for three:** serve two wedges each, and share a can (240 g drained) of chickpeas, dried well, tossed with 1 teaspoon of oil and roasted on a second tray for 20 minutes.
+- **No tahini?** Mix 200 g of thick yogurt with the lemon and a small garlic clove. Then it contains milk, and no sesame.
 
-## Optional Modifications & Variations
+## What's in a portion
 
-* **Enhanced Protein**: Add toasted chickpeas or lentils alongside the cabbage for complete protein complementarity.
-* **Increased Micronutrients**: Include roasted root vegetables (carrots, sweet potatoes) for additional beta-carotene and vitamin A.
-* **Omega-3 Enhancement**: Drizzle with flaxseed oil or add ground flaxseeds to tahini for omega-3 fatty acids.
-* **Iron Absorption**: Add lemon juice to tahini or serve with vitamin C-rich vegetables to enhance iron absorption from plant sources.
-* **Lower Calorie Option**: Reduce tahini quantity and increase fresh herbs and sumac for flavor without additional calories.
+One wedge out of 6, with its tahini and all the oil and salt counted:
 
-## Nutritional Values (Estimated — Base Recipe Only)
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 230 kcal | 6 g | 17 g, fibre included | 7 g | 18 g | 450 mg (1.2 g salt) |
 
-Approximate nutritional values for one serving (⅙ of cabbage head with tahini and herbs).
+Added up from USDA figures for raw ingredients. Sumac and pepper are left out.
 
-* Energy (kcal): ~180–220
-* Protein: ~5–7 g
-* Carbohydrates: ~12–15 g
-* Dietary Fiber: ~4–6 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin K (~85–100 μg), Vitamin C (~35–50 mg), Calcium (~80–100 mg), Magnesium (~30–40 mg), Folate (~40–60 μg)
+## From my kitchen
 
----
+Not cooked yet. Notes will go here.
 
-# כרוב צלוי עם טחינה, סומאק ועשבי תיבול
+## Sources
 
-## רציונל מדעי וסינרגיה תזונתית
+- [America's Test Kitchen: How to roast cabbage](https://www.americastestkitchen.com/articles/7788-how-to-roast-cabbage): cover, then brown
+- [Cabbage cooked lightly and fully, a trial with twelve people](https://www.cambridge.org/core/product/53A08B58EEEB15554919AD9C467CF974/core-reader): what long cooking does
+- [ScienceAlert on the broccoli study](https://www.sciencealert.com/scientists-found-a-new-healthier-way-to-cook-broccoli): where the resting advice comes from
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-כרוב צלוי מספק בסיס ירקות צפוף תזונתית עשיר בגלוקוזינולטים, ויטמין K, ויטמין C וסיבים. שיטת הצלייה משפרת זמינות ביולוגית של תרכובות מסוימות תוך שימור רכיבים תזונתיים יציבי חום. טחינה תורמת שומנים בריאים, סידן, מגנזיום וחלבון, יוצרת ארוחה מלאה התומכת בספיגת ויטמינים מסיסי שומן ומספקת שובע מתמשך.
-
-כרוב מכיל גלוקוזינולטים, תרכובות המכילות גופרית המתפרקות דרך פעילות אנזימתית (מופעלת במהלך תקופת ההמתנה) ליצירת מטבוליטים ביואקטיביים כולל סולפוראפן, שהפגין תכונות אנטי-דלקתיות ונוגדות חמצון במחקר. החום המתון של הצלייה (180°C) שומר על ויטמין C טוב יותר מבישול תוך שיפור הזמינות הביולוגית של קרוטנואידים ותרכובות מסיסות שומן אחרות.
-
-טחינה, העשויה מזרעי שומשום, מספקת שומנים חד-בלתי רוויים ורב-בלתי רוויים המשפרים ספיגת ויטמינים מסיסי שומן (A, D, E, K) הקיימים בכרוב. היא גם תורמת כמויות משמעותיות של סידן, מגנזיום ואבץ בצורות זמינות ביולוגית. סומאק מוסיף נוגדי חמצון (פוליפנולים) וויטמין C, בעוד שעשבי תיבול טריים כמו פטרוזיליה מספקים ויטמין K נוסף, פולאט ונוגדי חמצון.
-
-### סינרגיות ומנגנוני ספיגה מרכזיים
-
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים בטחינה משפרים ספיגת ויטמין K מכרוב וכל ויטמינים מסיסי שומן ממרכיבים אחרים.
-- **איזון סידן-מגנזיום**: טחינה מספקת גם סידן וגם מגנזיום ביחסים חיוביים, תומכת בבריאות עצמות ותפקוד שרירים.
-- **הפעלה אנזימתית**: תקופת ההמתנה של 30–60 דקות לפני הצלייה מאפשרת לאנזימי מיירוזינאז להפעיל, להמיר גלוקוזינולטים לתרכובות ביואקטיביות איזותיוציאנטים (כמו סולפוראפן) לפני שהחום מנטרל את האנזימים.
-- **סינרגיה נוגדת חמצון**: הפוליפנולים בסומאק מתחברים עם ויטמין C בכרוב ומטבוליטים של גלוקוזינולטים ליצירת מערכת הגנה נוגדת חמצון רב-שכבתית.
-- **השלמת חלבון**: בעוד שכרוב מספק כמה חומצות אמינו, פרופיל החלבון של טחינה משלים אותו, אם כי אף אחד מהם אינו מקור חלבון מלא בפני עצמו.
-
-## מצרכים (מתכון בסיס)
-
-### כרוב
-
-1. ראש כרוב לבן או סגול (כ־1–1.5 ק"ג)
-2. 3 כפות שמן זית איכותי
-3. מלח ופלפל שחור, לפי הטעם
-
-### להגשה (למנה אחת, כ־⅙ ראש כרוב)
-
-1. 3–4 כפות סלט טחינה (עשוי מטחינה גולמית, מים, מיץ לימון ומלח)
-2. 1 כפית סומאק
-3. 1 כף עשבי תיבול טריים קצוצים (מומלץ פטרוזיליה)
-
-## אופן ההכנה
-
-1. חותכים את הכרוב לסטייקים עבים או לפלחים (ניתן לחלק ראש כרוב שלם ל־6 פלחים). יש להשאיר חלק משמעותי מגזע הכרוב כדי לשמור על מבנה העלים מחוברים במהלך הבישול.
-2. מניחים את חלקי הכרוב על תבנית אפייה מרופדת בנייר אפייה.
-3. **חשוב**: יש להמתין 30–60 דקות לפני התיבול והצלייה כדי לאפשר פעילות אנזימתית (הפעלת מיירוזינאז) הממירה גלוקוזינולטים לתרכובות ביואקטיביות.
-4. לאחר ההמתנה, מתבלים את הכרוב בשמן זית, מלח ופלפל שחור, מוודאים כיסוי אחיד.
-5. מחממים תנור מראש ל־180 מעלות (טורבו).
-6. מכסים את הכרוב באופן רופף בנייר אפייה נוסף למניעת השחמת יתר או שריפה של קצוות העלים.
-7. אופים במשך 25–30 דקות, עד שהכרוב מתרכך ומקבל גוון זהוב עדין.
-8. כ־5 דקות לפני סיום האפייה, ניתן להסיר את נייר האפייה העליון אם רוצים צבע עמוק יותר.
-9. להגשה, מזלפים טחינה מעל הכרוב החם ומפזרים סומאק ועשבי תיבול טריים קצוצים.
-
-## התאמות ושינויים אופציונליים
-
-* **חלבון משופר**: הוספת חומוס או עדשים קלויים לצד הכרוב להשלמת חלבון מלאה.
-* **מיקרונוטריאנטים מוגברים**: כלילת ירקות שורש צלויים (גזר, בטטות) לבטא-קרוטן וויטמין A נוספים.
-* **שיפור אומגה-3**: זילוף שמן פשתן או הוספת זרעי פשתן טחונים לטחינה לחומצות שומן אומגה-3.
-* **ספיגת ברזל**: הוספת מיץ לימון לטחינה או הגשה עם ירקות עשירים בוויטמין C לשיפור ספיגת ברזל ממקורות צמחיים.
-* **אפשרות קלוריות נמוכה**: הפחתת כמות טחינה והגדלת עשבי תיבול טריים וסומאק לטעם ללא קלוריות נוספות.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (⅙ ראש כרוב עם טחינה ועשבי תיבול).
-
-* אנרגיה (קק"ל): ~180–220
-* חלבון: ~5–7 גרם
-* פחמימות: ~12–15 גרם
-* סיבים תזונתיים: ~4–6 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין K (~85–100 מיקרוגרם), ויטמין C (~35–50 מ"ג), סידן (~80–100 מ"ג), מגנזיום (~30–40 מ"ג), פולאט (~40–60 מיקרוגרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

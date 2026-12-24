@@ -1,142 +1,87 @@
 ---
 title: "Lentil and Vegetable Curry"
-description: "Lentil and Vegetable Curry — a nutrient-dense, science-based healthy recipe."
+description: "A creamy brown lentil curry with red pepper, tomato and coconut milk, on the table in about an hour."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Lentil and Vegetable Curry
 
-## Scientific Rationale & Nutrient Synergy
+This is the creamy one of the three lentil curries here. Brown lentils go soft but mostly keep their shape, the coconut milk rounds off the spices, and red pepper keeps it from being a bowl of brown. If you want it greener, go to [the spinach one](./lentil_spinach_curry.md). If you want it soupy, go to [the dal](./red_lentil_dal.md).
 
-This plant-based curry combines lentils with vegetables and spices to create a nutrient-dense meal rich in protein, fiber, and various micronutrients. The combination provides complete protein through complementarity when served with whole grains, substantial fiber, and supports optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 1 hour, plus 5 hours of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Lentils provide plant protein, complex carbohydrates, dietary fiber (both soluble and insoluble), folate, iron (non-heme), potassium, and magnesium. They contain relatively low levels of phytates compared to other legumes, improving mineral bioavailability. Vegetables contribute various micronutrients: tomatoes provide lycopene and vitamin C, bell peppers contribute vitamin C and carotenoids, and onions provide quercetin and prebiotic fiber.
+**Contains:** none of the common ones.
 
-Spices (turmeric, cumin, coriander) provide bioactive compounds including curcumin, which has demonstrated anti-inflammatory properties in research. The combination of vitamin C from vegetables with non-heme iron from lentils improves iron absorption.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried brown or green lentils
+- 20 g (1½ tablespoons) olive or coconut oil
+- 200 g onion (1 large), diced
+- 6 g (1 teaspoon) fine salt
+- 4 garlic cloves, chopped
+- 15 g (1 heaped tablespoon) grated ginger
+- 1 teaspoon ground cumin
+- 1 teaspoon ground coriander
+- 1 teaspoon ground turmeric
+- ½ teaspoon black pepper
+- 150 g red pepper (1 medium), diced
+- 250 g tomatoes (2 medium), diced
+- 200 ml (half a can) full-fat coconut milk
+- ½ lemon
+- Optional: a handful of fresh coriander
 
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (tomatoes, bell peppers) enhances absorption of non-heme iron from lentils. The acidic cooking environment further supports iron bioavailability.
-- **Curcumin Bioavailability**: Black pepper (piperine) enhances curcumin absorption from turmeric, making anti-inflammatory benefits more accessible.
-- **Protein Complementarity**: When served with whole grains (rice, quinoa), lentils and grains complement each other's amino acid profiles, creating a more complete protein source.
-- **Fiber and Gut Health**: The combination of soluble fiber from lentils and insoluble fiber from vegetables supports digestive health and provides prebiotic substrates.
-- **Lycopene Bioavailability**: The cooking process and minimal fat content enhance lycopene absorption from tomatoes.
+A heavy 4-litre pot with a lid, a 3-litre pot for the lentils, and a sieve.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried brown or green lentils, rinsed
-2. 1 large onion, diced
-3. 3–4 cloves garlic, minced
-4. 1 tablespoon fresh ginger, grated
-5. 2 medium tomatoes, diced
-6. 1 bell pepper (any color), diced
-7. 200 ml coconut milk (light or full-fat)
-8. 1 teaspoon ground turmeric
-9. 1 teaspoon ground cumin
-10. 1 teaspoon ground coriander
-11. ½ teaspoon ground black pepper
-12. 1–2 tablespoons coconut oil or olive oil
-13. Salt, to taste
-14. Fresh cilantro, for garnish
+1. **Soak the lentils.** Pick out any little stones, rinse, and cover with 1 litre of cold water for 5 hours or overnight, in the fridge if it's hot. Raw lentils carry lectins, natural proteins that can make you sick. [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Many recipes skip the soak. This one doesn't.
+2. **Boil them for 30 minutes.** Drain, rinse, and put them in the smaller pot with 1.5 litres of fresh water. Keep it bubbling the whole time and skim off the foam. They are ready when one squashes easily and there's no chalk in the middle. Keep 200 ml of the water and drain the rest.
+3. **Build the base while they boil.** Warm the oil in the big pot over medium heat. Cook the onion and salt for 8 to 10 minutes, until golden at the edges.
+4. **Wake up the spices.** Stir in the garlic and ginger for 1 minute, then the cumin, coriander, turmeric and black pepper for 30 seconds. It should smell like dinner.
+5. **Add the red pepper** and cook 4 minutes. Add the tomatoes and cook 6 to 8 minutes, until they fall apart and the pan looks jammy.
+6. **Bring it together.** Add the drained lentils, the coconut milk and the 200 ml of cooking water. Bubble gently for 10 minutes with the lid off. Squash a few lentils against the side if you like it thicker.
+7. **Finish** with a squeeze of lemon. Taste, add salt a pinch at a time, and scatter the fresh coriander.
+8. **Put the rest away** in shallow boxes, in the fridge within two hours. [Eat within 48 hours, or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until it steams all through.
 
-## Preparation Method
+## Why it works
 
-1. Rinse lentils thoroughly under cold water.
-2. Heat oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic and ginger, stir for 1 minute until fragrant.
-4. Add turmeric, cumin, coriander, and black pepper. Stir for 30 seconds to release flavors and enhance curcumin bioavailability.
-5. Add tomatoes and bell pepper, cook for 3–4 minutes until vegetables begin to soften.
-6. Add lentils and coconut milk, plus enough water to cover (approximately 500 ml).
-7. Bring to a boil, then reduce heat to low, cover, and simmer for 25–30 minutes until lentils are tender.
-8. Season with salt to taste.
-9. Serve hot, garnished with fresh cilantro, optionally with brown rice or quinoa for complete protein complementarity.
+**Lentils first, tomatoes later.** Tomatoes are sour, and [acid slows beans down](https://www.saveur.com/article/Techniques/Good-Beans). Lentils are close relatives, so they get their half hour in plain water and only then meet the sauce.
 
-## Optional Modifications & Variations
+**Brown lentils mostly stay lentils.** [They hold their shape fairly well, then fall apart if you keep going](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them). Red ones [break down completely](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them). So the same spices give you two different dinners.
 
-* **Enhanced Vegetables**: Add spinach, kale, or other leafy greens in the last 5 minutes of cooking for additional vitamins and minerals.
-* **Higher Protein**: Serve with quinoa or add additional legumes for more protein.
-* **Spice Variations**: Add garam masala, cardamom, or chili powder for additional flavor complexity.
-* **Lower Fat**: Use light coconut milk or reduce coconut milk quantity.
-* **Additional Micronutrients**: Include sweet potatoes or carrots for beta-carotene and additional vitamins.
+**Turmeric is here for colour and taste.** It has a big reputation as a medicine. The US centre that studies such things says [we don't know enough to be sure it helps with any health purpose](https://www.nccih.nih.gov/health/turmeric). It still makes a beautiful curry.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4 servings).
+- **Sweeter:** add 300 g of sweet potato in 2 cm cubes at the end of step 5, with the 200 ml of lentil water. Cover for 15 minutes, until a knife slides in, then add the lentils and coconut milk.
+- **Lighter:** use light coconut milk and 100 ml less of the cooking water. It will be thinner.
+- **With rice:** 60 g of dry rice each adds about 220 kcal. Leftover rice has its own rule: [chill it within an hour if you can, and eat it within a day](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice).
 
-* Energy (kcal): ~250–300
-* Protein: ~15–18 g
-* Carbohydrates: ~35–40 g
-* Dietary Fiber: ~12–15 g
-* Fat: ~8–10 g
-* Key Micronutrients: Iron (~4–5 mg), Folate (~150–200 μg), Magnesium (~60–80 mg), Vitamin C (~30–40 mg), Potassium (~500–600 mg)
+## What's in a portion
 
----
+One of 4 portions, without rice, with all the oil and salt counted:
 
-# קארי עדשים וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 420 kcal | 18 g | 53 g, fibre included | 10 g | 17 g | 600 mg (1.5 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient, using dried lentils. Black pepper, lemon and fresh coriander are left out.
 
-קארי צמחי זה משלבת עדשים עם ירקות ותבלינים ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים ומיקרונוטריאנטים שונים. השילוב מספק חלבון מלא דרך השלמה כאשר מוגש עם דגנים מלאים, סיבים משמעותיים ותומך בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-עדשים מספקות חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים (מסיסים ולא מסיסים), פולאט, ברזל (לא-הים), אשלגן ומגנזיום. הן מכילות רמות נמוכות יחסית של פיטטים בהשוואה לקטניות אחרות, משפרות זמינות ביולוגית של מינרלים. ירקות תורמים מיקרונוטריאנטים שונים: עגבניות מספקות ליקופן וויטמין C, פלפלים תורמים ויטמין C וקרוטנואידים, ובצלים מספקים קוורצטין וסיבים פריביוטיים.
+Not cooked yet. Notes will go here.
 
-תבלינים (כורכום, כמון, כוסברה) מספקים תרכובות ביואקטיביות כולל כורכומין, שהפגין תכונות אנטי-דלקתיות במחקר. השילוב של ויטמין C מירקות עם ברזל לא-הים מעדשים משפר ספיגת ברזל.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
+- [America's Test Kitchen: Lentils](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them): which ones hold their shape
+- [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (עגבניות, פלפלים) משפר ספיגת ברזל לא-הים מעדשים. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **זמינות ביולוגית של כורכומין**: פלפל שחור (פיפרין) משפר ספיגת כורכומין מכורכום, הופך יתרונות אנטי-דלקתיים לזמינים יותר.
-- **השלמת חלבון**: כאשר מוגש עם דגנים מלאים (אורז, קינואה), עדשים ודגנים משלימים זה את זה בפרופילי חומצות אמינו, יוצרים מקור חלבון מלא יותר.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים מעדשים וסיבים לא מסיסים מירקות תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **זמינות ביולוגית של ליקופן**: תהליך הבישול ותכולת השומן המינימלית משפרים ספיגת ליקופן מעגבניות.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) עדשים חומות או ירוקות יבשות, שטופות
-2. 1 בצל גדול, חתוך לקוביות
-3. 3–4 שיני שום, קצוצות
-4. 1 כף ג'ינג'ר טרי, מגורר
-5. 2 עגבניות בינוניות, חתוכות לקוביות
-6. 1 פלפל (כל צבע), חתוך לקוביות
-7. 200 מ"ל חלב קוקוס (דל שומן או מלא)
-8. 1 כפית כורכום טחון
-9. 1 כפית כמון טחון
-10. 1 כפית כוסברה טחונה
-11. ½ כפית פלפל שחור טחון
-12. 1–2 כפות שמן קוקוס או שמן זית
-13. מלח, לפי הטעם
-14. כוסברה טרייה, לעיטור
-
-## אופן ההכנה
-
-1. שוטפים עדשים היטב תחת מים קרים.
-2. מחממים שמן בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום וג'ינג'ר, מערבבים דקה אחת עד ריחניות.
-4. מוסיפים כורכום, כמון, כוסברה ופלפל שחור. מערבבים 30 שניות לשחרור טעמים ושיפור זמינות ביולוגית של כורכומין.
-5. מוסיפים עגבניות ופלפל, מבשלים 3–4 דקות עד שהירקות מתחילים להתרכך.
-6. מוסיפים עדשים וחלב קוקוס, פלוס מספיק מים לכיסוי (כ־500 מ"ל).
-7. מביאים לרתיחה, מנמיכים לאש נמוכה, מכסים ומבשלים 25–30 דקות עד שהעדשים רכות.
-8. מתבלים במלח לפי הטעם.
-9. מגישים חם, מעוטרים בכוסברה טרייה, אופציונלית עם אורז חום או קינואה להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת תרד, קייל או ירקות עלים אחרים ב־5 הדקות האחרונות של הבישול לוויטמינים ומינרלים נוספים.
-* **חלבון גבוה יותר**: הגשה עם קינואה או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת גאראם מסאלה, הל או אבקת צ'ילי למורכבות טעם נוספת.
-* **שומן נמוך יותר**: שימוש בחלב קוקוס דל שומן או הפחתת כמות חלב קוקוס.
-* **מיקרונוטריאנטים נוספים**: כלילת בטטות או גזר לבטא-קרוטן וויטמינים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4 מנות).
-
-* אנרגיה (קק"ל): ~250–300
-* חלבון: ~15–18 גרם
-* פחמימות: ~35–40 גרם
-* סיבים תזונתיים: ~12–15 גרם
-* שומן: ~8–10 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), פולאט (~150–200 מיקרוגרם), מגנזיום (~60–80 מ"ג), ויטמין C (~30–40 מ"ג), אשלגן (~500–600 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
