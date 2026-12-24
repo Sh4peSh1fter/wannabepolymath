@@ -1,140 +1,86 @@
 ---
 title: "Sardine and Vegetable Pasta"
-description: "Sardine and Vegetable Pasta — a nutrient-dense, science-based healthy recipe."
+description: "Wholewheat spaghetti with tinned sardines, tomato, spinach, lemon and crunchy breadcrumbs."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Sardine and Vegetable Pasta
 
-## Scientific Rationale & Nutrient Synergy
+In Palermo they make [pasta with fresh sardines, wild fennel, raisins and pine nuts, under toasted breadcrumbs](https://en.wikipedia.org/wiki/Pasta_con_le_sarde). This is its cousin from the cupboard, for a Tuesday. The tins are the point, and so are the crumbs.
 
-This meal combines oily fish rich in omega-3 fatty acids with whole grain pasta and vegetables to create a nutritionally complete dish. The combination provides complete protein, long-chain omega-3s, complex carbohydrates, and various micronutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 35 minutes | 35 minutes | 1 to 2 days in the fridge | Not cooked yet |
 
-Sardines provide complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, and calcium (when bones are consumed). Whole grain pasta contributes complex carbohydrates, B vitamins, fiber, and additional protein. Vegetables provide vitamin C, fiber, and various antioxidants.
+**Contains:** fish, gluten (pasta and bread). Check the bread for sesame, milk or soy.
 
-The combination creates a balanced meal with excellent protein quality and omega-3 content. The healthy fats from sardines enhance absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 40 g (1 slice) wholewheat bread, a day old, crumbled
+- 40 g (3 tablespoons) olive oil
+- 150 g onion (1 medium), sliced thin
+- 3 garlic cloves, sliced
+- ¼ teaspoon chili flakes, optional
+- 400 g tomatoes (3 medium), diced, or 1 can
+- 320 g wholewheat spaghetti
+- 240 g drained sardines in oil (about 3 tins)
+- 200 g fresh spinach, washed
+- 1 lemon
+- A handful of parsley or dill, chopped
+- 3 g (½ teaspoon) fine salt, plus salt for the pasta water
+- ½ teaspoon black pepper
 
-- **Complete Protein**: Sardines provide all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Omega-3 Fatty Acids**: EPA and DHA from sardines have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Fat-Soluble Vitamin Absorption**: The healthy fats from sardines enhance absorption of fat-soluble vitamins and carotenoids from vegetables.
-- **Calcium Bioavailability**: When sardine bones are consumed (as in canned sardines), they provide highly bioavailable calcium. Vitamin D from sardines enhances calcium absorption.
-- **Fiber and Satiety**: The combination of protein, complex carbohydrates, and fiber promotes satiety and helps regulate appetite.
+A big pot for the pasta, and a 30 cm frying pan with high sides.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g whole grain pasta (spaghetti, penne, or fusilli)
-2. 100–120 g canned sardines in olive oil or water, drained and flaked
-3. 2 medium tomatoes, diced
-4. 2–3 cloves garlic, minced
-5. 1 small onion, diced
-6. 100 g fresh spinach or arugula
-7. 2–3 tablespoons olive oil
-8. 1 lemon, juiced
-9. Fresh herbs (parsley or dill)
-10. Salt and black pepper, to taste
-11. Optional: red pepper flakes
+1. **Boil the water.** Use 4 litres, with 1 tablespoon of salt.
+2. **Toast the crumbs.** Warm 1 tablespoon of the oil in the frying pan over medium heat. Stir the crumbs for 3 to 4 minutes, until brown and crunchy. Tip them into a bowl. Wipe the pan.
+3. **Start the sauce.** Cook the onion in the other 2 tablespoons of oil with the ½ teaspoon of salt for 8 minutes, until soft and gold. Add the garlic and chili and stir 1 minute.
+4. **Pasta in**, now. Cook it as the packet says, and take it out 1 minute early.
+5. **Add the tomatoes** to the sauce. Cook 6 to 8 minutes, until they fall apart.
+6. **Join them.** Save a mug of the pasta water. Move the spaghetti to the frying pan with tongs, add 150 ml of the water, and toss over high heat for 1 minute, until the sauce is glossy. If the pan is too full, do this in the empty pasta pot.
+7. **Spinach, then sardines.** Fold in the spinach by handfuls until it wilts. Break the sardines into big pieces and turn them in gently for 1 minute, just to warm them. Bones too. They're soft.
+8. **Finish** off the heat with the grated peel and juice of half the lemon, the pepper and the herbs. The other half goes to the table in wedges. Crumbs on top of each plate, at the last second.
+9. **Leftovers** go in the fridge within two hours, with the crumbs kept apart. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until steaming.
 
-## Preparation Method
+## Why it works
 
-1. Bring a large pot of salted water to a boil. Add whole grain pasta and cook according to package instructions until al dente.
-2. While pasta cooks, heat olive oil in a large skillet over medium heat.
-3. Add onions and sauté until translucent, about 3–4 minutes.
-4. Add garlic and cook for another minute until fragrant.
-5. Add tomatoes and cook for 3–4 minutes until they begin to break down.
-6. Add flaked sardines and cook for 2–3 minutes until heated through.
-7. Add spinach or arugula in the last minute of cooking, stirring until wilted.
-8. Drain cooked pasta, reserving a small amount of pasta water.
-9. Add pasta to the skillet with sardine mixture, tossing to combine. Add a splash of pasta water if needed.
-10. Remove from heat, add lemon juice, fresh herbs, and season with salt, black pepper, and optional red pepper flakes.
-11. Serve immediately.
+**The cloudy water is an ingredient.** Pasta leaves starch in its water, and [that starch helps the oil and the liquid hold together](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce). It's the difference between a sauce and a puddle.
 
-## Optional Modifications & Variations
+**Eat the bones.** They soften in the tin. That's why [about 85 g of sardines, tinned with their bones, has around 325 mg of calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/), a quarter of a day's worth.
 
-* **Enhanced Vegetables**: Add bell peppers, mushrooms, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Increase sardine quantity or add additional protein sources.
-* **Spice Variations**: Add capers, olives, or other Mediterranean flavors for additional complexity.
-* **Lower Calorie**: Use sardines in water, reduce olive oil, or increase vegetable content.
-* **Additional Micronutrients**: Include additional vegetables or serve with a side salad for more vitamins and minerals.
+**A strong pasta wants a strong sauce.** In Calabria there's one, stroncatura, first made from leftover flour: [wholewheat, rye and sometimes carob. It needs a powerful sauce](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves). Sardines qualify.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Closer to Palermo:** add 1 small fennel bulb, sliced thin, with the onion, 30 g of raisins and 20 g of pine nuts. That's about 65 kcal more each, and pine nuts are tree nuts.
+- **Sardines in water:** same amount. Add 1 more tablespoon of oil at the end.
+- **Without fish:** use a can (240 g drained) of white beans and 1 tablespoon of capers for the sardines.
 
-* Energy (kcal): ~500–600
-* Protein: ~30–35 g
-* Carbohydrates: ~60–70 g
-* Dietary Fiber: ~8–10 g
-* Fat: ~15–20 g (including ~1–2 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~6–8 μg), Vitamin D (~200–300 IU), Selenium (~50–60 μg), Calcium (~300–400 mg if bones consumed), Omega-3 EPA+DHA (~1–1.5 g)
+## What's in a portion
 
----
+One of 4 portions, with the crumbs, all the oil and the ½ teaspoon of salt counted:
 
-# פסטה סרדינים וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 570 kcal | 30 g | 74 g, fibre included | 11 g | 20 g | 570 mg (1.5 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+It also has about 340 mg of calcium, if you eat the bones. Added up from USDA figures for each ingredient. The salt that the pasta takes from its water isn't counted, so the real sodium is a bit higher.
 
-ארוחה זו משלבת דגים שמנוניים עשירים בחומצות שומן אומגה-3 עם פסטה דגנים מלאים וירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, אומגה-3 ארוכות שרשרת, פחמימות מורכבות ומיקרונוטריאנטים שונים.
+## From my kitchen
 
-סרדינים מספקים חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום וסידן (כאשר עצמות נצרכות). פסטה דגנים מלאים תורמת פחמימות מורכבות, ויטמיני B, סיבים וחלבון נוסף. ירקות מספקים ויטמין C, סיבים ונוגדי חמצון שונים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם איכות חלבון מעולה ותכולת אומגה-3. השומנים הבריאים מסרדינים משפרים ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Wikipedia: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): the dish from Palermo
+- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
+- [Milk Street: Wholewheat pasta in Calabria](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): strong pasta, strong sauce
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא**: סרדינים מספקים כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **חומצות שומן אומגה-3**: EPA ו-DHA מסרדינים בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים מסרדינים משפרים ספיגת ויטמינים מסיסי שומן וקרוטנואידים מירקות.
-- **זמינות ביולוגית של סידן**: כאשר עצמות סרדינים נצרכות (כמו בסרדינים משומרים), הן מספקות סידן זמין ביולוגית מאוד. ויטמין D מסרדינים משפר ספיגת סידן.
-- **סיבים ושובע**: השילוב של חלבון, פחמימות מורכבות וסיבים מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פסטה דגנים מלאים (ספגטי, פנה או פוזילי)
-2. 100–120 גרם סרדינים משומרים בשמן זית או מים, מסוננים ומפוררים
-3. 2 עגבניות בינוניות, חתוכות לקוביות
-4. 2–3 שיני שום, קצוצות
-5. 1 בצל קטן, חתוך לקוביות
-6. 100 גרם תרד טרי או ארוגולה
-7. 2–3 כפות שמן זית
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (פטרוזיליה או שמיר)
-10. מלח ופלפל שחור, לפי הטעם
-11. אופציונלי: פתיתי פלפל אדום
-
-## אופן ההכנה
-
-1. מביאים סיר גדול של מים מומלחים לרתיחה. מוסיפים פסטה דגנים מלאים ומבשלים לפי הוראות האריזה עד אל דנטה.
-2. בזמן שהפסטה מתבשלת, מחממים שמן זית במחבת גדולה על אש בינונית.
-3. מוסיפים בצלים ומטגנים עד שקיפות, כ־3–4 דקות.
-4. מוסיפים שום ומבשלים עוד דקה עד ריחניות.
-5. מוסיפים עגבניות ומבשלים 3–4 דקות עד שהן מתחילות להתפרק.
-6. מוסיפים סרדינים מפוררים ומבשלים 2–3 דקות עד חימום מלא.
-7. מוסיפים תרד או ארוגולה בדקה האחרונה של הבישול, מערבבים עד התרככות.
-8. מסננים פסטה מבושלת, שומרים כמות קטנה של מי פסטה.
-9. מוסיפים פסטה למחבת עם תערובת סרדינים, מערבבים לאיחוד. מוסיפים שפריץ של מי פסטה אם נדרש.
-10. מסירים מהאש, מוסיפים מיץ לימון, עשבי תיבול טריים, ומתבלים במלח, פלפל שחור ופתיתי פלפל אדום אופציונליים.
-11. מגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת פלפלים, פטריות או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות סרדינים או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת קפריס, זיתים או טעמים ים תיכוניים אחרים למורכבות נוספת.
-* **קלוריות נמוכות יותר**: שימוש בסרדינים במים, הפחתת שמן זית, או הגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות נוספים או הגשה עם סלט צד לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~500–600
-* חלבון: ~30–35 גרם
-* פחמימות: ~60–70 גרם
-* סיבים תזונתיים: ~8–10 גרם
-* שומן: ~15–20 גרם (כולל ~1–2 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~6–8 מיקרוגרם), ויטמין D (~200–300 IU), סלניום (~50–60 מיקרוגרם), סידן (~300–400 מ"ג אם עצמות נצרכות), אומגה-3 EPA+DHA (~1–1.5 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

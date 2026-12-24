@@ -1,132 +1,83 @@
 ---
 title: "Mackerel with Quinoa and Vegetables"
-description: "Mackerel with Quinoa and Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Crisp-skinned mackerel fillets over hot lemony quinoa with broccoli, pepper and carrot."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Mackerel with Quinoa and Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+The hot version of [the mackerel salad](./mackerel_quinoa_salad.md). A mackerel fillet is thin, so the whole fish part takes about ten minutes. Have everything else ready, call people to the table, and only then turn on the pan.
 
-This meal combines oily fish rich in omega-3 fatty acids with complete plant protein and vegetables to create a nutritionally complete dish. The combination provides complete protein from both sources, long-chain omega-3s, and various micronutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 40 minutes | 45 minutes | 2 days in the fridge | Not cooked yet |
 
-Mackerel provides complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, and various minerals. Quinoa provides complete plant protein, complex carbohydrates, fiber, magnesium, and various B vitamins. Vegetables provide vitamin C, fiber, and various antioxidants.
+**Contains:** fish.
 
-The combination creates a balanced meal with excellent protein quality and omega-3 content. The healthy fats from mackerel enhance absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 240 g (1⅓ cups) quinoa
+- 530 ml (2¼ cups) water
+- 4.5 g (¾ teaspoon) fine salt
+- 40 g (3 tablespoons) olive oil
+- 150 g carrots (1 big one), in thin sticks
+- 400 g broccoli, in small florets
+- 150 g red pepper (1 medium), in strips
+- 2 garlic cloves, chopped
+- 500 g fresh mackerel fillets, skin on, thawed in the fridge if frozen
+- 1 lemon
+- ½ teaspoon black pepper
+- Optional: a handful of dill or parsley, chopped
 
-- **Complete Protein from Multiple Sources**: Both mackerel and quinoa provide complete proteins, ensuring optimal amino acid availability.
-- **Omega-3 Fatty Acids**: EPA and DHA from mackerel have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Fat-Soluble Vitamin Absorption**: The healthy fats from mackerel enhance absorption of carotenoids and fat-soluble vitamins from vegetables.
-- **Antioxidant Synergy**: Omega-3 fatty acids work synergistically with antioxidants from vegetables to reduce inflammation and oxidative stress.
-- **Fiber and Gut Health**: Quinoa and vegetables provide fiber that supports digestive health.
+A 2-litre pot with a lid, a fine sieve, a wide pan with a lid for the vegetables, and a 28 cm frying pan for the fish.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g mackerel fillets
-2. 100–150 g (½–¾ cup) uncooked quinoa
-3. 200 g broccoli florets
-4. 1 bell pepper (any color), sliced
-5. 1 medium carrot, julienned
-6. 2–3 tablespoons olive oil
-7. 2 cloves garlic, minced
-8. 1 lemon, juiced
-9. Fresh herbs (dill, parsley, or cilantro)
-10. Salt and black pepper, to taste
+1. **Cook the quinoa.** Rinse it in the sieve for a minute. Bring it to a boil with the water and a third of the salt. Turn the heat to low, cover, and cook 15 minutes. Rest it 5 minutes with the lid on.
+2. **Cook the vegetables.** Warm 1 tablespoon of the oil over medium-high heat. Add the carrots, broccoli and another third of the salt, and toss 2 minutes. Add 4 tablespoons of water, cover, and cook 3 minutes. Take off the lid, add the red pepper and garlic, and toss 2 minutes more, until the water is gone. Keep warm.
+3. **Dress the quinoa.** Fluff it with 1 tablespoon of oil, the juice of half the lemon, the black pepper and the herbs.
+4. **Dry the fish.** Take the mackerel out of the fridge only now. Pat it very dry, the skin above all. Cut three shallow lines in the skin of each fillet, so it doesn't curl. Sprinkle with the last of the salt. Wash your hands, the board and the knife.
+5. **Fry it.** Heat half of the last tablespoon of oil over medium-high heat. Lay in half the fillets skin side down and press gently for 10 seconds. Cook 3 to 4 minutes, until the skin is crisp and the flesh has turned pale almost to the top. Turn for 1 minute, with a clean spatula. It's done when it's no longer see-through and [separates easily with a fork. A thermometer reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Keep the first ones skin side up on a warm plate, and do the rest with the other half of the oil. Wash your hands again after the raw ones.
+6. **Serve at once**, skin side up, with lemon wedges.
+7. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), cold or heated until it steams all through. Spread the quinoa on a plate first, so it cools fast.
 
-## Preparation Method
+## Why it works
 
-1. Rinse quinoa thoroughly and cook according to package instructions until fluffy. Allow to cool slightly.
-2. While quinoa cooks, preheat oven to 200°C (400°F) or prepare a pan for stovetop cooking.
-3. Season mackerel fillets with salt, black pepper, and half of the lemon juice.
-4. Cook mackerel: For oven method, place on a baking sheet and roast for 12–15 minutes until fish flakes easily. For stovetop, heat olive oil in a pan and cook for 4–5 minutes per side.
-5. While fish cooks, heat remaining olive oil in a separate pan. Add garlic and stir for 30 seconds.
-6. Add vegetables (broccoli, bell pepper, carrot) and sauté for 4–5 minutes until tender but still crisp.
-7. Fluff cooked quinoa with a fork and season with remaining lemon juice, salt, and pepper.
-8. Serve mackerel alongside quinoa and vegetables, garnishing with fresh herbs.
+**Out of the fridge last.** Mackerel that gets warm can build up histamine, which [cooking doesn't destroy](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid) and which can feel like an allergic attack. So buy it cold, carry it home cold, and keep it cold until the pan is hot.
 
-## Optional Modifications & Variations
+**Dry skin, crisp skin.** [Pat it dry first](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel), says Great British Chefs. Water has to boil off before anything can brown.
 
-* **Enhanced Vegetables**: Add additional vegetables such as asparagus, zucchini, or mushrooms for more variety and nutrients.
-* **Higher Protein**: Increase mackerel portion or add additional protein sources.
-* **Spice Variations**: Add paprika, cumin, or other spices for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and focus on baking/steaming without additional fats.
-* **Additional Micronutrients**: Include leafy greens or other vegetables for additional vitamins and minerals.
+**Fish and omega-3.** Mackerel is one of [the main foods with the omega-3 fats EPA and DHA](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/). The body makes only very small amounts of them from the kind in walnuts and flax.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **In the oven:** bake the fillets skin side down at 200°C for 8 to 12 minutes. Softer skin, less smoke.
+- **Other fish:** use 500 g of fresh sardine or sea bream fillets the same way. Sardines take about 3 minutes in all. Keep both just as cold.
+- **Bulgur for quinoa:** use 240 g of fine or medium bulgur. Add the salt meant for the quinoa, pour over 360 ml of boiling water, cover, and leave 20 minutes. It contains gluten.
 
-* Energy (kcal): ~500–600
-* Protein: ~35–40 g
-* Carbohydrates: ~40–50 g
-* Dietary Fiber: ~8–10 g
-* Fat: ~20–25 g (including ~2–3 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~8–10 μg), Vitamin D (~400–600 IU), Selenium (~50–60 μg), Vitamin C (~80–100 mg), Omega-3 EPA+DHA (~1.5–2 g)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# מקרל עם קינואה וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 630 kcal | 35 g | 52 g, fibre included | 9 g | 32 g | 610 mg (1.6 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+A little under half of the energy is fat, most of it from the fish and the olive oil. Added up from USDA figures for raw Atlantic mackerel and dry quinoa. Black pepper and herbs are left out.
 
-ארוחה זו משלבת דגים שמנוניים עשירים בחומצות שומן אומגה-3 עם חלבון צמחי מלא וירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא משני המקורות, אומגה-3 ארוכות שרשרת ומיקרונוטריאנטים שונים.
+## From my kitchen
 
-מקרל מספק חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום ומינרלים שונים. קינואה מספקת חלבון צמחי מלא, פחמימות מורכבות, סיבים, מגנזיום וויטמיני B שונים. ירקות מספקים ויטמין C, סיבים ונוגדי חמצון שונים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם איכות חלבון מעולה ותכולת אומגה-3. השומנים הבריאים ממקרל משפרים ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Great British Chefs: How to cook mackerel](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel): freshness and dry skin
+- [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא ממקורות מרובים**: גם מקרל וגם קינואה מספקים חלבונים מלאים, מוודאים זמינות אופטימלית של חומצות אמינו.
-- **חומצות שומן אומגה-3**: EPA ו-DHA ממקרל בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים ממקרל משפרים ספיגת קרוטנואידים וויטמינים מסיסי שומן מירקות.
-- **סינרגיה נוגדת חמצון**: חומצות שומן אומגה-3 עובדות בסינרגיה עם נוגדי חמצון מירקות להפחתת דלקת ולחץ חמצוני.
-- **סיבים ובריאות מעי**: קינואה וירקות מספקים סיבים התומכים בבריאות מערכת עיכול.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פילה מקרל
-2. 100–150 גרם (½–¾ כוס) קינואה לא מבושלת
-3. 200 גרם פרחי ברוקולי
-4. 1 פלפל (כל צבע), חתוך לפרוסות
-5. 1 גזר בינוני, חתוך לג'וליאן
-6. 2–3 כפות שמן זית
-7. 2 שיני שום, קצוצות
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (שמיר, פטרוזיליה או כוסברה)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. שוטפים קינואה היטב ומבשלים לפי הוראות האריזה עד פריכה. נותנים להתקרר מעט.
-2. בזמן שהקינואה מתבשלת, מחממים תנור מראש ל־200°C או מכינים מחבת לבישול על הכיריים.
-3. מתבלים פילה מקרל במלח, פלפל שחור וחצי ממיץ הלימון.
-4. מבשלים מקרל: לשיטת תנור, מניחים על תבנית אפייה ואופים 12–15 דקות עד שהדג מתפרק בקלות. לכיריים, מחממים שמן זית במחבת ומבשלים 4–5 דקות לכל צד.
-5. בזמן שהדג מתבשל, מחממים שמן זית נותר במחבת נפרדת. מוסיפים שום ומערבבים 30 שניות.
-6. מוסיפים ירקות (ברוקולי, פלפל, גזר) ומטגנים 4–5 דקות עד רכות אך עדיין פריכים.
-7. מפוררים קינואה מבושלת עם מזלג ומתבלים במיץ לימון נותר, מלח ופלפל.
-8. מגישים מקרל לצד קינואה וירקות, מעוטרים בעשבי תיבול טריים.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו אספרגוס, קישואים או פטריות למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת מקרל או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פפריקה, כמון או תבלינים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והתמקדות באפייה/אידוי ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים או ירקות אחרים לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~500–600
-* חלבון: ~35–40 גרם
-* פחמימות: ~40–50 גרם
-* סיבים תזונתיים: ~8–10 גרם
-* שומן: ~20–25 גרם (כולל ~2–3 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~8–10 מיקרוגרם), ויטמין D (~400–600 IU), סלניום (~50–60 מיקרוגרם), ויטמין C (~80–100 מ"ג), אומגה-3 EPA+DHA (~1.5–2 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

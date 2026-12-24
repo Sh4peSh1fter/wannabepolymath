@@ -1,124 +1,78 @@
 ---
 title: "Sardines on Whole Grain Toast"
-description: "Sardines on Whole Grain Toast — a nutrient-dense, science-based healthy recipe."
+description: "Tinned sardines on crisp toast with tomato, onion and lemon, lunch for two in 10 minutes."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Sardines on Whole Grain Toast
 
-## Scientific Rationale & Nutrient Synergy
+People have been putting fish in tins [since 1824, in Nantes, France](https://www.saveur.com/sardine-portuguese-national-icon), and nobody has found a faster lunch since. Rub the toast with tomato, be generous with the lemon, and use the good tins.
 
-This simple yet nutrient-dense meal combines oily fish with whole grains to create a balanced dish rich in omega-3 fatty acids, complete protein, B vitamins, and various minerals. The combination optimizes nutrient absorption and provides sustained energy release.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 2 | 10 minutes | 10 minutes | Eat it now | Not cooked yet |
 
-Sardines provide complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, calcium (when bones are consumed), and various other nutrients. They are one of the most sustainable fish choices and are low in mercury due to their small size and short lifespan. Whole grain bread contributes complex carbohydrates, B vitamins, fiber, and additional protein that complements the fish protein.
+**Contains:** fish, gluten (bread). Many breads also have sesame, milk or soy, so check the packet.
 
-The combination creates a balanced meal where protein and healthy fats slow carbohydrate digestion, moderating glycemic response. The healthy fats from sardines enhance absorption of any fat-soluble vitamins present.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 30 g red onion (a quarter of one), sliced as thin as you can
+- 4 teaspoons lemon juice, from 1 lemon
+- 4 slices wholewheat or rye bread (about 160 g)
+- 1 garlic clove, cut in half
+- 150 g tomato (1 big ripe one), cut in half
+- 180 g drained sardines in olive oil (2 to 3 tins), and 14 g (1 tablespoon) of the oil from the tin
+- A handful of parsley or dill, chopped
+- Black pepper
+- Optional: 1 tablespoon of capers
 
-- **Complete Protein**: Sardines provide all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Omega-3 Fatty Acids**: EPA and DHA from sardines have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Calcium Bioavailability**: When sardine bones are consumed (as in canned sardines), they provide highly bioavailable calcium. Vitamin D from sardines enhances calcium absorption.
-- **B Vitamin Synergy**: Sardines provide B12 (only in animal foods) while whole grains contribute other B vitamins, creating a comprehensive B-complex profile.
-- **Selenium and Antioxidant Support**: Sardines provide selenium, which works as part of antioxidant enzyme systems in the body.
-- **Protein-Carbohydrate Balance**: The protein and fats from sardines slow carbohydrate digestion from bread, providing sustained energy release and moderating glycemic response.
+A toaster and a small bowl.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 2 slices whole grain bread
-2. 100–120 g canned sardines in olive oil or water (approximately 1 small can)
-3. 1–2 tablespoons extra virgin olive oil (if sardines are in water)
-4. 1 lemon, juiced
-5. Fresh herbs (parsley, dill, or chives), chopped
-6. Black pepper, to taste
-7. Optional: sliced red onion, capers, or cherry tomatoes
+1. **Calm the onion.** Mix it with half the lemon juice in the small bowl and leave it while you do the rest.
+2. **Toast the bread** well. Soft toast loses this battle.
+3. **Rub it.** While it's hot, rub each slice once with the garlic, then hard with the cut tomato, until the bread is damp and stained with tomato. Chop what's left of the tomato and put it on top.
+4. **Add the sardines.** Open them flat or break them in big pieces. Leave the bones in.
+5. **Finish** with the spoon of oil, the onion, the rest of the lemon juice, the herbs, plenty of black pepper, and capers if you like. No salt. The tin has it.
+6. **An open tin** doesn't go back in the fridge as it is. Move leftover sardines to a closed box in the fridge, and [eat them within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely).
 
-## Preparation Method
+## Why it works
 
-1. Toast whole grain bread until golden and crisp.
-2. If using sardines in water, drain and drizzle with olive oil. If using sardines in olive oil, drain excess oil or use as is.
-3. Arrange sardines on top of toasted bread, breaking them into smaller pieces if desired.
-4. Drizzle with fresh lemon juice and sprinkle with black pepper.
-5. Garnish with fresh herbs and any optional toppings (red onion, capers, tomatoes).
-6. Serve immediately while toast is still warm.
+**The bones are worth it.** They soften in the tin until you hardly notice them. [About 85 g of sardines with their bones has around 325 mg of calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/), a quarter of a day's worth.
 
-## Optional Modifications & Variations
+**Oily fish without a pan.** Sardines are one of [the main foods with the omega-3 fats EPA and DHA](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/). They're also on [the FDA's list of best choices, fish that are lower in mercury](https://www.fda.gov/food/consumers/advice-about-eating-fish), the one made for pregnancy, breastfeeding and children.
 
-* **Enhanced Vegetables**: Add sliced avocado for additional healthy fats and potassium, or include a side salad for more vegetables and fiber.
-* **Higher Protein**: Increase sardine quantity or add a hard-boiled egg for additional complete protein.
-* **Spice Variations**: Add chili flakes, smoked paprika, or fresh herbs for additional flavor complexity.
-* **Lower Calorie**: Use sardines in water instead of oil and reduce or eliminate additional olive oil.
-* **Additional Micronutrients**: Include leafy greens or microgreens for additional vitamins and minerals.
+**Lemon, a lot of it.** Sardines are fat and salty, and lemon is neither. That's the whole theory.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Hot:** put the toasts with sardines under the grill for 2 minutes, and add the onion after.
+- **Spread:** mash the sardines with 60 g of plain yogurt and 1 teaspoon of mustard. Milder, good for doubters. It contains milk and mustard.
+- **In water or tomato sauce:** both work. With the ones in water, use a spoon of ordinary olive oil in step 5.
 
-* Energy (kcal): ~300–400
-* Protein: ~20–25 g
-* Carbohydrates: ~25–30 g
-* Dietary Fiber: ~4–6 g
-* Fat: ~12–18 g (including ~1–2 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~6–8 μg), Vitamin D (~200–300 IU), Selenium (~40–50 μg), Calcium (~300–400 mg if bones consumed), Omega-3 EPA+DHA (~1–1.5 g)
+## What's in a portion
 
----
+One of 2 portions: two slices, half the sardines and half the oil:
 
-# סרדינים על טוסט דגנים מלאים
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 470 kcal | 33 g | 39 g, fibre included | 6 g | 20 g | 650 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+It also has close to 500 mg of calcium, bones included. Added up from USDA figures for each ingredient. Capers and pepper are left out.
 
-ארוחה פשוטה אך צפופה תזונתית זו משלבת דגים שמנוניים עם דגנים מלאים ליצירת מנה מאוזנת עשירה בחומצות שומן אומגה-3, חלבון מלא, ויטמיני B ומינרלים שונים. השילוב ממטב ספיגת רכיבים תזונתיים ומספק שחרור אנרגיה מתמשך.
+## From my kitchen
 
-סרדינים מספקים חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום, סידן (כאשר עצמות נצרכות) ורכיבים תזונתיים אחרים שונים. הם אחת מבחירות הדגים הקיימות ביותר ונמוכים בכספית בשל גודלם הקטן ואורך חייהם הקצר. לחם דגנים מלאים תורם פחמימות מורכבות, ויטמיני B, סיבים וחלבון נוסף המשלים את חלבון הדגים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון ושומנים בריאים מאטים עיכול פחמימות, מאזנים תגובה גליקמית. השומנים הבריאים מסרדינים משפרים ספיגת כל ויטמינים מסיסי שומן קיימים.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Saveur: How the sardine became a Portuguese icon](https://www.saveur.com/sardine-portuguese-national-icon): Nantes, Portugal and two centuries of tins
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
+- [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
+- [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): fish lower in mercury
 
-- **חלבון מלא**: סרדינים מספקים כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **חומצות שומן אומגה-3**: EPA ו-DHA מסרדינים בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **זמינות ביולוגית של סידן**: כאשר עצמות סרדינים נצרכות (כמו בסרדינים משומרים), הן מספקות סידן זמין ביולוגית מאוד. ויטמין D מסרדינים משפר ספיגת סידן.
-- **סינרגיה ויטמיני B**: סרדינים מספקים B12 (רק במזונות בעלי חיים) בעוד שדגנים מלאים תורמים ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **סלניום ותמיכה נוגדת חמצון**: סרדינים מספקים סלניום, העובד כחלק ממערכות אנזימים נוגדי חמצון בגוף.
-- **איזון חלבון-פחמימה**: החלבון והשומנים מסרדינים מאטים עיכול פחמימות מלחם, מספקים שחרור אנרגיה מתמשך ומאזנים תגובה גליקמית.
-
-## מצרכים (מתכון בסיס)
-
-1. 2 פרוסות לחם דגנים מלאים
-2. 100–120 גרם סרדינים משומרים בשמן זית או מים (כ־1 פחית קטנה)
-3. 1–2 כפות שמן זית כתית מעולה (אם סרדינים במים)
-4. 1 לימון, סחוט
-5. עשבי תיבול טריים (פטרוזיליה, שמיר או עירית), קצוצים
-6. פלפל שחור, לפי הטעם
-7. אופציונלי: בצל אדום חתוך, קפריס או עגבניות שרי
-
-## אופן ההכנה
-
-1. קולים לחם דגנים מלאים עד זהוב ופריך.
-2. אם משתמשים בסרדינים במים, מסננים ומזלפים שמן זית. אם משתמשים בסרדינים בשמן זית, מסננים שמן עודף או משתמשים כמו שהם.
-3. מסדרים סרדינים מעל טוסט, שוברים לחתיכות קטנות יותר אם רצוי.
-4. מזלפים מיץ לימון טרי ומפזרים פלפל שחור.
-5. מעוטרים בעשבי תיבול טריים וכל תוספות אופציונליות (בצל אדום, קפריס, עגבניות).
-6. מגישים מיד בעוד הטוסט עדיין חם.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת אבוקדו חתוך לשומנים בריאים ואשלגן נוספים, או כלילת סלט צד ליותר ירקות וסיבים.
-* **חלבון גבוה יותר**: הגדלת כמות סרדינים או הוספת ביצה קשה לחלבון מלא נוסף.
-* **וריאציות תבלינים**: הוספת פתיתי צ'ילי, פפריקה מעושנת או עשבי תיבול טריים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: שימוש בסרדינים במים במקום שמן והפחתת או ביטול שמן זית נוסף.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים או מיקרו-ירקות לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~300–400
-* חלבון: ~20–25 גרם
-* פחמימות: ~25–30 גרם
-* סיבים תזונתיים: ~4–6 גרם
-* שומן: ~12–18 גרם (כולל ~1–2 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~6–8 מיקרוגרם), ויטמין D (~200–300 IU), סלניום (~40–50 מיקרוגרם), סידן (~300–400 מ"ג אם עצמות נצרכות), אומגה-3 EPA+DHA (~1–1.5 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
