@@ -1,138 +1,87 @@
 ---
 title: "Black Bean and Vegetable Soup"
-description: "Black Bean and Vegetable Soup — a nutrient-dense, science-based healthy recipe."
+description: "A dark, thick black bean soup with cumin, peppers and lime, cooked from dried beans and their own inky broth."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Black Bean and Vegetable Soup
 
-## Scientific Rationale & Nutrient Synergy
+Black beans make their own stock. It comes out almost black, and it is tempting to pour it down the sink. This recipe keeps it. The base of slowly cooked onion, garlic and pepper is borrowed from Cuba, where [a sofrito like this is the key to good black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/).
 
-This plant-based soup combines legumes with vegetables to create a nutrient-dense meal rich in protein, fiber, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 2 hours, plus a night of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Black beans provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), magnesium, and various antioxidants including anthocyanins. Vegetables contribute various micronutrients: tomatoes provide lycopene and vitamin C, bell peppers contribute vitamin C and carotenoids, carrots provide beta-carotene, and celery contributes vitamin K.
+**Contains:** celery.
 
-The combination creates a balanced meal with good satiety. The vitamin C from vegetables enhances absorption of non-heme iron from black beans.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried black beans
+- 1 bay leaf
+- 27 g (2 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 150 g red or green pepper (1 medium), diced
+- 200 g carrots (2 medium), diced
+- 100 g celery (2 stalks), diced
+- 6 g (1 teaspoon) fine salt
+- 5 garlic cloves, chopped
+- 2 teaspoons ground cumin
+- 250 g tomatoes (2 medium), diced
+- ¼ teaspoon black pepper
+- 1 lime or lemon, in wedges
+- Optional: a handful of fresh coriander or parsley
 
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (tomatoes, bell peppers) enhances absorption of non-heme iron from black beans. The acidic cooking environment further supports iron bioavailability.
-- **Fiber and Gut Health**: The combination of soluble fiber from beans and insoluble fiber from vegetables supports digestive health and provides prebiotic substrates.
-- **Lycopene Bioavailability**: The cooking process and minimal fat content enhance lycopene absorption from tomatoes.
-- **Beta-Carotene Absorption**: The minimal fat content can be enhanced with healthy fats to improve beta-carotene absorption from carrots.
-- **Antioxidant Synergy**: Anthocyanins from black beans combine with antioxidants from vegetables to create a multi-layered antioxidant defense system.
+A heavy 4-litre pot with a lid, a big bowl and a colander.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried black beans, soaked overnight, or 400 g (2 cups) cooked
-2. 2 medium tomatoes, diced
-3. 1 bell pepper (any color), diced
-4. 2 medium carrots, diced
-5. 2 stalks celery, diced
-6. 1 large onion, diced
-7. 3–4 cloves garlic, minced
-8. 1.5 liters vegetable stock or water
-9. 2 tablespoons olive oil
-10. 1 bay leaf
-11. 1 teaspoon ground cumin
-12. Fresh herbs (cilantro or parsley)
-13. Salt and black pepper, to taste
+1. **Soak.** The night before, cover the beans with 1.5 litres of cold water. Leave 8 to 12 hours, in the fridge if your kitchen is hot. Pour that water away and rinse.
+2. **Boil hard for 30 minutes.** Put the beans in the pot with 2 litres of fresh water and the bay leaf. Count the 30 minutes from when it really bubbles. Raw dried beans carry lectins, natural proteins that can make you very sick, and [soaking, fresh water and a proper boil take care of them](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Don't leave this job to a slow cooker. Health Canada warns that [they don't get hot enough for red kidney beans](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html), and the same care makes sense here.
+3. **Simmer until creamy.** Lower the heat, half-cover, and cook 30 to 60 minutes more. Keep the beans covered, and top up with boiling water. Squash a few beans. There should be no chalky middle.
+4. **Save the black broth.** Drain the beans over a bowl and fish out the bay leaf. You need 1 litre of broth, so top it up with water if you have less. Wipe out the pot.
+5. **Make the base.** Warm the oil over medium heat. Cook the onion, pepper, carrots, celery and salt for 12 minutes, until soft and starting to turn golden.
+6. **Add the garlic and cumin** and stir for 1 minute, until it smells like dinner.
+7. **Put it together.** Add the tomatoes, beans and broth. Simmer 20 minutes.
+8. **Thicken.** Mash a third of the beans in the pot with a potato masher, or give a stick blender five short bursts. Taste for salt and add the pepper.
+9. **Serve** with herbs and a good squeeze of lime in each bowl.
+10. **Cool leftovers quickly** in shallow boxes and chill within two hours. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until steaming all through.
 
-## Preparation Method
+## Why it works
 
-1. If using dried beans, soak overnight (at least 8 hours), then drain and rinse. This reduces phytates and improves digestibility.
-2. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic, carrots, and celery, continue sautéing for another 5 minutes until vegetables begin to soften.
-4. Add tomatoes and bell pepper, cook for 3–4 minutes until vegetables begin to break down.
-5. Add black beans, vegetable stock or water, bay leaf, and cumin. Bring to a boil.
-6. Reduce heat to low, cover, and simmer for 45–60 minutes (if using pre-cooked beans) or 1.5–2 hours (if using soaked dried beans), until beans are tender.
-7. Remove bay leaf, season with salt and black pepper to taste.
-8. Serve hot, garnished with fresh herbs, optionally with whole grain bread for complete protein complementarity.
+**Two waters, two fates.** The soaking water goes out, for safety. The cooking water stays, for flavour. When food scientists compared them, [the boiling water held more of the beans' phenolics](https://pubmed.ncbi.nlm.nih.gov/18298732/), a big family of plant compounds, than the soaking water did. That is no promise that you'll be healthier. It does make the soup beautifully dark.
 
-## Optional Modifications & Variations
+**Lime at the table.** Beans have iron in [a form the body finds harder to take up](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). [Vitamin C helps with that, and heat destroys some of it](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). So the lime goes in last.
 
-* **Enhanced Vegetables**: Add additional vegetables such as corn, zucchini, or sweet potatoes for more variety and nutrients.
-* **Higher Protein**: Increase bean quantity or add additional legumes for more protein.
-* **Spice Variations**: Add chili powder, paprika, or other spices for additional flavor and potential health benefits.
-* **Lower Sodium**: Use low-sodium vegetable stock or water, and reduce salt quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last 10 minutes of cooking for additional vitamins and minerals.
+## Make it yours
 
-## Nutritional Values (Estimated — Base Recipe Only)
+- **No time to soak?** Use 2 cans (400 g each) of black beans with their liquid. Skip steps 1 to 4, add 700 ml of water in step 7, and leave the salt out until you taste.
+- **Smoky and hot:** add 1 teaspoon of smoked paprika and a pinch of chili with the cumin.
+- **Rice on the side:** 50 g of dry rice a person adds about 180 calories. Chill cooked rice faster than the soup, [ideally within one hour, and eat it within 24](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice).
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+## What's in a portion
 
-* Energy (kcal): ~200–250
-* Protein: ~12–15 g
-* Carbohydrates: ~30–35 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~5–7 g
-* Key Micronutrients: Iron (~4–5 mg), Folate (~150–200 μg), Vitamin A (~600–800 μg RAE), Vitamin C (~30–40 mg), Potassium (~500–600 mg)
+One of 4 portions, with all the oil and salt counted:
 
----
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 350 kcal | 16 g | 56 g, fibre included | 14 g | 8 g | 650 mg (1.7 g salt) |
 
-# מרק שעועית שחורה וירקות
+Added up from USDA figures for each ingredient, using dried beans. Bay leaf, black pepper, lime and herbs are left out. The World Health Organization suggests [at least 25 g of fibre a day](https://www.who.int/news-room/fact-sheets/detail/healthy-diet), so one bowl gets you more than halfway.
 
-## רציונל מדעי וסינרגיה תזונתית
+## From my kitchen
 
-מרק צמחי זה משלבת קטניות עם ירקות ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+Not cooked yet. Notes will go here.
 
-שעועית שחורה מספקת חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), מגנזיום ונוגדי חמצון שונים כולל אנתוציאנינים. ירקות תורמים מיקרונוטריאנטים שונים: עגבניות מספקות ליקופן וויטמין C, פלפלים תורמים ויטמין C וקרוטנואידים, גזר מספק בטא-קרוטן, וסלרי תורם ויטמין K.
+## Sources
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מירקות משפר ספיגת ברזל לא-הים משעועית שחורה.
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+- [Black bean processing study, 2008](https://pubmed.ncbi.nlm.nih.gov/18298732/): what ends up in the water
+- [Saveur: Cuban-style black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): the sofrito
+- [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the lime helps
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
-
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (עגבניות, פלפלים) משפר ספיגת ברזל לא-הים משעועית שחורה. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים משעועית וסיבים לא מסיסים מירקות תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **זמינות ביולוגית של ליקופן**: תהליך הבישול ותכולת השומן המינימלית משפרים ספיגת ליקופן מעגבניות.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית יכולה להיות משופרת עם שומנים בריאים לשיפור ספיגת בטא-קרוטן מגזר.
-- **סינרגיה נוגדת חמצון**: אנתוציאנינים משעועית שחורה מתחברים עם נוגדי חמצון מירקות ליצירת מערכת הגנה נוגדת חמצון רב-שכבתית.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) שעועית שחורה יבשה, מושרה בין לילה, או 400 גרם (2 כוסות) מבושלת
-2. 2 עגבניות בינוניות, חתוכות לקוביות
-3. 1 פלפל (כל צבע), חתוך לקוביות
-4. 2 גזרים בינוניים, חתוכים לקוביות
-5. 2 גבעולי סלרי, חתוכים לקוביות
-6. 1 בצל גדול, חתוך לקוביות
-7. 3–4 שיני שום, קצוצות
-8. 1.5 ליטר ציר ירקות או מים
-9. 2 כפות שמן זית
-10. 1 עלה דפנה
-11. 1 כפית כמון טחון
-12. עשבי תיבול טריים (כוסברה או פטרוזיליה)
-13. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. אם משתמשים בשעועית יבשה, משרים בין לילה (לפחות 8 שעות), אז מסננים ושוטפים. זה מפחית פיטטים ומשפר עיכול.
-2. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום, גזר וסלרי, ממשיכים לטגן עוד 5 דקות עד שהירקות מתחילים להתרכך.
-4. מוסיפים עגבניות ופלפל, מבשלים 3–4 דקות עד שהירקות מתחילים להתפרק.
-5. מוסיפים שעועית שחורה, ציר ירקות או מים, עלה דפנה וכמון. מביאים לרתיחה.
-6. מנמיכים לאש נמוכה, מכסים ומבשלים 45–60 דקות (אם משתמשים בשעועית מבושלת מראש) או 1.5–2 שעות (אם משתמשים בשעועית יבשה מושרה), עד שהשעועית רכה.
-7. מסירים עלה דפנה, מתבלים במלח ופלפל שחור לפי הטעם.
-8. מגישים חם, מעוטרים בעשבי תיבול טריים, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו תירס, קישואים או בטטות למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות שעועית או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת אבקת צ'ילי, פפריקה או תבלינים אחרים לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **נתרן נמוך יותר**: שימוש בציר ירקות דל נתרן או מים, והפחתת כמות מלח.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) ב־10 הדקות האחרונות של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~200–250
-* חלבון: ~12–15 גרם
-* פחמימות: ~30–35 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~5–7 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), פולאט (~150–200 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין C (~30–40 מ"ג), אשלגן (~500–600 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

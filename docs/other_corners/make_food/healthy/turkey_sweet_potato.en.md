@@ -1,132 +1,84 @@
 ---
 title: "Turkey and Sweet Potato Hash"
-description: "Turkey and Sweet Potato Hash — a nutrient-dense, science-based healthy recipe."
+description: "A one-pan hash of minced turkey and sweet potato with paprika and cumin, good at any hour."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Turkey and Sweet Potato Hash
 
-## Scientific Rationale & Nutrient Synergy
+Hash means chopped-up things fried in a pan. The word comes from the French for "chop", and further back [from an old word for a battle-axe](https://www.merriam-webster.com/dictionary/hash), which is a lot of drama for dinner. It suits breakfast, supper, or the end of the week when the vegetables look tired.
 
-This meal combines lean animal protein with complex carbohydrates and vegetables to create a balanced, nutrient-dense dish. The combination provides complete protein, beta-carotene, B vitamins, and various minerals while supporting stable blood sugar through the complex carbohydrate content.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 3 | 40 minutes | 40 minutes | 2 days in the fridge | Not cooked yet |
 
-Turkey provides complete protein with all essential amino acids, B vitamins (especially B3/niacin, B6, and B12), selenium, zinc, and phosphorus. It is lower in saturated fat compared to red meats while maintaining high protein quality. Sweet potatoes provide complex carbohydrates, beta-carotene (precursor to vitamin A), vitamin C, potassium, and dietary fiber.
+**Contains:** none of the common ones. Egg, if you add one on top.
 
-The combination creates a balanced macronutrient profile: protein from turkey slows carbohydrate digestion, moderating glycemic response from sweet potatoes. The fat content (from cooking oil) enhances absorption of beta-carotene, converting it to vitamin A more efficiently.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 27 g (2 tablespoons) olive oil
+- 600 g sweet potatoes (2 medium), scrubbed or peeled, in 1 cm cubes
+- 4 tablespoons water
+- 400 g minced turkey, with about 7% fat
+- 4.5 g (¾ teaspoon) fine salt
+- 150 g onion (1 medium), diced
+- 150 g red pepper (1 medium), diced
+- 3 garlic cloves, chopped
+- 2 teaspoons sweet paprika
+- 1 teaspoon ground cumin
+- ¼ teaspoon black pepper
+- ½ lemon
+- Optional: a handful of parsley or coriander
 
-- **Beta-Carotene Absorption**: The fat content from cooking oil enhances absorption of beta-carotene from sweet potatoes, converting it to vitamin A more efficiently.
-- **Protein-Carbohydrate Balance**: Turkey's protein slows gastric emptying and carbohydrate digestion, moderating glycemic response from sweet potatoes and providing sustained energy release.
-- **Complete Protein**: Turkey provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **B Vitamin Synergy**: Turkey provides B12 (only in animal foods) and other B vitamins that work synergistically with those in sweet potatoes.
-- **Mineral Absorption**: Animal protein enhances zinc and iron absorption, while vitamin C from sweet potatoes supports iron utilization.
-- **Satiety Support**: The combination of protein, complex carbohydrates, and fiber promotes satiety and helps regulate appetite.
+A wide frying pan (30 cm) with a lid.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200–250 g ground turkey or diced turkey breast
-2. 2 medium sweet potatoes (approximately 400–500 g), peeled and diced into 1 cm cubes
-3. 1 medium onion, diced
-4. 2–3 cloves garlic, minced
-5. 1 bell pepper (any color), diced
-6. 2 tablespoons olive oil or avocado oil
-7. 1 teaspoon paprika
-8. ½ teaspoon cumin
-9. Salt and black pepper, to taste
-10. Fresh herbs (parsley or cilantro), optional
+1. **Steam, then fry.** Heat 1 tablespoon of oil over medium-high heat. Add the sweet potato and the water. Cover for 6 minutes, until a knife just goes in.
+2. **Brown it.** Take the lid off and let the water cook away. Spread the cubes out and fry 6 to 8 minutes. Turn them only two or three times, so they get dark golden sides. Tip them onto a plate.
+3. **Cook the turkey.** Add the second tablespoon of oil and the turkey. Press it flat and leave it 3 minutes to brown, then break it up. Cook 4 to 5 minutes more, until no raw bits are left and the crumbs are [74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Wash the spoon you used on the raw meat.
+4. **Add the onion, pepper and salt.** Cook 5 minutes, until soft.
+5. **Add the garlic and spices.** Stir in the garlic, paprika, cumin and black pepper for 1 minute, until you can smell them.
+6. **Bring the sweet potato back.** Fold it in gently and heat for 2 minutes. Squeeze the lemon over, add the herbs, and eat from the pan if nobody is looking.
+7. **Leftovers** go in the fridge within two hours. [Finish them within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until they steam.
 
-## Preparation Method
+## Why it works
 
-1. Heat oil in a large skillet over medium-high heat.
-2. Add diced sweet potatoes and cook for 8–10 minutes, stirring occasionally, until they begin to soften and develop golden edges.
-3. Add onions and bell pepper, continue cooking for 3–4 minutes until vegetables begin to soften.
-4. Push vegetables to one side of the skillet and add turkey to the other side. Cook turkey, breaking it up if using ground meat, until browned and cooked through (approximately 5–7 minutes).
-5. Add garlic and spices (paprika, cumin, salt, black pepper), stir everything together, and cook for another 2–3 minutes until flavors are well combined.
-6. Reduce heat to medium-low, cover, and cook for an additional 5–7 minutes until sweet potatoes are fully tender.
-7. Remove from heat, garnish with fresh herbs if desired, and serve hot.
+**Water first, colour later.** Raw sweet potato browns on the outside long before the middle is soft. A few minutes under a lid cooks the inside. Then the pan dries out and the outside can brown.
 
-## Optional Modifications & Variations
+**Don't trust the colour of turkey.** Turkey [can stay pink even at a safe temperature, so colour tells you little](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe). In small crumbs it is easy to cook through. If you own a thermometer, push the crumbs into a little heap and check there.
 
-* **Enhanced Vegetables**: Add spinach, kale, or other leafy greens in the last few minutes of cooking for additional vitamins and fiber.
-* **Higher Protein**: Increase turkey quantity or add eggs for additional complete protein.
-* **Spice Variations**: Add chili powder, cayenne, or smoked paprika for additional flavor and potential metabolic benefits.
-* **Lower Carbohydrate**: Reduce sweet potato quantity and increase vegetable content.
-* **Additional Micronutrients**: Include mushrooms for B vitamins and selenium, or add tomatoes for lycopene and vitamin C.
+**That orange is useful.** One whole baked sweet potato gives [more than a full day of vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/). It comes as beta-carotene, which your body turns into the vitamin.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 2–3 servings).
+- **Egg on top:** make 3 dips in the finished hash, crack in 3 eggs, cover, and cook over medium-low heat for 5 to 6 minutes until the yolks are firm. About 70 more calories and 6 g of protein each.
+- **Ordinary potatoes:** same weight, same method, 2 minutes longer under the lid. Less sweet, and almost no vitamin A.
+- **Greens:** stir in 100 g of spinach at step 6 until it wilts.
 
-* Energy (kcal): ~350–450
-* Protein: ~25–30 g
-* Carbohydrates: ~35–45 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin A (~800–1200 μg RAE), Vitamin C (~25–35 mg), Vitamin B12 (~2–3 μg), Selenium (~25–30 μg), Zinc (~3–4 mg), Potassium (~600–800 mg)
+## What's in a portion
 
----
+One of 3 portions, with all the oil and salt counted:
 
-# קציצות הודו ובטטה
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 490 kcal | 31 g | 50 g, fibre included | 9 g | 20 g | 780 mg (2.0 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Black pepper, lemon and herbs are left out.
 
-ארוחה זו משלבת חלבון בעלי חיים רזה עם פחמימות מורכבות וירקות ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, בטא-קרוטן, ויטמיני B ומינרלים שונים תוך תמיכה ברמת סוכר יציבה בדם דרך תכולת פחמימות מורכבות.
+## From my kitchen
 
-הודו מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד B3/ניאצין, B6 ו-B12), סלניום, אבץ וזרחן. הוא נמוך יותר בשומן רווי בהשוואה לבשר אדום תוך שמירה על איכות חלבון גבוהה. בטטות מספקות פחמימות מורכבות, בטא-קרוטן (קודמן לוויטמין A), ויטמין C, אשלגן וסיבים תזונתיים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר פרופיל מאקרונוטריאנטים מאוזן: חלבון מהודו מאט עיכול פחמימות, מאזן תגובה גליקמית מבטטות. תכולת השומן (משמן בישול) משפרת ספיגת בטא-קרוטן, ממירה אותו לוויטמין A ביעילות רבה יותר.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for minced poultry
+- [USDA: Is pink turkey meat safe?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): why colour is not enough
+- [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): the sweet potato number
+- [Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): the battle-axe
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **ספיגת בטא-קרוטן**: תכולת השומן משמן בישול משפרת ספיגת בטא-קרוטן מבטטות, ממירה אותו לוויטמין A ביעילות רבה יותר.
-- **איזון חלבון-פחמימה**: החלבון מהודו מאט התרוקנות קיבה ועיכול פחמימות, מאזן תגובה גליקמית מבטטות ומספק שחרור אנרגיה מתמשך.
-- **חלבון מלא**: הודו מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **סינרגיה ויטמיני B**: הודו מספק B12 (רק במזונות בעלי חיים) וויטמיני B אחרים העובדים בסינרגיה עם אלה שבבטטות.
-- **ספיגת מינרלים**: חלבון בעלי חיים משפר ספיגת אבץ וברזל, בעוד שוויטמין C מבטטות תומך בשימוש בברזל.
-- **תמיכה בשובע**: השילוב של חלבון, פחמימות מורכבות וסיבים מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 200–250 גרם הודו טחון או חזה הודו חתוך לקוביות
-2. 2 בטטות בינוניות (כ־400–500 גרם), מקולפות וחתוכות לקוביות של 1 ס"מ
-3. 1 בצל בינוני, חתוך לקוביות
-4. 2–3 שיני שום, קצוצות
-5. 1 פלפל (כל צבע), חתוך לקוביות
-6. 2 כפות שמן זית או שמן אבוקדו
-7. 1 כפית פפריקה
-8. ½ כפית כמון
-9. מלח ופלפל שחור, לפי הטעם
-10. עשבי תיבול טריים (פטרוזיליה או כוסברה), אופציונלי
-
-## אופן ההכנה
-
-1. מחממים שמן במחבת גדולה על אש בינונית-גבוהה.
-2. מוסיפים בטטות חתוכות לקוביות ומבשלים 8–10 דקות, מערבבים מדי פעם, עד שהן מתחילות להתרכך ומפתחות קצוות זהובים.
-3. מוסיפים בצלים ופלפל, ממשיכים בישול 3–4 דקות עד שהירקות מתחילים להתרכך.
-4. דוחפים ירקות לצד אחד של המחבת ומוסיפים הודו לצד השני. מבשלים הודו, מפוררים אם משתמשים בבשר טחון, עד השחמה ובישול מלא (כ־5–7 דקות).
-5. מוסיפים שום ותבלינים (פפריקה, כמון, מלח, פלפל שחור), מערבבים הכול יחד ומבשלים עוד 2–3 דקות עד שהטעמים מתחברים היטב.
-6. מנמיכים לאש בינונית-נמוכה, מכסים ומבשלים עוד 5–7 דקות עד שהבטטות רכות לחלוטין.
-7. מסירים מהאש, מעוטרים בעשבי תיבול טריים אם רצוי ומגישים חם.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת תרד, קייל או ירקות עלים אחרים בדקות האחרונות של הבישול לוויטמינים וסיבים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות הודו או הוספת ביצים לחלבון מלא נוסף.
-* **וריאציות תבלינים**: הוספת אבקת צ'ילי, קייאן או פפריקה מעושנת לטעם נוסף ויתרונות מטבוליים פוטנציאליים.
-* **פחמימות נמוכות יותר**: הפחתת כמות בטטה והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת פטריות לוויטמיני B וסלניום, או הוספת עגבניות לליקופן וויטמין C.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 2–3 מנות).
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~25–30 גרם
-* פחמימות: ~35–45 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין A (~800–1200 מיקרוגרם RAE), ויטמין C (~25–35 מ"ג), ויטמין B12 (~2–3 מיקרוגרם), סלניום (~25–30 מיקרוגרם), אבץ (~3–4 מ"ג), אשלגן (~600–800 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

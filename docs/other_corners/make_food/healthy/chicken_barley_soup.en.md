@@ -1,130 +1,85 @@
 ---
 title: "Chicken and Barley Soup"
-description: "Chicken and Barley Soup — a nutrient-dense, science-based healthy recipe."
+description: "A thick, slow soup of chicken thighs, pearl barley and carrots that thickens as the barley swells."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chicken and Barley Soup
 
-## Scientific Rationale & Nutrient Synergy
+Barley soup was everyday food for the Jews of Eastern Europe, who called it krupnik. There is even a Yiddish proverb about it: ["I'd rather have krupnik at home than roast duck with strangers"](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/). Theirs was usually full of mushrooms. This one has chicken, and the mushrooms are waiting at the bottom of the page.
 
-This nourishing soup combines animal protein with whole grains and vegetables to create a complete, nutrient-dense meal. The slow cooking method extracts nutrients and creates a rich, flavorful broth.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 6 | 30 minutes | About 1 hour 40 minutes | 2 days in the fridge, or freeze | Not cooked yet |
 
-Chicken provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, phosphorus, and zinc. Barley contributes complex carbohydrates, dietary fiber (including beta-glucan), B vitamins, magnesium, and selenium. Vegetables contribute various micronutrients: carrots provide beta-carotene, celery contributes vitamin K, and onions provide quercetin and prebiotic fiber.
+**Contains:** gluten (barley), celery.
 
-The combination creates a balanced meal with good satiety. The beta-glucan in barley helps moderate glycemic response and supports cardiovascular health.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 27 g (2 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 300 g carrots (3 medium), diced
+- 150 g celery (3 stalks), diced
+- 9 g (1½ teaspoons) fine salt
+- 4 garlic cloves, chopped
+- 150 g (¾ cup) pearl barley, rinsed
+- 2.2 litres water, or unsalted stock
+- 2 bay leaves
+- 600 g boneless, skinless chicken thighs (6 or 7), whole
+- ½ teaspoon black pepper
+- A big handful of dill or parsley, chopped
+- 1 lemon, in wedges
 
-- **Complete Protein**: Chicken provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Beta-Glucan Benefits**: Barley's beta-glucan helps moderate glycemic response and supports cholesterol management.
-- **Iron Absorption**: Heme iron from chicken is highly bioavailable, and vitamin C from vegetables enhances iron utilization.
-- **B Vitamin Synergy**: Chicken provides B12 (only in animal foods) while barley contributes other B vitamins, creating a comprehensive B-complex profile.
-- **Fiber and Satiety**: The combination of protein, complex carbohydrates, and fiber promotes satiety and helps regulate appetite.
+A heavy 5-litre pot with a lid, and a food thermometer if you have one.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 300–400 g chicken (bone-in pieces or boneless breast/thigh)
-2. 100 g (½ cup) pearl barley, rinsed
-3. 2 medium carrots, diced
-4. 2 stalks celery, diced
-5. 1 large onion, diced
-6. 3–4 cloves garlic, minced
-7. 1.5–2 liters chicken stock or water
-8. 2 bay leaves
-9. Fresh herbs (thyme, parsley, or dill)
-10. Salt and black pepper, to taste
+1. **Soften the vegetables.** Warm the oil over medium heat. Cook the onion, carrots, celery and salt for 10 minutes, until the onion is see-through and smells sweet.
+2. **Toast the barley.** Add the garlic and barley and stir for 1 minute.
+3. **Add the water and bay leaves.** Bring to a boil and scrape the bottom of the pot.
+4. **Slide in the chicken, whole.** Turn the heat down until only a few bubbles break the surface. Put the lid on, slightly open. Wash your hands, the board and anything the raw chicken touched.
+5. **Take the chicken out after 25 to 30 minutes.** The thickest thigh should read [74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures), or show no pink when you cut it. Put it on a clean plate.
+6. **Keep the barley going**, 20 to 30 minutes more. It is ready when it is plump and chewy with no hard middle.
+7. **Shred the chicken** with two forks. Put it back in for the last 3 minutes to heat through.
+8. **Finish.** Fish out the bay leaves. Add the pepper and herbs, taste for salt, and serve with lemon to squeeze.
+9. **Store it safely.** A full pot stays warm for hours. Divide it between shallow boxes and get it into the fridge within two hours. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). The barley keeps drinking, so add water when you reheat, and heat until it is steaming all through.
 
-## Preparation Method
+## Why it works
 
-1. If using bone-in chicken, place in a large pot with stock or water. Bring to a boil, then reduce heat and simmer for 30–45 minutes to extract nutrients. Remove chicken, let cool, then remove meat from bones.
-2. If using boneless chicken, heat a small amount of oil in a large pot and brown chicken pieces, then remove and set aside.
-3. In the same pot, add onions, carrots, and celery. Sauté for 5–7 minutes until vegetables begin to soften.
-4. Add garlic and cook for another minute.
-5. Add rinsed barley, return chicken to pot, add stock or water, and bay leaves. Bring to a boil.
-6. Reduce heat to low, cover, and simmer for 45–60 minutes until barley is tender and chicken is cooked through.
-7. Remove bay leaves, season with salt and black pepper, garnish with fresh herbs, and serve hot.
+**The chicken leaves early.** Barley wants an hour and the meat doesn't. Taking the thighs out when they are done keeps them tender while the grain catches up.
 
-## Optional Modifications & Variations
+**Barley thickens its own soup.** It has beta-glucan, a soft fibre that thickens the broth. The European Food Safety Authority accepts that barley beta-glucan [lowers LDL cholesterol, at 3 g a day or more](https://efsa.europa.eu/en/efsajournal/pub/2471). How much one bowl holds isn't worked out here, so enjoy it as soup.
 
-* **Enhanced Vegetables**: Add additional vegetables such as mushrooms, sweet potatoes, or leafy greens for more variety and nutrients.
-* **Higher Protein**: Increase chicken quantity or add additional protein sources.
-* **Spice Variations**: Add turmeric, ginger, or other spices for additional flavor and potential health benefits.
-* **Lower Carbohydrate**: Reduce barley quantity and increase vegetable content.
-* **Additional Micronutrients**: Include mushrooms for B vitamins and selenium, or add tomatoes for lycopene and vitamin C.
+**Lemon at the end.** Long cooking makes a soup taste round and a bit sleepy. A squeeze of lemon wakes it up, and you will want less salt.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+- **Closer to krupnik:** soak 20 g of dried mushrooms in 250 ml of hot water for 20 minutes. Chop them and add them with the barley. Pour in their water too, but leave the grit behind.
+- **No gluten:** barley has gluten. Use 150 g of brown rice instead. It needs 35 to 40 minutes and makes a thinner soup.
+- **Leftover roast chicken:** skip steps 4 and 5 and simmer the barley 45 to 60 minutes. Then stir in 400 g of shredded meat and heat it until it steams.
 
-* Energy (kcal): ~250–350
-* Protein: ~20–25 g
-* Carbohydrates: ~30–40 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~8–12 g
-* Key Micronutrients: Vitamin B12 (~1–1.5 μg), Niacin (~8–10 mg), Selenium (~25–30 μg), Vitamin A (~600–800 μg RAE), Beta-Glucan (~1–2 g)
+## What's in a portion
 
----
+One of 6 portions, made with water and with all the oil and salt counted:
 
-# מרק עוף ושעורה
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 290 kcal | 23 g | 29 g, fibre included | 6 g | 9 g | 730 mg (1.9 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Pepper, herbs and lemon are left out. Shop-bought stock adds a lot of salt, so if you use it, leave the salt out until the end.
 
-מרק מזין זה משלבת חלבון בעלי חיים עם דגנים מלאים וירקות ליצירת ארוחה מלאה וצפופה תזונתית. שיטת הבישול האיטי מחלצת רכיבים תזונתיים ויוצרת ציר עשיר וטעים.
+## From my kitchen
 
-עוף מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, זרחן ואבץ. שעורה תורמת פחמימות מורכבות, סיבים תזונתיים (כולל בטא-גלוקן), ויטמיני B, מגנזיום וסלניום. ירקות תורמים מיקרונוטריאנטים שונים: גזר מספק בטא-קרוטן, סלרי תורם ויטמין K, ובצלים מספקים קוורצטין וסיבים פריביוטיים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. הבטא-גלוקן בשעורה עוזר לאזן תגובה גליקמית ותומך בבריאות לב וכלי דם.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry and leftovers
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
+- [EFSA: Barley beta-glucans and blood cholesterol](https://efsa.europa.eu/en/efsajournal/pub/2471): the 3 g a day
+- [My Jewish Learning: Mushroom barley soup](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/): krupnik and the proverb
 
-- **חלבון מלא**: עוף מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **יתרונות בטא-גלוקן**: הבטא-גלוקן בשעורה עוזר לאזן תגובה גליקמית ותומך בניהול כולסטרול.
-- **ספיגת ברזל**: ברזל הים מעוף זמין ביולוגית מאוד, וויטמין C מירקות משפר שימוש בברזל.
-- **סינרגיה ויטמיני B**: עוף מספק B12 (רק במזונות בעלי חיים) בעוד ששעורה תורמת ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **סיבים ושובע**: השילוב של חלבון, פחמימות מורכבות וסיבים מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 300–400 גרם עוף (חתיכות עם עצמות או חזה/ירך ללא עצמות)
-2. 100 גרם (½ כוס) שעורה פנינה, שטופה
-3. 2 גזרים בינוניים, חתוכים לקוביות
-4. 2 גבעולי סלרי, חתוכים לקוביות
-5. 1 בצל גדול, חתוך לקוביות
-6. 3–4 שיני שום, קצוצות
-7. 1.5–2 ליטר ציר עוף או מים
-8. 2 עלי דפנה
-9. עשבי תיבול טריים (טימין, פטרוזיליה או שמיר)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. אם משתמשים בעוף עם עצמות, מניחים בסיר גדול עם ציר או מים. מביאים לרתיחה, מנמיכים לאש ומבשלים 30–45 דקות לחילוץ רכיבים תזונתיים. מסירים עוף, נותנים להתקרר, אז מסירים בשר מעצמות.
-2. אם משתמשים בעוף ללא עצמות, מחממים כמות קטנה של שמן בסיר גדול וצורבים חתיכות עוף, אז מסירים ומניחים בצד.
-3. באותו סיר, מוסיפים בצלים, גזר וסלרי. מטגנים 5–7 דקות עד שהירקות מתחילים להתרכך.
-4. מוסיפים שום ומבשלים עוד דקה.
-5. מוסיפים שעורה שטופה, מחזירים עוף לסיר, מוסיפים ציר או מים, ועלי דפנה. מביאים לרתיחה.
-6. מנמיכים לאש נמוכה, מכסים ומבשלים 45–60 דקות עד שהשעורה רכה והעוף מבושל.
-7. מסירים עלי דפנה, מתבלים במלח ופלפל שחור, מעוטרים בעשבי תיבול טריים ומגישים חם.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו פטריות, בטטות או ירקות עלים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות עוף או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת כורכום, ג'ינג'ר או תבלינים אחרים לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **פחמימות נמוכות יותר**: הפחתת כמות שעורה והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת פטריות לוויטמיני B וסלניום, או הוספת עגבניות לליקופן וויטמין C.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~250–350
-* חלבון: ~20–25 גרם
-* פחמימות: ~30–40 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~8–12 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~1–1.5 מיקרוגרם), ניאצין (~8–10 מ"ג), סלניום (~25–30 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), בטא-גלוקן (~1–2 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

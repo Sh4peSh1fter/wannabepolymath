@@ -1,144 +1,89 @@
 ---
 title: "Chickpea and Vegetable Tagine"
-description: "Chickpea and Vegetable Tagine — a nutrient-dense, science-based healthy recipe."
+description: "A gentle, sweet and spiced North African stew of chickpeas, sweet potato and dried apricots."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chickpea and Vegetable Tagine
 
-## Scientific Rationale & Nutrient Synergy
+A tagine is [both the pot and the dinner cooked in it](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): a clay dish from North Africa with a tall pointed lid. You can make this in an ordinary heavy pot. It is mild, a little sweet, and smells of cinnamon, which is a good thing to come home to.
 
-This plant-based North African-inspired dish combines legumes with vegetables and aromatic spices to create a nutrient-dense meal. The combination provides protein, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 2½ hours, plus a night of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Chickpeas provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), magnesium, and zinc. Vegetables contribute various micronutrients: tomatoes provide lycopene and vitamin C, bell peppers contribute vitamin C and carotenoids, and sweet potatoes provide beta-carotene and complex carbohydrates.
+**Contains:** none of the common ones in the stew. Dried apricots often have sulphites. Couscous is wheat.
 
-Spices (cumin, coriander, cinnamon, turmeric) provide bioactive compounds including curcumin. The combination of vitamin C from vegetables with non-heme iron from chickpeas improves iron absorption.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried chickpeas
+- 40 g (3 tablespoons) olive oil
+- 300 g onions (2 medium), sliced
+- 6 g (1 teaspoon) fine salt
+- 4 garlic cloves, chopped
+- 1 teaspoon ground cumin
+- 1 teaspoon ground coriander
+- 1 teaspoon ground turmeric
+- ½ teaspoon ground cinnamon
+- ½ teaspoon black pepper
+- 250 g tomatoes (2 medium), diced
+- 400 g sweet potato (1 large), in 4 cm chunks
+- 150 g red pepper (1 medium), in wide strips
+- 60 g dried apricots (about 8), halved
+- ½ lemon
+- Optional: a handful of fresh coriander, and couscous for serving
 
-- **Iron Absorption Enhancement**: Vitamin C from vegetables enhances absorption of non-heme iron from chickpeas. The acidic cooking environment further supports iron bioavailability.
-- **Curcumin Bioavailability**: Black pepper (piperine) enhances curcumin absorption from turmeric, making anti-inflammatory benefits more accessible.
-- **Protein Complementarity**: When served with whole grains (couscous, rice), chickpeas and grains complement each other's amino acid profiles.
-- **Beta-Carotene Absorption**: The minimal fat content can be enhanced with healthy fats to improve beta-carotene absorption from sweet potatoes.
-- **Fiber and Gut Health**: The combination of soluble fiber from chickpeas and insoluble fiber from vegetables supports digestive health.
+A heavy, wide 4-litre pot with a tight lid, a colander and a big bowl. If you use a clay tagine, put a heat diffuser under it, start very low, and boil the chickpeas in a separate 4-litre pot.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried chickpeas, soaked overnight, or 400 g (2 cups) cooked
-2. 2 medium tomatoes, diced
-3. 1 bell pepper (any color), diced
-4. 1 medium sweet potato, cubed
-5. 1 large onion, diced
-6. 3–4 cloves garlic, minced
-7. 1 teaspoon ground cumin
-8. 1 teaspoon ground coriander
-9. ½ teaspoon ground cinnamon
-10. 1 teaspoon ground turmeric
-11. ½ teaspoon ground black pepper
-12. 1–2 tablespoons olive oil
-13. 500 ml vegetable stock or water
-14. Salt, to taste
-15. Fresh cilantro, for garnish
+1. **Soak.** The night before, cover the chickpeas with 1.5 litres of cold water. Leave 8 to 12 hours, in the fridge if your kitchen is hot. Pour the water away and rinse.
+2. **Boil hard for 30 minutes** in an ordinary pot, in 2 litres of fresh water. It is [Germany's official advice for dried beans, lentils and chickpeas](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf), because raw ones contain lectins that can make you ill. A clay tagine on low heat won't do this job.
+3. **Simmer 30 to 60 minutes more**, until the chickpeas are creamy inside. Keep them covered, and top up with boiling water. Save 350 ml of the cooking water, or make it up with plain water, and drain.
+4. **Melt the onions.** Warm the oil over medium-low heat. Cook the onions and salt for 12 to 15 minutes, until soft and golden.
+5. **Add the garlic and all the spices.** Stir for 1 minute, until the kitchen smells of cinnamon.
+6. **Add the tomatoes** and cook 5 minutes.
+7. **Layer it.** Stir in the chickpeas and the 350 ml of water. Lay the sweet potato, pepper and apricots on top. Don't stir them in.
+8. **Cover and leave it alone.** Simmer very gently for 30 to 35 minutes, until a knife slides through the sweet potato. If it looks dry, add a few spoons of water.
+9. **Serve** from the pot, with lemon squeezed over and fresh coriander.
+10. **Leftovers** cool in shallow boxes, chill within two hours, and [keep 48 hours in the fridge](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Or freeze them. Reheat until steaming.
 
-## Preparation Method
+## Why it works
 
-1. If using dried chickpeas, soak overnight (at least 8 hours), then drain and rinse.
-2. Heat olive oil in a large pot or tagine over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic and cook for another minute until fragrant.
-4. Add all spices (cumin, coriander, cinnamon, turmeric, black pepper) and stir for 30 seconds to release flavors.
-5. Add tomatoes, bell pepper, and sweet potato. Cook for 3–4 minutes until vegetables begin to soften.
-6. Add chickpeas and vegetable stock or water. Bring to a boil, then reduce heat to low.
-7. Cover and simmer for 45–60 minutes (if using pre-cooked chickpeas) or 1.5–2 hours (if using soaked dried chickpeas), until chickpeas are tender and vegetables are cooked through.
-8. Season with salt to taste.
-9. Serve hot, garnished with fresh cilantro, optionally with whole grain couscous or brown rice for complete protein complementarity.
+**The hat is a machine.** Steam rises into the pointed lid, [cools, and drips back on the food](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine). So the stew needs very little water, and the sauce stays strong. A heavy pot with a tight lid does nearly the same.
 
-## Optional Modifications & Variations
+**Big chunks, no stirring.** Small cubes would be mush after half an hour. Large ones sitting on top steam gently and keep their shape.
 
-* **Enhanced Vegetables**: Add zucchini, eggplant, or additional vegetables for more variety and nutrients.
-* **Higher Protein**: Increase chickpea quantity or add additional legumes for more protein.
-* **Spice Variations**: Add preserved lemons, harissa, or other North African spices for additional flavor complexity.
-* **Lower Fat**: Reduce olive oil quantity or use light cooking methods.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last 10 minutes of cooking for additional vitamins and minerals.
+**This one is serious about fibre.** The WHO suggests [at least 25 g a day](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) for adults. One portion gives you more than half. If you don't usually eat many pulses, start with a smaller bowl and be nice to your family.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+- **No time to soak?** Use 2 cans (400 g each) of chickpeas, drained and rinsed. Skip steps 1 to 3 and use plain water in step 7.
+- **Less sweet:** leave out the apricots and add 10 green olives and the peel of ¼ preserved lemon, chopped. Start with half the salt.
+- **With couscous:** 50 g of dry couscous a person adds about 190 calories and 6 g of protein.
 
-* Energy (kcal): ~250–350
-* Protein: ~12–15 g
-* Carbohydrates: ~40–50 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~6–8 g
-* Key Micronutrients: Iron (~4–5 mg), Folate (~150–200 μg), Vitamin A (~800–1000 μg RAE), Vitamin C (~40–50 mg), Magnesium (~60–80 mg)
+## What's in a portion
 
----
+One of 4 portions, without couscous, with all the oil and salt counted:
 
-# טג'ין חומוס וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 510 kcal | 17 g | 82 g, fibre included | 15 g | 14 g | 660 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient, using dried chickpeas. Coriander, turmeric, cinnamon, pepper and lemon are left out.
 
-מנה צמחית זו בהשראת צפון אפריקה משלבת קטניות עם ירקות ותבלינים ארומטיים ליצירת ארוחה צפופה תזונתית. השילוב מספק חלבון, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-חומוס מספק חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), מגנזיום ואבץ. ירקות תורמים מיקרונוטריאנטים שונים: עגבניות מספקות ליקופן וויטמין C, פלפלים תורמים ויטמין C וקרוטנואידים, ובטטות מספקות בטא-קרוטן ופחמימות מורכבות.
+Not cooked yet. Notes will go here.
 
-תבלינים (כמון, כוסברה, קינמון, כורכום) מספקים תרכובות ביואקטיביות כולל כורכומין. השילוב של ויטמין C מירקות עם ברזל לא-הים מחומוס משפר ספיגת ברזל.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+- [Food Network: What is a tagine?](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): the pot, the lid and the name
+- [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): 25 g of fibre a day
 
-- **שיפור ספיגת ברזל**: ויטמין C מירקות משפר ספיגת ברזל לא-הים מחומוס. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **זמינות ביולוגית של כורכומין**: פלפל שחור (פיפרין) משפר ספיגת כורכומין מכורכום, הופך יתרונות אנטי-דלקתיים לזמינים יותר.
-- **השלמת חלבון**: כאשר מוגש עם דגנים מלאים (קוסקוס, אורז), חומוס ודגנים משלימים זה את זה בפרופילי חומצות אמינו.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית יכולה להיות משופרת עם שומנים בריאים לשיפור ספיגת בטא-קרוטן מבטטות.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים מחומוס וסיבים לא מסיסים מירקות תומך בבריאות מערכת עיכול.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) חומוס יבש, מושרה בין לילה, או 400 גרם (2 כוסות) מבושל
-2. 2 עגבניות בינוניות, חתוכות לקוביות
-3. 1 פלפל (כל צבע), חתוך לקוביות
-4. 1 בטטה בינונית, חתוכה לקוביות
-5. 1 בצל גדול, חתוך לקוביות
-6. 3–4 שיני שום, קצוצות
-7. 1 כפית כמון טחון
-8. 1 כפית כוסברה טחונה
-9. ½ כפית קינמון טחון
-10. 1 כפית כורכום טחון
-11. ½ כפית פלפל שחור טחון
-12. 1–2 כפות שמן זית
-13. 500 מ"ל ציר ירקות או מים
-14. מלח, לפי הטעם
-15. כוסברה טרייה, לעיטור
-
-## אופן ההכנה
-
-1. אם משתמשים בחומוס יבש, משרים בין לילה (לפחות 8 שעות), אז מסננים ושוטפים.
-2. מחממים שמן זית בסיר גדול או טג'ין על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום ומבשלים עוד דקה עד ריחניות.
-4. מוסיפים את כל התבלינים (כמון, כוסברה, קינמון, כורכום, פלפל שחור) ומערבבים 30 שניות לשחרור טעמים.
-5. מוסיפים עגבניות, פלפל ובטטה. מבשלים 3–4 דקות עד שהירקות מתחילים להתרכך.
-6. מוסיפים חומוס וציר ירקות או מים. מביאים לרתיחה, מנמיכים לאש נמוכה.
-7. מכסים ומבשלים 45–60 דקות (אם משתמשים בחומוס מבושל מראש) או 1.5–2 שעות (אם משתמשים בחומוס יבש מושרה), עד שהחומוס רך והירקות מבושלים.
-8. מתבלים במלח לפי הטעם.
-9. מגישים חם, מעוטרים בכוסברה טרייה, אופציונלית עם קוסקוס דגנים מלאים או אורז חום להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת קישואים, חציל או ירקות נוספים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות חומוס או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת לימונים כבושים, חריסה או תבלינים צפון אפריקאיים אחרים למורכבות טעם נוספת.
-* **שומן נמוך יותר**: הפחתת כמות שמן זית או שימוש בשיטות בישול קלות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) ב־10 הדקות האחרונות של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~250–350
-* חלבון: ~12–15 גרם
-* פחמימות: ~40–50 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~6–8 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), פולאט (~150–200 מיקרוגרם), ויטמין A (~800–1000 מיקרוגרם RAE), ויטמין C (~40–50 מ"ג), מגנזיום (~60–80 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

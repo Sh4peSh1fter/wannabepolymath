@@ -1,134 +1,85 @@
 ---
 title: "Turkey and Vegetable Stir-Fry"
-description: "Turkey and Vegetable Stir-Fry — a nutrient-dense, science-based healthy recipe."
+description: "Thin strips of turkey breast with broccoli, pepper and mushrooms, ginger and soy, cooked hot and in small batches."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Turkey and Vegetable Stir-Fry
 
-## Scientific Rationale & Nutrient Synergy
+Fast food in the honest sense: 20 minutes of chopping and 15 of cooking. The whole recipe is built around one idea, which is not to cool the pan down.
 
-This meal combines lean animal protein with vegetables in a quick-cooking stir-fry format to create a balanced, nutrient-dense dish. The combination provides complete protein, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 35 minutes | 35 minutes | 2 days in the fridge | Not cooked yet |
 
-Turkey provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, zinc, and phosphorus. Vegetables provide various micronutrients: bell peppers contribute vitamin C and carotenoids, broccoli contributes vitamin C and sulforaphane, carrots provide beta-carotene, and mushrooms provide B vitamins and selenium.
+**Contains:** soy, wheat (in most soy sauce), sesame.
 
-The combination creates a balanced meal where protein slows digestion, providing sustained satiety. The quick cooking method preserves heat-sensitive nutrients in vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 500 g turkey breast, in strips 1 cm wide
+- 11 g (4 teaspoons) cornstarch
+- 45 ml (3 tablespoons) soy sauce
+- 2 tablespoons water
+- 27 g (2 tablespoons) olive or other cooking oil
+- 300 g broccoli, in small florets
+- 150 g carrots (1 big one), in thin sticks
+- 200 g mushrooms, sliced
+- 150 g red pepper (1 medium), in strips
+- 3 garlic cloves, chopped
+- 12 g (1 tablespoon) grated ginger
+- 9 g (2 teaspoons) toasted sesame oil
+- Optional: 2 spring onions and 1 tablespoon of sesame seeds
 
-- **Complete Protein**: Turkey provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Iron Absorption**: While turkey provides heme iron (highly bioavailable), vitamin C from vegetables enhances iron utilization.
-- **Beta-Carotene Absorption**: Healthy fats (from cooking oil) enhance absorption of beta-carotene from carrots.
-- **B Vitamin Synergy**: Turkey provides B12 (only in animal foods) while vegetables contribute other B vitamins, creating a comprehensive B-complex profile.
-- **Satiety Support**: The combination of protein and fiber from vegetables promotes satiety and helps regulate appetite.
+A wok or your widest frying pan. Everything chopped before the heat goes on.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 300–400 g turkey breast or thigh, cut into strips
-2. 200 g broccoli florets
-3. 1 bell pepper (any color), sliced
-4. 1 medium carrot, julienned
-5. 100–150 g mushrooms, sliced
-6. 2–3 cloves garlic, minced
-7. 1 tablespoon fresh ginger, grated
-8. 2–3 tablespoons soy sauce or tamari
-9. 1–2 tablespoons sesame oil or vegetable oil
-10. Optional: green onions, sesame seeds
+1. **Chop the vegetables first**, then the turkey. Mix the strips with 1 tablespoon of the cornstarch and 1 tablespoon of the soy sauce, and leave them 10 minutes. Wash your hands, the knife and the board. In a cup, stir the last teaspoon of cornstarch into the other 2 tablespoons of soy sauce and the water.
+2. **Get the pan really hot.** Heat 2 teaspoons of oil over high heat until it shimmers.
+3. **Cook half the turkey.** Spread it in one layer, leave it 1 minute, then toss for 2 to 3 minutes. Cut the thickest strip: no pink, and clear juice. A thermometer is the sure way, [74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Move it to a clean plate. Repeat with 2 more teaspoons of oil and the rest.
+4. **Mushrooms and pepper next.** Add 1 teaspoon of oil and toss them for 3 minutes, until the mushrooms shrink. Move them to the plate with the turkey.
+5. **Then the hard vegetables.** Add the last teaspoon of oil, the broccoli and the carrots. Toss 1 minute, add 3 tablespoons of water, and cover for 2 minutes, until the broccoli is bright green.
+6. **Garlic and ginger last.** Make a space in the middle, add them, and stir for 30 seconds.
+7. **Finish.** Return the turkey, mushrooms and pepper. Stir the soy mix again and pour it in. Toss for a minute, until it turns shiny and clings. Off the heat, stir in the sesame oil. Top with spring onions and seeds.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until steaming. If you serve it with rice, the rice has [a stricter rule: chilled ideally within one hour, and eaten within a day](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice).
 
-## Preparation Method
+## Why it works
 
-1. Cut turkey into thin strips (approximately 1 cm wide).
-2. Heat oil in a large wok or skillet over medium-high heat.
-3. Add turkey strips and cook for 4–5 minutes until browned and cooked through. Remove and set aside.
-4. In the same pan, add a bit more oil if needed, then add garlic and ginger. Stir for 30 seconds until fragrant.
-5. Add harder vegetables first (broccoli, carrots) and stir-fry for 2–3 minutes.
-6. Add softer vegetables (bell peppers, mushrooms) and continue stir-frying for another 2–3 minutes until vegetables are tender but still crisp.
-7. Return turkey to the pan. Add soy sauce, stirring to combine.
-8. Cook for another minute until everything is well combined and heated through.
-9. Remove from heat, optionally garnish with green onions and sesame seeds, and serve immediately over brown rice or quinoa if desired.
+**Small batches.** Grace Young, who has written whole books about the wok, says it best: ["If you crowd the wok, you'll take down the heat"](https://www.saveur.com/article/Techniques/Bring-on-the-Heat). A cooler pan lets the juices pool, and then you are boiling dinner.
 
-## Optional Modifications & Variations
+**A dusty coat of cornstarch.** The full version is an old Chinese technique, called velveting in English: a starchy batter and a quick dip in oil or water. [The coating protects thin meat from the fierce heat](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul). This is the lazy version. It gives some of that softness, and one more teaspoon in the sauce makes it glossy.
 
-* **Enhanced Vegetables**: Add snow peas, bok choy, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Increase turkey quantity or add additional protein sources.
-* **Spice Variations**: Add chili flakes, sriracha, or five-spice powder for additional flavor complexity.
-* **Lower Sodium**: Use low-sodium soy sauce or tamari, or reduce soy sauce quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last minute of cooking for additional vitamins and minerals.
+**Garlic waits.** Tiny pieces burn in seconds in a pan this hot, and burnt garlic is bitter. Thirty seconds at the end is enough.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal (without rice).
+- **Less salt:** use reduced-salt soy sauce and a squeeze of lemon. About three quarters of the sodium here comes from the soy sauce.
+- **Without soy, wheat or sesame:** in place of the soy sauce, use 2 tablespoons of lemon juice, 1 tablespoon of water and ½ teaspoon of salt. Use plain oil for the sesame oil and skip the seeds.
+- **Greens:** add 100 g of shredded cabbage or bok choy with the broccoli.
 
-* Energy (kcal): ~350–450
-* Protein: ~35–40 g
-* Carbohydrates: ~15–20 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin B12 (~2–3 μg), Niacin (~15–20 mg), Selenium (~30–40 μg), Vitamin C (~80–100 mg), Zinc (~3–4 mg)
+## What's in a portion
 
----
+One of 4 portions, without rice, with all the oil and soy sauce counted:
 
-# טיגון מוקפץ הודו וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 310 kcal | 35 g | 17 g, fibre included | 5 g | 12 g | 860 mg (2.2 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Spring onions and sesame seeds are left out. Add about 220 calories for 60 g of dry rice each.
 
-ארוחה זו משלבת חלבון בעלי חיים רזה עם ירקות בפורמט טיגון מוקפץ מהיר ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-הודו מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, אבץ וזרחן. ירקות מספקים מיקרונוטריאנטים שונים: פלפלים תורמים ויטמין C וקרוטנואידים, ברוקולי תורם ויטמין C וסולפוראפן, גזר מספק בטא-קרוטן, ופטריות מספקות ויטמיני B וסלניום.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול, מספק שובע מתמשך. שיטת הבישול המהירה שומרת על רכיבים תזונתיים רגישי חום בירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
+- [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): the one-hour rule
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
+- [America's Test Kitchen: What is velveting?](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul): why starch protects the meat
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא**: הודו מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת ברזל**: בעוד שהודו מספק ברזל הים (זמין ביולוגית מאוד), ויטמין C מירקות משפר שימוש בברזל.
-- **ספיגת בטא-קרוטן**: שומנים בריאים (משמן בישול) משפרים ספיגת בטא-קרוטן מגזר.
-- **סינרגיה ויטמיני B**: הודו מספק B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **תמיכה בשובע**: השילוב של חלבון וסיבים מירקות מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 300–400 גרם חזה הודו או ירך, חתוך לרצועות
-2. 200 גרם פרחי ברוקולי
-3. 1 פלפל (כל צבע), חתוך לפרוסות
-4. 1 גזר בינוני, חתוך לג'וליאן
-5. 100–150 גרם פטריות, חתוכות לפרוסות
-6. 2–3 שיני שום, קצוצות
-7. 1 כף ג'ינג'ר טרי, מגורר
-8. 2–3 כפות רוטב סויה או טאמארי
-9. 1–2 כפות שמן שומשום או שמן ירקות
-10. אופציונלי: בצל ירוק, זרעי שומשום
-
-## אופן ההכנה
-
-1. חותכים הודו לרצועות דקות (כ־1 ס"מ רוחב).
-2. מחממים שמן בווק גדול או מחבת על אש בינונית-גבוהה.
-3. מוסיפים רצועות הודו ומבשלים 4–5 דקות עד השחמה ובישול מלא. מסירים ומניחים בצד.
-4. באותה מחבת, מוסיפים עוד קצת שמן אם נדרש, אז מוסיפים שום וג'ינג'ר. מערבבים 30 שניות עד ריחניות.
-5. מוסיפים ירקות קשים קודם (ברוקולי, גזר) וטוגנים מוקפצים 2–3 דקות.
-6. מוסיפים ירקות רכים יותר (פלפלים, פטריות) וממשיכים טיגון מוקפץ עוד 2–3 דקות עד שהירקות רכים אך עדיין פריכים.
-7. מחזירים הודו למחבת. מוסיפים רוטב סויה, מערבבים לאיחוד.
-8. מבשלים עוד דקה אחת עד שהכול מתחבר היטב ומחומם.
-9. מסירים מהאש, אופציונלית מעוטרים בבצל ירוק וזרעי שומשום, ומגישים מיד מעל אורז חום או קינואה אם רצוי.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת אפונה סינית, בוק צ'וי או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות הודו או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פתיתי צ'ילי, סריראצ'ה או אבקת חמש תבלינים למורכבות טעם נוספת.
-* **נתרן נמוך יותר**: שימוש ברוטב סויה דל נתרן או טאמארי, או הפחתת כמות רוטב סויה.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) בדקה האחרונה של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה (ללא אורז).
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~35–40 גרם
-* פחמימות: ~15–20 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~2–3 מיקרוגרם), ניאצין (~15–20 מ"ג), סלניום (~30–40 מיקרוגרם), ויטמין C (~80–100 מ"ג), אבץ (~3–4 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

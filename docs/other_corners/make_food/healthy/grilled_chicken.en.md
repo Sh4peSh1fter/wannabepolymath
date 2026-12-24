@@ -1,136 +1,84 @@
 ---
 title: "Grilled Chicken with Vegetables"
-description: "Grilled Chicken with Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Thin lemon and herb chicken with a pile of charred vegetables, for a grill pan or an outdoor grill."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Grilled Chicken with Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+Chicken breast is easy to dry out and easy to undercook, sometimes in the same piece. Two small habits fix most of that here: flatten the chicken, and keep some clean dressing aside before the raw meat goes in. The rest is lemon, garlic, herbs and a hot grill.
 
-This meal combines lean animal protein with a variety of vegetables to create a balanced, nutrient-dense dish. The combination provides complete protein, various vitamins and minerals, and supports optimal nutrient absorption through strategic food pairings.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 1 hour | 1 hour 15 minutes on a big grill, 1 hour 45 in a pan | 2 days in the fridge | Not cooked yet |
 
-Chicken provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, phosphorus, and zinc. It is a lean protein source, lower in saturated fat compared to red meats. The variety of vegetables provides different micronutrients: bell peppers contribute vitamin C and carotenoids, zucchini provides potassium and small amounts of various nutrients, onions provide quercetin and prebiotic fiber, and mushrooms contribute B vitamins and selenium.
+**Contains:** none of the common ones.
 
-The combination creates a balanced meal where protein slows carbohydrate digestion, moderating glycemic response. The cooking method (grilling) can enhance certain flavors and may reduce fat content compared to other cooking methods.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 60 g (4½ tablespoons) olive oil
+- 60 ml (4 tablespoons) lemon juice, from 1 or 2 lemons
+- 4 garlic cloves, grated
+- 1 tablespoon chopped fresh rosemary, thyme or oregano (or 1 teaspoon dried)
+- 6 g (1 teaspoon) fine salt
+- ½ teaspoon black pepper
+- 600 g boneless, skinless chicken breast (about 3)
+- 300 g peppers (2 medium), in wide strips
+- 400 g zucchini (2 medium), in 1 cm slices
+- 200 g onion (1 large), in thick rings
+- 250 g mushrooms, whole if small, halved if big
 
-- **Complete Protein**: Chicken provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Iron Absorption**: While chicken provides heme iron (highly bioavailable), vitamin C from vegetables enhances absorption and supports iron utilization.
-- **Zinc Absorption**: Animal protein enhances zinc absorption, and the combination with vegetables provides a good source of this essential mineral.
-- **B Vitamin Synergy**: Chicken provides B12 (only in animal foods) while vegetables contribute other B vitamins, creating a comprehensive B-complex profile.
-- **Antioxidant Support**: Various antioxidants from vegetables (vitamin C, quercetin, carotenoids) work together to reduce oxidative stress.
-- **Satiety Support**: The combination of protein, fiber, and volume from vegetables promotes satiety and helps regulate appetite.
+A grill or a wide ridged pan, tongs, two bowls and a food thermometer if you have one.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g chicken breast or thigh, boneless and skinless
-2. 1 medium bell pepper (any color), sliced
-3. 1 medium zucchini, sliced into rounds or half-moons
-4. 1 medium onion, cut into wedges
-5. 150–200 g mushrooms (button, cremini, or portobello), sliced
-6. 2–3 tablespoons olive oil
-7. 2 cloves garlic, minced
-8. 1 lemon, juiced
-9. Fresh herbs (rosemary, thyme, or oregano)
-10. Salt and black pepper, to taste
+1. **Make one dressing, split it in two.** Whisk the oil, lemon juice, garlic, herbs, salt and pepper. Put 3 tablespoons in a bowl for the chicken. The rest stays clean, far from raw meat.
+2. **Flatten the chicken.** Lay each breast between two sheets of baking paper and press or bash the thick end until the whole piece is about 1.5 cm thick. Don't rinse it first. [Washing only splashes germs around the kitchen](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html).
+3. **Marinate in the fridge.** Turn the chicken in its bowl of dressing, cover, and chill for 30 minutes to 2 hours. Wash your hands, the board and the knife with hot soapy water.
+4. **Dress the vegetables.** Toss them with half of the clean dressing. Save the other half for the table.
+5. **Grill the vegetables first**, over medium-high heat, 8 to 10 minutes. Turn them until they have dark stripes and bend easily. A pan needs two or three batches. Move them to a clean plate.
+6. **Grill the chicken**, 8 to 10 minutes in all. Lift it out of the marinade and let it drip. Turn it every minute or two. Once the outside is cooked, wash the tongs or take clean ones. It is done when [the thickest part reaches 74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). No thermometer? Cut into the thickest piece: the juice should run clear and the meat should be white all through.
+7. **Throw the used marinade away.** [It held raw meat, so it never goes on the food](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness).
+8. **Rest and serve.** Leave the chicken 5 minutes on a clean plate, slice it, and spoon the clean dressing over everything.
+9. **Leftovers** go in the fridge within two hours. [Eat them within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely).
 
-## Preparation Method
+## Why it works
 
-1. Prepare marinade: combine olive oil, lemon juice, minced garlic, herbs, salt, and black pepper in a bowl.
-2. Place chicken in the marinade and let sit for at least 30 minutes (or up to 2 hours in the refrigerator) to enhance flavor and tenderness.
-3. Prepare vegetables: slice bell pepper, zucchini, onion, and mushrooms into uniform sizes for even cooking.
-4. Preheat grill or grill pan to medium-high heat.
-5. Remove chicken from marinade (reserve marinade for vegetables) and grill for 6–8 minutes per side, or until internal temperature reaches 75°C (165°F) and juices run clear.
-6. While chicken cooks, toss vegetables with reserved marinade.
-7. Grill vegetables: place on grill or in grill pan, cooking for 8–10 minutes, turning occasionally, until tender and lightly charred.
-8. Remove chicken and vegetables from heat. Let chicken rest for 5 minutes before slicing.
-9. Serve chicken alongside grilled vegetables, drizzling with any remaining marinade or fresh lemon juice if desired.
+**Even thickness, even cooking.** A whole breast is thick at one end and thin at the other, so the thin end dries while you wait. [Flattening it lets the heat in evenly from all sides](https://amazingribs.com/technique-and-science/cooking-science/pounding-or-slicing-chicken-breasts/).
 
-## Optional Modifications & Variations
+**A marinade is mostly a coat.** Flavour goes in [only a few millimetres, and too long in acid turns the outside mushy](https://www.americastestkitchen.com/how-tos/5562-marinating-myths). So two hours is plenty here, and the spoonful at the table does much of the work.
 
-* **Enhanced Vegetables**: Include additional vegetables such as eggplant, asparagus, or cherry tomatoes for more variety and nutrients.
-* **Higher Protein**: Increase chicken portion or add additional protein sources.
-* **Spice Variations**: Add chili powder, paprika, or cumin to marinade for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil in marinade and focus on grilling without additional fats.
-* **Additional Micronutrients**: Include sweet potatoes or carrots for beta-carotene and additional vitamins.
+**Turn it often.** Very hot, dry cooking makes compounds called HCAs in meat. At huge doses they cause cancer in rats and mice, but [studies in people have not settled the question](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet). The same page says that turning meat often lowers them a lot, and cutting off burnt bits helps too. It costs you nothing, so why not.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Thighs instead of breast?** Use the same weight, boneless. They stay juicier and carry about 2 g more fat a portion. Give them 2 to 4 minutes longer.
+- **No grill?** Use a wide frying pan for the chicken, and roast the vegetables at 220°C for 25 minutes.
+- **Want it to fill you up more?** Serve with 60 g of dry couscous or rice each.
 
-* Energy (kcal): ~350–450
-* Protein: ~30–35 g
-* Carbohydrates: ~15–20 g
-* Dietary Fiber: ~4–6 g
-* Fat: ~15–20 g
-* Key Micronutrients: Vitamin B12 (~1–1.5 μg), Niacin (~15–20 mg), Selenium (~30–40 μg), Vitamin C (~60–80 mg), Zinc (~2–3 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# עוף צלוי עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 390 kcal | 38 g | 17 g, fibre included | 4 g | 20 g | 670 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Herbs and pepper are left out. You will throw away a little of the oil and salt with the marinade, so the real numbers are slightly lower.
 
-ארוחה זו משלבת חלבון בעלי חיים רזה עם מגוון ירקות ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, ויטמינים ומינרלים שונים ותומך בספיגת רכיבים תזונתיים אופטימלית דרך שילובי מזון אסטרטגיים.
+## From my kitchen
 
-עוף מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, זרחן ואבץ. זהו מקור חלבון רזה, נמוך יותר בשומן רווי בהשוואה לבשר אדום. מגוון הירקות מספק מיקרונוטריאנטים שונים: פלפלים תורמים ויטמין C וקרוטנואידים, קישואים מספקים אשלגן וכמויות קטנות של רכיבים תזונתיים שונים, בצלים מספקים קוורצטין וסיבים פריביוטיים, ופטריות תורמות ויטמיני B וסלניום.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול פחמימות, מאזן תגובה גליקמית. שיטת הבישול (צלייה) יכולה לשפר טעמים מסוימים ועשויה להפחית תכולת שומן בהשוואה לשיטות בישול אחרות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
+- [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinate in the fridge, set some aside, never reuse it
+- [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
+- [National Cancer Institute: Chemicals in cooked meat](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet): what is known, what is not, and how to lower them
+- [America's Test Kitchen: Marinating myths](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): how deep a marinade goes
 
-- **חלבון מלא**: עוף מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת ברזל**: בעוד שעוף מספק ברזל הים (זמין ביולוגית מאוד), ויטמין C מירקות משפר ספיגה ותומך בשימוש בברזל.
-- **ספיגת אבץ**: חלבון בעלי חיים משפר ספיגת אבץ, והשילוב עם ירקות מספק מקור טוב למינרל חיוני זה.
-- **סינרגיה ויטמיני B**: עוף מספק B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **תמיכה נוגדת חמצון**: נוגדי חמצון שונים מירקות (ויטמין C, קוורצטין, קרוטנואידים) עובדים יחד להפחתת לחץ חמצוני.
-- **תמיכה בשובע**: השילוב של חלבון, סיבים ונפח מירקות מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם חזה עוף או ירך, ללא עצמות ועור
-2. 1 פלפל בינוני (כל צבע), חתוך לפרוסות
-3. 1 קישוא בינוני, חתוך לעיגולים או חצי ירח
-4. 1 בצל בינוני, חתוך לפלחים
-5. 150–200 גרם פטריות (כפתור, קרמיני או פורטובלו), חתוכות לפרוסות
-6. 2–3 כפות שמן זית
-7. 2 שיני שום, קצוצות
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (רוזמרין, טימין או אורגנו)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מכינים מרינדה: מערבבים שמן זית, מיץ לימון, שום קצוץ, עשבי תיבול, מלח ופלפל שחור בקערה.
-2. מניחים עוף במרינדה ונותנים לשבת לפחות 30 דקות (או עד 2 שעות במקרר) לשיפור טעם ורכות.
-3. מכינים ירקות: חותכים פלפל, קישוא, בצל ופטריות לגדלים אחידים לבישול שווה.
-4. מחממים גריל או מחבת גריל לחום בינוני-גבוה.
-5. מוציאים עוף מהמרינדה (שומרים מרינדה לירקות) וצולים 6–8 דקות לכל צד, או עד שטמפרטורה פנימית מגיעה ל־75°C ונוזלים צלולים.
-6. בזמן שהעוף מתבשל, מערבבים ירקות עם מרינדה שמורה.
-7. צולים ירקות: מניחים על גריל או במחבת גריל, מבשלים 8–10 דקות, הופכים מדי פעם, עד רכות וצריבה קלה.
-8. מסירים עוף וירקות מהאש. נותנים לעוף לנוח 5 דקות לפני חיתוך.
-9. מגישים עוף לצד ירקות צלויים, מזלפים עם כל מרינדה נותרת או מיץ לימון טרי אם רצוי.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: כלילת ירקות נוספים כמו חציל, אספרגוס או עגבניות שרי למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת עוף או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת אבקת צ'ילי, פפריקה או כמון למרינדה למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת שמן זית במרינדה והתמקדות בצלייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת בטטות או גזר לבטא-קרוטן וויטמינים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~30–35 גרם
-* פחמימות: ~15–20 גרם
-* סיבים תזונתיים: ~4–6 גרם
-* שומן: ~15–20 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~1–1.5 מיקרוגרם), ניאצין (~15–20 מ"ג), סלניום (~30–40 מיקרוגרם), ויטמין C (~60–80 מ"ג), אבץ (~2–3 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

@@ -1,130 +1,84 @@
 ---
 title: "Chicken and Vegetable Skewers"
-description: "Chicken and Vegetable Skewers — a nutrient-dense, science-based healthy recipe."
+description: "Lemon and oregano chicken thighs on skewers, with the vegetables on their own sticks so both come out right."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chicken and Vegetable Skewers
 
-## Scientific Rationale & Nutrient Synergy
+Close family of shish taouk, whose name simply means ["skewer" and "chicken" in Turkish](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds). The classic is made with yogurt. This one is lemon, garlic and oregano, with the yogurt version below. One rule makes it work: chicken on one stick, vegetables on another.
 
-This meal combines lean animal protein with a variety of vegetables to create a balanced, nutrient-dense dish. The grilling method enhances flavors while preserving nutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 (about 12 skewers) | 45 minutes | 1 hour 15 minutes on a grill, a bit longer in a pan | 2 days in the fridge | Not cooked yet |
 
-Chicken provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, phosphorus, and zinc. Vegetables provide various micronutrients: bell peppers contribute vitamin C and carotenoids, onions provide quercetin and prebiotic fiber, zucchini provides potassium and small amounts of various nutrients, and mushrooms provide B vitamins and selenium.
+**Contains:** none of the common ones.
 
-The combination creates a balanced meal where protein slows digestion, providing sustained satiety. The grilling method can enhance certain flavors and may reduce fat content compared to other cooking methods.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 50 g (3½ tablespoons) olive oil
+- 60 ml (4 tablespoons) lemon juice, from 1 or 2 lemons
+- 3 garlic cloves, grated
+- 2 teaspoons dried oregano
+- 6 g (1 teaspoon) fine salt
+- ½ teaspoon black pepper
+- 600 g boneless, skinless chicken thighs, in 3 cm cubes
+- 300 g red peppers (2 medium), in 3 cm squares
+- 200 g onion (1 large), in wedges
+- 250 g zucchini (1 big one), in thick rounds
+- 200 g small mushrooms, whole
 
-- **Complete Protein**: Chicken provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Iron Absorption**: While chicken provides heme iron (highly bioavailable), vitamin C from vegetables enhances iron utilization.
-- **B Vitamin Synergy**: Chicken provides B12 (only in animal foods) while vegetables contribute other B vitamins, creating a comprehensive B-complex profile.
-- **Antioxidant Support**: Various antioxidants from vegetables (vitamin C, quercetin, carotenoids) work together to reduce oxidative stress.
-- **Satiety Support**: The combination of protein and fiber from vegetables promotes satiety and helps regulate appetite.
+About 12 skewers, a grill or a wide ridged pan, two bowls, and a food thermometer if you have one.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 300–400 g chicken breast or thigh, cut into cubes
-2. 2 bell peppers (any color), cut into chunks
-3. 1 medium onion, cut into wedges
-4. 1 medium zucchini, cut into rounds
-5. 150–200 g mushrooms, whole or halved
-6. 3–4 tablespoons olive oil
-7. 2 cloves garlic, minced
-8. 1 lemon, juiced
-9. Fresh herbs (rosemary, thyme, or oregano)
-10. Salt and black pepper, to taste
+1. **Soak wooden skewers** in water for [30 to 60 minutes, so they don't burn](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide). Metal ones need nothing.
+2. **Mix the marinade.** Whisk the oil, lemon juice, garlic, oregano, salt and pepper. Pour half into a second bowl and keep it clean.
+3. **Marinate the chicken** in the first bowl, in the fridge, for 30 minutes to 2 hours.
+4. **Thread the vegetables first**, on clean skewers with a clean knife and board. Leave a small gap between pieces. Brush them with half of the clean marinade.
+5. **Then thread the chicken** on its own skewers, again with small gaps. Now wash your hands, the board and anything the raw chicken touched.
+6. **Start the vegetables** over medium-high heat. They need 10 to 12 minutes, with a few turns, until the edges char and the onion softens. In a pan, do them in two batches and then start the chicken.
+7. **Add the chicken** as soon as there is room. Give it 10 to 12 minutes, turning every couple of minutes. Halfway through, change to clean tongs. Check the biggest cube: [74°C in the middle](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures), or no pink and clear juice when you cut it.
+8. **Serve on a clean plate**, with the last of the clean marinade spooned over. The bowl that held raw chicken goes in the sink, and [its marinade goes in the bin](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness).
+9. **Leftovers:** pull everything off the sticks, chill within two hours, and [finish within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely).
 
-## Preparation Method
+## Why it works
 
-1. Prepare marinade: combine olive oil, lemon juice, minced garlic, herbs, salt, and black pepper in a bowl.
-2. Add chicken cubes to marinade and let sit for at least 30 minutes (or up to 2 hours in the refrigerator).
-3. Prepare vegetables: cut bell peppers, onion, zucchini, and mushrooms into uniform sizes for skewering.
-4. Thread chicken and vegetables alternately onto skewers.
-5. Preheat grill or grill pan to medium-high heat.
-6. Grill skewers for 10–15 minutes, turning occasionally, until chicken is cooked through (internal temperature 75°C/165°F) and vegetables are tender and lightly charred.
-7. Remove from heat and serve immediately.
+**Two kinds of stick.** Mixed skewers look lovely in photos. But a mushroom, a wedge of onion and a cube of chicken all want different times. On separate sticks you can take each one off when it is ready. It also keeps raw chicken juice off the vegetables.
 
-## Optional Modifications & Variations
+**Gaps matter.** Pieces squeezed together shield each other from the heat. [A little space lets it reach every side](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide).
 
-* **Enhanced Vegetables**: Add cherry tomatoes, eggplant, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Increase chicken quantity or add additional protein sources.
-* **Spice Variations**: Add chili powder, paprika, or other spices to marinade for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil in marinade and focus on grilling without additional fats.
-* **Additional Micronutrients**: Include sweet potatoes or other vegetables for additional vitamins and minerals.
+**Peppers bring the vitamin C.** Half a cup of raw red pepper holds [about a full day's worth](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Heat takes some of it away, so keep a few strips raw for crunch.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal (assuming 3–4 skewers).
+- **Shish taouk style:** swap 30 g of the oil for 100 g of plain yogurt, and add 1 teaspoon of sweet paprika. Now it contains milk.
+- **Breast instead of thigh:** same weight, a little leaner. Start checking after 8 minutes, because it dries out faster.
+- **No grill:** use two trays, one for the chicken and one for the vegetables. Give them about 20 minutes at 220°C and turn them once. You get less char and an easier evening.
 
-* Energy (kcal): ~400–500
-* Protein: ~35–40 g
-* Carbohydrates: ~15–20 g
-* Dietary Fiber: ~4–6 g
-* Fat: ~20–25 g
-* Key Micronutrients: Vitamin B12 (~1–1.5 μg), Niacin (~15–20 mg), Selenium (~30–40 μg), Vitamin C (~80–100 mg), Zinc (~3–4 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# שיפודי עוף וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 360 kcal | 33 g | 15 g, fibre included | 4 g | 19 g | 740 mg (1.9 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Oregano and pepper are left out. A little oil and salt leaves with the used marinade.
 
-ארוחה זו משלבת חלבון בעלי חיים רזה עם מגוון ירקות ליצירת מנה מאוזנת וצפופה תזונתית. שיטת הצלייה משפרת טעמים תוך שימור רכיבים תזונתיים.
+## From my kitchen
 
-עוף מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, זרחן ואבץ. ירקות מספקים מיקרונוטריאנטים שונים: פלפלים תורמים ויטמין C וקרוטנואידים, בצלים מספקים קוורצטין וסיבים פריביוטיים, קישואים מספקים אשלגן וכמויות קטנות של רכיבים תזונתיים שונים, ופטריות מספקות ויטמיני B וסלניום.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול, מספק שובע מתמשך. שיטת הצלייה יכולה לשפר טעמים מסוימים ועשויה להפחית תכולת שומן בהשוואה לשיטות בישול אחרות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
+- [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinade, plates and raw meat
+- [Food Network: How to assemble and cook kebabs](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): soaking sticks and leaving gaps
+- [Arab America: Shish tawook](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): the name and the classic marinade
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): peppers, and what heat does
 
-- **חלבון מלא**: עוף מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת ברזל**: בעוד שעוף מספק ברזל הים (זמין ביולוגית מאוד), ויטמין C מירקות משפר שימוש בברזל.
-- **סינרגיה ויטמיני B**: עוף מספק B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **תמיכה נוגדת חמצון**: נוגדי חמצון שונים מירקות (ויטמין C, קוורצטין, קרוטנואידים) עובדים יחד להפחתת לחץ חמצוני.
-- **תמיכה בשובע**: השילוב של חלבון וסיבים מירקות מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 300–400 גרם חזה עוף או ירך, חתוך לקוביות
-2. 2 פלפלים (כל צבע), חתוכים לחתיכות
-3. 1 בצל בינוני, חתוך לפלחים
-4. 1 קישוא בינוני, חתוך לעיגולים
-5. 150–200 גרם פטריות, שלמות או חתוכות לחצי
-6. 3–4 כפות שמן זית
-7. 2 שיני שום, קצוצות
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (רוזמרין, טימין או אורגנו)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מכינים מרינדה: מערבבים שמן זית, מיץ לימון, שום קצוץ, עשבי תיבול, מלח ופלפל שחור בקערה.
-2. מוסיפים קוביות עוף למרינדה ונותנים לשבת לפחות 30 דקות (או עד 2 שעות במקרר).
-3. מכינים ירקות: חותכים פלפלים, בצל, קישוא ופטריות לגדלים אחידים לשיפוד.
-4. משחילים עוף וירקות לסירוגין על שיפודים.
-5. מחממים גריל או מחבת גריל לחום בינוני-גבוה.
-6. צולים שיפודים 10–15 דקות, הופכים מדי פעם, עד שהעוף מבושל (טמפרטורה פנימית 75°C) והירקות רכים וצריבה קלה.
-7. מסירים מהאש ומגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת עגבניות שרי, חציל או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות עוף או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת אבקת צ'ילי, פפריקה או תבלינים אחרים למרינדה למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת שמן זית במרינדה והתמקדות בצלייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת בטטות או ירקות אחרים לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה (בהנחה של 3–4 שיפודים).
-
-* אנרגיה (קק"ל): ~400–500
-* חלבון: ~35–40 גרם
-* פחמימות: ~15–20 גרם
-* סיבים תזונתיים: ~4–6 גרם
-* שומן: ~20–25 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~1–1.5 מיקרוגרם), ניאצין (~15–20 מ"ג), סלניום (~30–40 מיקרוגרם), ויטמין C (~80–100 מ"ג), אבץ (~3–4 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

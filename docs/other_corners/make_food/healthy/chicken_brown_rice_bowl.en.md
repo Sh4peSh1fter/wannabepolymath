@@ -1,132 +1,83 @@
 ---
 title: "Chicken and Brown Rice Bowl"
-description: "Chicken and Brown Rice Bowl — a nutrient-dense, science-based healthy recipe."
+description: "Browned chicken, green broccoli and brown rice with soy and sesame, cooked in one wide pan and one pot."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chicken and Brown Rice Bowl
 
-## Scientific Rationale & Nutrient Synergy
+A weeknight bowl that takes as long as the rice does. Put the rice on, chop the vegetables, then the chicken, and by the time the rice is drained the pan is nearly done. It also makes a good lunch for the next day, and only the next day. The reason is in step 8.
 
-This balanced meal combines lean animal protein with whole grains and vegetables to create a nutritionally complete dish. The combination provides complete protein, complex carbohydrates, fiber, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | 45 minutes | 1 day in the fridge, because of the rice | Not cooked yet |
 
-Chicken provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, phosphorus, and zinc. It is a lean protein source, lower in saturated fat compared to red meats. Brown rice contributes complex carbohydrates, B vitamins (especially thiamine and niacin), fiber, magnesium, and phosphorus. Vegetables provide various micronutrients: broccoli contributes vitamin C and sulforaphane, carrots provide beta-carotene, and bell peppers contribute vitamin C and carotenoids.
+**Contains:** soy, wheat (in most soy sauce), sesame.
 
-The combination creates a balanced meal where protein slows carbohydrate digestion, moderating glycemic response. The healthy fats (if added) enhance absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 240 g (1¼ cups) brown rice
+- 500 g boneless, skinless chicken breast, in 2 cm cubes
+- ½ teaspoon black pepper
+- 27 g (2 tablespoons) olive oil
+- 400 g broccoli (1 head), in small florets
+- 200 g carrots (2 medium), in thin slices
+- 150 g red pepper (1 medium), in strips
+- 3 garlic cloves, chopped
+- 45 ml (3 tablespoons) soy sauce
+- 9 g (2 teaspoons) toasted sesame oil
+- 12 g (1½ tablespoons) sesame seeds
+- Optional: 2 spring onions, sliced
 
-- **Complete Protein**: Chicken provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Protein-Carbohydrate Balance**: Chicken's protein slows gastric emptying and carbohydrate digestion, moderating glycemic response from brown rice and providing sustained energy release.
-- **Iron Absorption**: While chicken provides heme iron (highly bioavailable), vitamin C from vegetables enhances iron utilization and supports overall iron status.
-- **B Vitamin Synergy**: Chicken provides B12 (only in animal foods) while brown rice contributes other B vitamins, creating a comprehensive B-complex profile.
-- **Fiber and Satiety**: The combination of protein, complex carbohydrates, and fiber promotes satiety and helps regulate appetite.
+A 3-litre pot, a sieve, and a wide frying pan (30 cm) with a lid.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g chicken breast or thigh, boneless and skinless
-2. 100–150 g (½–¾ cup) uncooked brown rice
-3. 150 g broccoli florets
-4. 1 medium carrot, julienned or sliced
-5. 1 bell pepper (any color), sliced
-6. 2–3 tablespoons olive oil or sesame oil
-7. 2 cloves garlic, minced
-8. 1 tablespoon soy sauce or tamari
-9. Salt and black pepper, to taste
-10. Optional: sesame seeds, green onions
+1. **Boil the rice like pasta.** Bring about 2 litres of water to a boil. Add the rice and cook 25 to 35 minutes, until it is tender with a little bite. Drain it well, return it to the hot pot, cover, and let it sit 5 minutes.
+2. **Chop the vegetables first, the chicken last.** Season the chicken with the pepper. The soy sauce brings the salt later. Then wash your hands, the knife and the board.
+3. **Brown the chicken.** Heat 1 tablespoon of oil in the wide pan over medium-high heat. Spread out the cubes and leave them alone for 2 minutes. Then turn them for 4 to 6 minutes more, until the biggest one has no pink inside and clear juice. A thermometer is the sure way: [74°C in the middle](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Move to a clean plate.
+4. **Start the vegetables.** Add the second tablespoon of oil, the broccoli and the carrots. Stir for 2 minutes.
+5. **Steam them.** Add 3 tablespoons of water and put the lid on for 2 minutes. The broccoli should turn bright green.
+6. **Take the lid off.** Add the pepper and garlic and stir for 2 minutes, until the water is gone and the garlic smells good.
+7. **Put it together.** Return the chicken, add the soy sauce, and toss for a minute. Take off the heat and stir in the sesame oil. Serve over the rice with sesame seeds and spring onions.
+8. **Pack leftovers quickly.** Spread spare rice on a plate and get it into the fridge [quickly, ideally within an hour, and eat it within 24 hours](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice). Chill the chicken and vegetables at the same time, in a shallow box. Reheat once only, until steaming hot all through.
 
-## Preparation Method
+## Why it works
 
-1. Cook brown rice according to package instructions (typically 1:2 ratio rice to water, simmered for 40–45 minutes until tender).
-2. While rice cooks, cut chicken into bite-sized pieces and season with salt and black pepper.
-3. Heat 1 tablespoon oil in a large skillet or wok over medium-high heat.
-4. Cook chicken pieces for 6–8 minutes until golden brown and cooked through. Remove and set aside.
-5. In the same pan, add remaining oil if needed, then add garlic and stir for 30 seconds.
-6. Add vegetables (broccoli, carrot, bell pepper) and stir-fry for 4–5 minutes until tender but still crisp.
-7. Return chicken to the pan, add soy sauce, and stir to combine.
-8. Serve chicken and vegetables over brown rice, optionally garnished with sesame seeds and green onions.
+**The rice rule is real.** Rice can carry [spores that survive cooking](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice). If cooked rice sits around warm, they wake up and can leave a toxin behind. That is why rice gets one hour where other leftovers get two.
 
-## Optional Modifications & Variations
+**Lots of water, on purpose.** Rice takes up arsenic from soil and water, and [brown rice holds more than white](https://health.clevelandclinic.org/arsenic-in-rice). Cooking it in 6 to 10 parts water and draining it removes 40 to 60%. Some nutrients go down the sink too. The same page calls the risk very low for most people, and asks for more care with young children and in pregnancy.
 
-* **Enhanced Vegetables**: Add additional vegetables such as snow peas, mushrooms, or bok choy for more variety and nutrients.
-* **Higher Protein**: Increase chicken portion or add eggs for additional complete protein.
-* **Spice Variations**: Add ginger, chili flakes, or five-spice powder for additional flavor complexity.
-* **Lower Calorie**: Reduce oil quantity and increase vegetable content.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) for additional vitamins and minerals.
+**A short steam for the broccoli.** Vitamin C [dissolves in water and doesn't love heat](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Two minutes with a splash of water cooks the stems without drowning them.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **No soy or wheat:** use 2 tablespoons of lemon juice, 1 tablespoon of water and ½ teaspoon of salt. For wheat alone, tamari marked gluten-free does it.
+- **Meatless:** swap the chicken for 400 g of firm tofu, pressed dry and cubed. Brown it 3 minutes a side.
+- **Hotter:** add 1 tablespoon of grated ginger and a pinch of chili flakes with the garlic.
 
-* Energy (kcal): ~450–550
-* Protein: ~35–40 g
-* Carbohydrates: ~50–60 g
-* Dietary Fiber: ~6–8 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin B12 (~1–1.5 μg), Niacin (~15–20 mg), Selenium (~25–30 μg), Vitamin C (~60–80 mg), Magnesium (~80–100 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil, soy sauce and sesame counted:
 
-# קערת עוף ואורז חום
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 540 kcal | 38 g | 62 g, fibre included | 7 g | 16 g | 790 mg (2.0 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Pepper and spring onions are left out.
 
-ארוחה מאוזנת זו משלבת חלבון בעלי חיים רזה עם דגנים מלאים וירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, פחמימות מורכבות, סיבים ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-עוף מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, זרחן ואבץ. זהו מקור חלבון רזה, נמוך יותר בשומן רווי בהשוואה לבשר אדום. אורז חום תורם פחמימות מורכבות, ויטמיני B (במיוחד תיאמין וניאצין), סיבים, מגנזיום וזרחן. ירקות מספקים מיקרונוטריאנטים שונים: ברוקולי תורם ויטמין C וסולפוראפן, גזר מספק בטא-קרוטן, ופלפלים תורמים ויטמין C וקרוטנואידים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול פחמימות, מאזן תגובה גליקמית. השומנים הבריאים (אם מתווספים) משפרים ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): one hour to cool, 24 hours to eat
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
+- [Cleveland Clinic: Arsenic in rice](https://health.clevelandclinic.org/arsenic-in-rice): brown rice, and cooking in lots of water
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): heat, water and steaming
 
-- **חלבון מלא**: עוף מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **איזון חלבון-פחמימה**: החלבון של עוף מאט התרוקנות קיבה ועיכול פחמימות, מאזן תגובה גליקמית מאורז חום ומספק שחרור אנרגיה מתמשך.
-- **ספיגת ברזל**: בעוד שעוף מספק ברזל הים (זמין ביולוגית מאוד), ויטמין C מירקות משפר שימוש בברזל ותומך במצב ברזל כללי.
-- **סינרגיה ויטמיני B**: עוף מספק B12 (רק במזונות בעלי חיים) בעוד שאורז חום תורם ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **סיבים ושובע**: השילוב של חלבון, פחמימות מורכבות וסיבים מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם חזה עוף או ירך, ללא עצמות ועור
-2. 100–150 גרם (½–¾ כוס) אורז חום לא מבושל
-3. 150 גרם פרחי ברוקולי
-4. 1 גזר בינוני, חתוך לג'וליאן או פרוסות
-5. 1 פלפל (כל צבע), חתוך לפרוסות
-6. 2–3 כפות שמן זית או שמן שומשום
-7. 2 שיני שום, קצוצות
-8. 1 כף רוטב סויה או טאמארי
-9. מלח ופלפל שחור, לפי הטעם
-10. אופציונלי: זרעי שומשום, בצל ירוק
-
-## אופן ההכנה
-
-1. מבשלים אורז חום לפי הוראות האריזה (בדרך כלל יחס 1:2 אורז למים, מבושל 40–45 דקות עד רכות).
-2. בזמן שהאורז מתבשל, חותכים עוף לחתיכות בגודל ביס ומתבלים במלח ופלפל שחור.
-3. מחממים 1 כף שמן במחבת גדולה או ווק על אש בינונית-גבוהה.
-4. מבשלים חתיכות עוף 6–8 דקות עד השחמה זהובה ובישול מלא. מסירים ומניחים בצד.
-5. באותה מחבת, מוסיפים שמן נוסף אם נדרש, אז מוסיפים שום ומערבבים 30 שניות.
-6. מוסיפים ירקות (ברוקולי, גזר, פלפל) וטוגנים מוקפצים 4–5 דקות עד רכות אך עדיין פריכים.
-7. מחזירים עוף למחבת, מוסיפים רוטב סויה ומערבבים לאיחוד.
-8. מגישים עוף וירקות מעל אורז חום, אופציונלית מעוטרים בזרעי שומשום ובצל ירוק.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו אפונה סינית, פטריות או בוק צ'וי למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת עוף או הוספת ביצים לחלבון מלא נוסף.
-* **וריאציות תבלינים**: הוספת ג'ינג'ר, פתיתי צ'ילי או אבקת חמש תבלינים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~450–550
-* חלבון: ~35–40 גרם
-* פחמימות: ~50–60 גרם
-* סיבים תזונתיים: ~6–8 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~1–1.5 מיקרוגרם), ניאצין (~15–20 מ"ג), סלניום (~25–30 מיקרוגרם), ויטמין C (~60–80 מ"ג), מגנזיום (~80–100 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
