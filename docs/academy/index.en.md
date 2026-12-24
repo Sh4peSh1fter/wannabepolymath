@@ -10,7 +10,7 @@ hide:
 # Academy
 
 <figure markdown="span">
-  ![Academy Banner](./_assets/academy_banner.png){: .center }
+  ![Academy Banner](../assets/sketches/academy.svg#only-light){: .center }![Academy Banner](../assets/sketches/academy_dark.svg#only-dark){: .center }
   <figcaption>Hub for learning and skill-sharing</figcaption>
 </figure>
 
