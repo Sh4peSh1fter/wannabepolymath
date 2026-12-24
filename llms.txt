@@ -300,6 +300,7 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 - [Mackerel with Quinoa and Vegetables](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mackerel_quinoa_veggies/)
 - [Mackerel with Roasted Vegetables](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mackerel_roasted_veggies/)
 - [Mediterranean Bowl with Hummus](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mediterranean_bowl/)
+- [Narcissus Eggs with Leeks and Spinach](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/narcissus_eggs/)
 - [Overnight Oats](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/overnight_oats/)
 - [Quinoa Salad with Vegetables](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/quinoa_salad/)
 - [Red Lentil Dal with Vegetables](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/red_lentil_dal/)
