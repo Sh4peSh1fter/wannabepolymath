@@ -50,27 +50,29 @@ theme:
   palette:
     # Palette toggle for automatic mode
     - media: "(prefers-color-scheme)"
+      primary: custom # colors live in assets/stylesheets/sketchbook.css
+      accent: custom
       toggle:
         icon: material/theme-light-dark
         name: Switch to light mode
     # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: deep purple
-      accent: purple
+      primary: custom # colors live in assets/stylesheets/sketchbook.css
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to dark mode
     # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: deep purple
-      accent: purple
+      primary: custom # colors live in assets/stylesheets/sketchbook.css
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to system preference
   font: # can be set to any valid font from https://fonts.google.com/
-    text: Roboto
+    text: Assistant # covers both English and Hebrew
     code: Roboto Mono
   favicon: assets/favicon.png # Path relative to docs_dir
   logo: assets/logo.png     # Path relative to docs_dir
@@ -91,6 +93,10 @@ plugins:
   # local builds dependency-free. Set CI=true locally to preview cards.
   - social:
       enabled: !ENV [CI, false]
+      cards_layout_options:
+        background_color: "#1A365D" # Deep Blue; the "custom" palette has no built-in card color
+        color: "#F7FAFC"
+        font_family: Roboto
   - i18n:
       docs_structure: suffix # Using suffixed files (e.g., index.en.md)
       # Text direction (LTR/RTL) is derived automatically from each locale by
@@ -103,6 +109,18 @@ plugins:
         - locale: he
           name: עברית       # Hebrew name in the language selector
           build: true
+          # The Hebrew side lists only what is written in Hebrew. Add a page here once it
+          # has a .he.md file; everything else stays reachable on the English side.
+          nav:
+            - דף הבית: index.md
+            - השקעות: other_corners/investing/index.md
+            - קורסי פייתון:
+              - סקירה: academy/courses/index.md
+              - פייתון למתחילים: academy/courses/python_for_beginners/index.md
+              - פייתון למתקדמים: academy/courses/python_advanced/index.md
+              - פייתון פרונט-אנד ו-API: academy/courses/python_web_and_apis/index.md
+              - פייתון ורשתות: academy/courses/python_and_networks/index.md
+              - פייתון ודאטא: academy/courses/python_and_data/index.md
       reconfigure_material: true     # Allows the plugin to configure Material theme settings (like language and direction)
       reconfigure_search: true       # Allows the plugin to configure the search plugin
       fallback_to_default: true      # If a page is missing in a language, use the default language's page
@@ -134,11 +152,14 @@ plugins:
 
 # --- Custom CSS/JS ---
 extra_css:
+  - https://fonts.googleapis.com/css2?family=Playpen+Sans+Hebrew:wght@700&display=swap
   - assets/stylesheets/extra.css
+  - assets/stylesheets/sketchbook.css
 
 # MathJax loader for pymdownx.arithmatex (generic: true). Without this, block/inline
 # math ($...$, $$...$$) would render as raw text instead of typeset equations.
 extra_javascript:
+  - assets/javascripts/wander.js
   - assets/javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
@@ -204,6 +225,8 @@ extra:
 # Use BASE filenames here. The i18n plugin will find the suffixed versions.
 nav:
   - Home: index.md
+  - Topics:
+    - Woodworking: topics/woodworking.en.md
   - Observatory:
     - Overview: observatory/index.md
     - "Cross-Cutting Concepts": observatory/cross_cutting/index.en.md

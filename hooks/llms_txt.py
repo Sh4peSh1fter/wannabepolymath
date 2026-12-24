@@ -19,6 +19,7 @@ import os
 # Section title -> list of top-level path prefixes (relative to docs/, without language
 # suffix in the built URL). Order defines the order in llms.txt.
 _SECTIONS: list[tuple[str, tuple[str, ...]]] = [
+    ("Topics (one subject across the Corners)", ("topics/",)),
     ("Observatory (reference)", ("observatory/",)),
     ("Academy (learning)", ("academy/",)),
     ("Round Table (analysis)", ("round_table/",)),
