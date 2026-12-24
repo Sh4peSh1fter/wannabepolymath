@@ -10,7 +10,7 @@ hide:
 <div class="sk-hero" markdown>
 <div class="sk-hello" markdown>
 
-![A hand-drawn sheep saying hello](./assets/sketches/hello.svg){ .sk-greeter }
+![A hand-drawn sheep saying hello](./assets/sketches/hello.svg#only-light){ .sk-greeter }![A hand-drawn sheep saying hello](./assets/sketches/hello_dark.svg#only-dark){ .sk-greeter }
 
 <div class="sk-bubble" markdown>
 
@@ -82,27 +82,27 @@ One subject, gathered from every Corner.
 
 <div class="sk-corners" markdown>
 
--   [![](./assets/sketches/observatory.svg){ loading=lazy }**Observatory**](./observatory/index.en.md)
+-   [![](./assets/sketches/observatory.svg#only-light){ loading=lazy }![](./assets/sketches/observatory_dark.svg#only-dark){ loading=lazy }**Observatory**](./observatory/index.en.md)
 
     Collect, define, and connect key terms, concepts, influential figures, and sources.
 
--   [![](./assets/sketches/round_table.svg){ loading=lazy }**Round Table**](./round_table/index.en.md)
+-   [![](./assets/sketches/round_table.svg#only-light){ loading=lazy }![](./assets/sketches/round_table_dark.svg#only-dark){ loading=lazy }**Round Table**](./round_table/index.en.md)
 
     Dissecting challenges, brainstorming solutions, and conceptualizing projects.
 
--   [![](./assets/sketches/incubator.svg){ loading=lazy }**Incubator**](./incubator/index.en.md)
+-   [![](./assets/sketches/incubator.svg#only-light){ loading=lazy }![](./assets/sketches/incubator_dark.svg#only-dark){ loading=lazy }**Incubator**](./incubator/index.en.md)
 
     Showcasing projects and ideas being designed and developed.
 
--   [![](./assets/sketches/academy.svg){ loading=lazy }**Academy**](./academy/index.en.md)
+-   [![](./assets/sketches/academy.svg#only-light){ loading=lazy }![](./assets/sketches/academy_dark.svg#only-dark){ loading=lazy }**Academy**](./academy/index.en.md)
 
     Learning and skill-sharing hub I write.
 
--   [![](./assets/sketches/bazaar.svg){ loading=lazy }**Bazaar**](./bazaar/index.en.md)
+-   [![](./assets/sketches/bazaar.svg#only-light){ loading=lazy }![](./assets/sketches/bazaar_dark.svg#only-dark){ loading=lazy }**Bazaar**](./bazaar/index.en.md)
 
     Collection of needs, and researched and recommended items to fit them.
 
--   [![](./assets/sketches/hall_of_fame.svg){ loading=lazy }**Hall of Fame**](./hall_of_fame/index.en.md)
+-   [![](./assets/sketches/hall_of_fame.svg#only-light){ loading=lazy }![](./assets/sketches/hall_of_fame_dark.svg#only-dark){ loading=lazy }**Hall of Fame**](./hall_of_fame/index.en.md)
 
     Take inspiration and honor different figures.
 
@@ -119,7 +119,7 @@ Any feedback will be very helpful! so feel free to reach :)
 
 <div class="sk-bye" markdown>
 
-![A sheep walking through an open door](./assets/sketches/happy_learning.svg){ loading=lazy }
+![A sheep walking through an open door](./assets/sketches/happy_learning.svg#only-light){ loading=lazy }![A sheep walking through an open door](./assets/sketches/happy_learning_dark.svg#only-dark){ loading=lazy }
 
 Happy Learning!
 
