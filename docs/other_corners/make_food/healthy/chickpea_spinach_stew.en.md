@@ -1,140 +1,86 @@
 ---
 title: "Chickpea and Spinach Stew"
-description: "Chickpea and Spinach Stew — a nutrient-dense, science-based healthy recipe."
+description: "A smoky stew of chickpeas and a lot of spinach, inspired by a favourite dish from Seville."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chickpea and Spinach Stew
 
-## Scientific Rationale & Nutrient Synergy
+In Seville this is called *espinacas con garbanzos*, and it is [the city's favourite vegetable dish, with roots in Moorish cooking](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret). Smoked paprika, cumin, garlic, and far more spinach than looks reasonable. It will shrink. It always does.
 
-This plant-based stew combines legumes with dark leafy greens to create a nutrient-dense meal rich in protein, fiber, iron, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 2 hours, plus a night of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-Chickpeas provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), magnesium, and zinc. Spinach contributes iron, vitamin K, folate, vitamin A (as beta-carotene), vitamin C, and various antioxidants including lutein and zeaxanthin.
+**Contains:** none of the common ones. Gluten, if you thicken it with bread.
 
-The combination creates a balanced meal with good satiety. The vitamin C from spinach enhances absorption of non-heme iron from chickpeas.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried chickpeas
+- 40 g (3 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 6 g (1 teaspoon) fine salt
+- 5 garlic cloves, sliced
+- 2 teaspoons smoked paprika (or sweet)
+- 1 teaspoon ground cumin
+- ¼ teaspoon black pepper
+- 1 tablespoon tomato paste
+- 250 g tomatoes (2 medium), diced
+- 400 g spinach, washed and roughly chopped (or frozen, thawed and squeezed dry)
+- 1 lemon, or 1 tablespoon of sherry vinegar
 
-- **Iron Absorption Enhancement**: Vitamin C from spinach enhances absorption of non-heme iron from chickpeas. The acidic cooking environment further supports iron bioavailability.
-- **Fiber and Gut Health**: The combination of soluble fiber from chickpeas and insoluble fiber from spinach supports digestive health and provides prebiotic substrates.
-- **Antioxidant Synergy**: Various antioxidants from spinach (vitamin C, lutein, zeaxanthin, quercetin) work together to reduce oxidative stress.
-- **Protein and Satiety**: The combination of protein from chickpeas and fiber from both chickpeas and spinach promotes satiety and helps regulate appetite.
-- **Folate Content**: Both chickpeas and spinach are rich in folate, important for DNA synthesis and cell division.
+A heavy 4-litre pot with a lid, a colander and a big bowl.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried chickpeas, soaked overnight, or 400 g (2 cups) cooked
-2. 200 g fresh spinach, roughly chopped
-3. 1 large onion, diced
-4. 3–4 cloves garlic, minced
-5. 2 medium tomatoes, diced
-6. 1 tablespoon tomato paste
-7. 1 teaspoon ground cumin
-8. 1 teaspoon paprika
-9. 2 tablespoons olive oil
-10. 500 ml vegetable stock or water
-11. Salt and black pepper, to taste
-12. Fresh lemon juice, to taste
+1. **Soak.** The night before, cover the chickpeas with 1.5 litres of cold water. Leave 8 to 12 hours, in the fridge if your kitchen is hot. Pour the water away and rinse.
+2. **Boil hard for 30 minutes** in 2 litres of fresh water. Soaking, changing the water and [a real half-hour boil](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf) get rid of the lectins in raw pulses, which can make you ill.
+3. **Simmer until soft**, 30 to 60 minutes more, until they squash easily. Keep them covered, and top up with boiling water. Save 400 ml of the cooking water, or make it up with plain water, and drain. Wipe out the pot.
+4. **Cook the onion** in the oil with the salt over medium heat for 10 minutes, until golden.
+5. **Add the garlic** and stir for 1 minute, until it is just turning blond.
+6. **Add the paprika, cumin and pepper**, count to 20, then add the tomato paste and tomatoes at once, because paprika burns fast. Cook 5 minutes.
+7. **Add the chickpeas and the 400 ml of water.** Simmer 15 minutes. Crush a ladleful against the side of the pot to thicken it.
+8. **Add the spinach in big handfuls.** Let each one collapse before the next. Cook 5 minutes, until dark and silky.
+9. **Finish** with lemon juice or vinegar, a little at a time, and taste for salt.
+10. **Leftovers:** chill within two hours in shallow boxes. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until steaming.
 
-## Preparation Method
+## Why it works
 
-1. If using dried chickpeas, soak overnight (at least 8 hours), then drain and rinse. This reduces phytates and improves digestibility.
-2. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic and cook for another minute until fragrant.
-4. Add cumin and paprika, stir for 30 seconds to release flavors.
-5. Add tomatoes and tomato paste, cook for 3–4 minutes until tomatoes begin to break down.
-6. Add chickpeas and vegetable stock or water. Bring to a boil, then reduce heat to low.
-7. Cover and simmer for 45–60 minutes (if using pre-cooked chickpeas) or 1.5–2 hours (if using soaked dried chickpeas), until chickpeas are tender.
-8. Add spinach in the last 5 minutes of cooking to preserve vitamin C and other heat-sensitive nutrients.
-9. Season with salt, black pepper, and fresh lemon juice to taste.
-10. Serve hot, optionally with whole grain bread for complete protein complementarity.
+**Spinach keeps its calcium to itself.** On paper it is full of it. But it also holds oxalic acid, which grabs the calcium, so the body takes up [only about 5% of it, compared with 27% from milk](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). Spinach is still a lovely vegetable. Just don't count on it for your bones. [Kale is the leaf for that](./white_bean_kale_soup.md).
 
-## Optional Modifications & Variations
+**Lemon does two jobs.** It cuts through the oil and the earthiness. Its [vitamin C also helps you take up the iron in the chickpeas](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Add it at the end, because heat destroys some of it.
 
-* **Enhanced Vegetables**: Add additional vegetables such as bell peppers, carrots, or sweet potatoes for more variety and nutrients.
-* **Higher Protein**: Increase chickpea quantity or add additional legumes for more protein.
-* **Spice Variations**: Add turmeric, coriander, or chili powder for additional flavor and potential health benefits.
-* **Lower Sodium**: Use low-sodium vegetable stock or water, and reduce salt quantity.
-* **Additional Micronutrients**: Include other leafy greens (kale, Swiss chard) for additional vitamins and minerals.
+**Crushed chickpeas are the cream.** Their starch thickens the broth. In Seville, [fried bread pounded with garlic does this job](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret), and it's in the list below if you want it.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4 servings).
+- **The Seville way:** before step 4, fry 1 slice of stale bread (40 g) and 2 of the garlic cloves in the oil until golden. Lift them out, crush them, and add them in step 7. Thicker, and now it contains wheat.
+- **No time to soak?** Use 2 cans (400 g each) of chickpeas, drained and rinsed. Skip steps 1 to 3, use plain water in step 7, and it's ready in 40 minutes.
+- **An egg on top:** poach 1 egg a person in the stew, covered, 6 to 8 minutes, until the yolk is firm. Adds about 70 calories, 6 g of protein, and egg to the allergens.
 
-* Energy (kcal): ~250–300
-* Protein: ~12–15 g
-* Carbohydrates: ~35–40 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~8–10 g
-* Key Micronutrients: Iron (~4–5 mg), Folate (~200–250 μg), Vitamin K (~200–300 μg), Vitamin A (~800–1000 μg RAE), Vitamin C (~30–40 mg), Magnesium (~60–80 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# תבשיל חומוס ותרד
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 390 kcal | 18 g | 53 g, fibre included | 12 g | 15 g | 690 mg (1.8 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient, using dried chickpeas. Pepper and lemon are left out.
 
-תבשיל צמחי זה משלבת קטניות עם ירקות עלים כהים ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים, ברזל ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+## From my kitchen
 
-חומוס מספק חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), מגנזיום ואבץ. תרד תורם ברזל, ויטמין K, פולאט, ויטמין A (כבטא-קרוטן), ויטמין C ונוגדי חמצון שונים כולל לוטאין וזאקסנטין.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מתרד משפר ספיגת ברזל לא-הים מחומוס.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+- [America's Test Kitchen: Southern Spain's best-kept secret](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): the dish and the fried bread
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): spinach against milk
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): iron and heat
 
-- **שיפור ספיגת ברזל**: ויטמין C מתרד משפר ספיגת ברזל לא-הים מחומוס. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים מחומוס וסיבים לא מסיסים מתרד תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מתרד (ויטמין C, לוטאין, זאקסנטין, קוורצטין) עובדים יחד להפחתת לחץ חמצוני.
-- **חלבון ושובע**: השילוב של חלבון מחומוס וסיבים גם מחומוס וגם מתרד מקדם שובע ועוזר לווסת תיאבון.
-- **תכולת פולאט**: גם חומוס וגם תרד עשירים בפולאט, חשוב לסינתזת DNA וחלוקת תאים.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) חומוס יבש, מושרה בין לילה, או 400 גרם (2 כוסות) מבושל
-2. 200 גרם תרד טרי, חתוך גס
-3. 1 בצל גדול, חתוך לקוביות
-4. 3–4 שיני שום, קצוצות
-5. 2 עגבניות בינוניות, חתוכות לקוביות
-6. 1 כף רסק עגבניות
-7. 1 כפית כמון טחון
-8. 1 כפית פפריקה
-9. 2 כפות שמן זית
-10. 500 מ"ל ציר ירקות או מים
-11. מלח ופלפל שחור, לפי הטעם
-12. מיץ לימון טרי, לפי הטעם
-
-## אופן ההכנה
-
-1. אם משתמשים בחומוס יבש, משרים בין לילה (לפחות 8 שעות), אז מסננים ושוטפים. זה מפחית פיטטים ומשפר עיכול.
-2. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום ומבשלים עוד דקה עד ריחניות.
-4. מוסיפים כמון ופפריקה, מערבבים 30 שניות לשחרור טעמים.
-5. מוסיפים עגבניות ורסק עגבניות, מבשלים 3–4 דקות עד שהעגבניות מתחילות להתפרק.
-6. מוסיפים חומוס וציר ירקות או מים. מביאים לרתיחה, מנמיכים לאש נמוכה.
-7. מכסים ומבשלים 45–60 דקות (אם משתמשים בחומוס מבושל מראש) או 1.5–2 שעות (אם משתמשים בחומוס יבש מושרה), עד שהחומוס רך.
-8. מוסיפים תרד ב־5 הדקות האחרונות של הבישול כדי לשמר ויטמין C ורכיבים תזונתיים רגישי חום אחרים.
-9. מתבלים במלח, פלפל שחור ומיץ לימון טרי לפי הטעם.
-10. מגישים חם, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו פלפלים, גזר או בטטות למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות חומוס או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת כורכום, כוסברה או אבקת צ'ילי לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **נתרן נמוך יותר**: שימוש בציר ירקות דל נתרן או מים, והפחתת כמות מלח.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים אחרים (קייל, מנגולד) לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4 מנות).
-
-* אנרגיה (קק"ל): ~250–300
-* חלבון: ~12–15 גרם
-* פחמימות: ~35–40 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~8–10 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~4–5 מ"ג), פולאט (~200–250 מיקרוגרם), ויטמין K (~200–300 מיקרוגרם), ויטמין A (~800–1000 מיקרוגרם RAE), ויטמין C (~30–40 מ"ג), מגנזיום (~60–80 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

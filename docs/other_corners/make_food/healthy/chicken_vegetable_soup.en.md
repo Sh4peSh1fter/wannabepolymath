@@ -1,138 +1,90 @@
 ---
 title: "Chicken and Vegetable Soup"
-description: "Chicken and Vegetable Soup — a nutrient-dense, science-based healthy recipe."
+description: "Clear chicken soup from meat on the bone, with vegetables that still taste like themselves."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Chicken and Vegetable Soup
 
-## Scientific Rationale & Nutrient Synergy
+The soup everybody's grandmother makes better. The trick here is to use the vegetables twice. A few rough ones give their flavour to the broth and get thrown out. A second, fresh batch goes in near the end, so you eat carrots and not carrot memories.
 
-This nourishing soup combines animal protein with vegetables and whole grains to create a complete, nutrient-dense meal. The slow cooking method extracts nutrients from bones (if using bone-in chicken), enhances flavors, and creates a broth rich in minerals and collagen-derived compounds.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 6 | 30 minutes | About 2 hours | 2 days in the fridge, or freeze | Not cooked yet |
 
-Chicken provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, phosphorus, and zinc. When using bone-in chicken, the slow cooking process extracts minerals (calcium, magnesium, phosphorus) and collagen, which breaks down into amino acids like glycine and proline that support connective tissue health.
+**Contains:** celery. Gluten too, if you add pasta.
 
-Vegetables contribute various micronutrients: carrots provide beta-carotene, celery contributes vitamin K and various phytonutrients, onions provide quercetin and prebiotic fiber, and leafy greens (if added) provide vitamin K, folate, and antioxidants. The combination creates a balanced meal with good hydration and nutrient density.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+For the broth:
 
-- **Complete Protein**: Chicken provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Collagen and Bone Health**: When using bone-in chicken, the slow cooking extracts collagen and minerals that support bone and connective tissue health.
-- **Beta-Carotene Absorption**: The minimal fat content in the soup enhances absorption of beta-carotene from carrots, converting it to vitamin A.
-- **Iron Absorption**: Heme iron from chicken is highly bioavailable, and vitamin C from vegetables enhances iron utilization.
-- **B Vitamin Synergy**: Chicken provides B12 (only in animal foods) while vegetables contribute other B vitamins, creating a comprehensive B-complex profile.
-- **Hydration and Electrolytes**: The broth provides hydration and electrolytes (sodium, potassium) that support fluid balance.
+- 1.2 kg chicken legs on the bone (about 4), skin pulled off
+- 2.5 litres cold water
+- 100 g onion (1 small), halved
+- 100 g carrot (1 medium), in big pieces
+- 50 g celery (1 stalk), in big pieces
+- 4 garlic cloves, crushed
+- 2 bay leaves
+- 9 g (1½ teaspoons) fine salt
 
-## Ingredients (Base Recipe)
+For the soup:
 
-1. 300–400 g chicken (bone-in pieces or boneless breast/thigh)
-2. 2 medium carrots, diced
-3. 2 stalks celery, diced
-4. 1 large onion, diced
-5. 3–4 cloves garlic, minced
-6. 100–150 g whole grain pasta or brown rice (optional)
-7. 1.5–2 liters chicken stock or water
-8. 2 bay leaves
-9. Fresh herbs (thyme, parsley, or dill)
-10. Salt and black pepper, to taste
-11. Optional: leafy greens (spinach, kale) added at the end
+- 200 g onion (1 large), diced
+- 300 g carrots (3 medium), diced
+- 150 g celery (3 stalks), diced
+- 100 g spinach, or other soft greens
+- ½ teaspoon black pepper
+- A handful of dill or parsley, chopped
+- Optional: 150 g small wholewheat pasta, cooked in its own pot
 
-## Preparation Method
+A 6-litre pot, a colander or big sieve, a second big bowl or pot, and a food thermometer if you have one.
 
-1. If using bone-in chicken, place in a large pot with stock or water. Bring to a boil, then reduce heat and simmer for 30–45 minutes to extract nutrients from bones. Remove chicken, let cool, then remove meat from bones and return bones to pot for additional simmering if desired.
-2. If using boneless chicken, heat a small amount of oil in a large pot and brown chicken pieces, then remove and set aside.
-3. In the same pot, add onions, carrots, and celery. Sauté for 5–7 minutes until vegetables begin to soften.
-4. Add garlic and cook for another minute.
-5. Return chicken to pot (if removed), add stock or water, bay leaves, and bring to a boil.
-6. Reduce heat to low, cover, and simmer for 30–45 minutes (or longer if using bones) until chicken is tender and flavors are well developed.
-7. If using pasta or rice, add during the last 15–20 minutes of cooking.
-8. Add leafy greens (if using) in the last 5 minutes of cooking.
-9. Remove bay leaves, season with salt and black pepper, garnish with fresh herbs, and serve hot.
+## How to make it
 
-## Optional Modifications & Variations
+1. **Start cold.** Put all the broth ingredients in the pot and bring slowly to a boil. Skim off the grey foam. Skip rinsing the chicken: [it can splash germs around, and cooking kills them anyway](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html). Wash your hands and everything the raw chicken and its skin touched.
+2. **Simmer gently for 50 to 60 minutes**, with the lid a little open. You want lazy bubbles. The meat should come away from the bone, and the thickest part should be [at least 74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+3. **Lift out the chicken** onto a clean plate. Strain the broth through the colander into the bowl. The tired vegetables have done their work, so out they go.
+4. **Cook the second batch.** Return the broth to the pot. Add the diced onion, carrots and celery. Simmer 12 to 15 minutes, until just tender.
+5. **Pull the meat** off the bones with two forks while that cooks. Watch for small bones.
+6. **Bring it together.** Return the meat, add the spinach, and give it 2 minutes, until it is hot through and the leaves have wilted.
+7. **Finish** with the pepper and herbs. Taste for salt. Put pasta, if you use it, in each bowl and pour the soup over.
+8. **Cool it quickly.** Split what is left into shallow boxes and chill within two hours. Keep the pasta apart, or it swells. [Use within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until steaming.
 
-* **Enhanced Vegetables**: Add additional vegetables such as sweet potatoes, parsnips, or turnips for more variety and nutrients.
-* **Higher Protein**: Increase chicken quantity or add additional protein sources.
-* **Spice Variations**: Add turmeric, ginger, or other spices for additional flavor and potential health benefits.
-* **Lower Carbohydrate**: Omit pasta or rice, increase vegetable content.
-* **Additional Micronutrients**: Include mushrooms for B vitamins and selenium, or add tomatoes for lycopene and vitamin C.
+## Why it works
 
-## Nutritional Values (Estimated — Base Recipe Only)
+**Bones are for flavour.** People often say that broth is full of minerals from the bones. Researchers in Taiwan looked at pork and beef broths, home-made and shop-bought. [A serving held less than 5% of a day's calcium and magnesium](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136). They didn't test chicken bones, so chicken broth may differ a little. Drink it because you like soup.
 
-Approximate nutritional values per serving (assuming 4–6 servings, without pasta/rice).
+**Is it really medicine?** In 2000, Dr. Stephen Rennard tested homemade chicken soup [on white blood cells in a lab](https://www.unmc.edu/newsroom/2000/10/17/mother-approved-doctor-tested/), and it slowed their movement. He thought that if soup calms inflammation, it might ease a cold. It was a test on cells and not on people with colds, so it proves nothing about yours. It is still a lovely thing to have tested.
 
-* Energy (kcal): ~200–300
-* Protein: ~20–25 g
-* Carbohydrates: ~10–15 g
-* Dietary Fiber: ~3–5 g
-* Fat: ~8–12 g
-* Key Micronutrients: Vitamin B12 (~1–1.5 μg), Niacin (~8–10 mg), Selenium (~20–25 μg), Vitamin A (~600–800 μg RAE), Vitamin K (~30–50 μg), Potassium (~400–500 mg)
+## Make it yours
 
----
+- **Quick version:** simmer 600 g of boneless thighs in 2.5 litres of unsalted stock with the 9 g of salt for 25 minutes, until they reach 74°C. Lift them out and go on from step 4.
+- **A golden, warmer bowl:** add 1 teaspoon of turmeric and 20 g of sliced ginger to the broth.
+- **More filling:** the pasta adds about 90 calories a bowl. The same weight of brown rice, cooked apart, does the job without gluten.
 
-# מרק עוף וירקות
+## What's in a portion
 
-## רציונל מדעי וסינרגיה תזונתית
+One of 6 portions, without pasta, with all the salt counted:
 
-מרק מזין זה משלבת חלבון בעלי חיים עם ירקות ודגנים מלאים ליצירת ארוחה מלאה וצפופה תזונתית. שיטת הבישול האיטי מחלצת רכיבים תזונתיים מעצמות (אם משתמשים בעוף עם עצמות), משפרת טעמים ויוצרת ציר עשיר במינרלים ותרכובות נגזרות קולגן.
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 180 kcal | 22 g | 14 g, fibre included | 4 g | 4 g | 760 mg (2.0 g salt) |
 
-עוף מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, זרחן ואבץ. כאשר משתמשים בעוף עם עצמות, תהליך הבישול האיטי מחלץ מינרלים (סידן, מגנזיום, זרחן) וקולגן, המתפרק לחומצות אמינו כמו גליצין ופרולין התומכות בבריאות רקמת חיבור.
+Added up from USDA figures, counting the legs as 600 g of raw meat without skin. That weight is an estimate, because legs differ. All the vegetables are counted, including the ones you throw out. Pepper and herbs are not.
 
-ירקות תורמים מיקרונוטריאנטים שונים: גזר מספק בטא-קרוטן, סלרי תורם ויטמין K ופיטונוטריאנטים שונים, בצלים מספקים קוורצטין וסיבים פריביוטיים, וירקות עלים (אם מתווספים) מספקים ויטמין K, פולאט ונוגדי חמצון. השילוב יוצר ארוחה מאוזנת עם הידרציה טובה וצפיפות תזונתית.
+## From my kitchen
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+Not cooked yet. Notes will go here.
 
-- **חלבון מלא**: עוף מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **קולגן ובריאות עצמות**: כאשר משתמשים בעוף עם עצמות, הבישול האיטי מחלץ קולגן ומינרלים התומכים בבריאות עצמות ורקמת חיבור.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית במרק משפרת ספיגת בטא-קרוטן מגזר, ממירה אותו לוויטמין A.
-- **ספיגת ברזל**: ברזל הים מעוף זמין ביולוגית מאוד, וויטמין C מירקות משפר שימוש בברזל.
-- **סינרגיה ויטמיני B**: עוף מספק B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים, יוצרים פרופיל B-קומפלקס מקיף.
-- **הידרציה ואלקטרוליטים**: הציר מספק הידרציה ואלקטרוליטים (נתרן, אשלגן) התומכים באיזון נוזלים.
+## Sources
 
-## מצרכים (מתכון בסיס)
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry and leftovers
+- [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
+- [Metals in animal bone broths, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136): how little calcium comes out of bones
+- [University of Nebraska: Mother approved, doctor tested](https://www.unmc.edu/newsroom/2000/10/17/mother-approved-doctor-tested/): the chicken soup experiment
 
-1. 300–400 גרם עוף (חתיכות עם עצמות או חזה/ירך ללא עצמות)
-2. 2 גזרים בינוניים, חתוכים לקוביות
-3. 2 גבעולי סלרי, חתוכים לקוביות
-4. 1 בצל גדול, חתוך לקוביות
-5. 3–4 שיני שום, קצוצות
-6. 100–150 גרם פסטה דגנים מלאים או אורז חום (אופציונלי)
-7. 1.5–2 ליטר ציר עוף או מים
-8. 2 עלי דפנה
-9. עשבי תיבול טריים (טימין, פטרוזיליה או שמיר)
-10. מלח ופלפל שחור, לפי הטעם
-11. אופציונלי: ירקות עלים (תרד, קייל) מתווספים בסוף
-
-## אופן ההכנה
-
-1. אם משתמשים בעוף עם עצמות, מניחים בסיר גדול עם ציר או מים. מביאים לרתיחה, מנמיכים לאש ומבשלים 30–45 דקות לחילוץ רכיבים תזונתיים מעצמות. מסירים עוף, נותנים להתקרר, אז מסירים בשר מעצמות ומחזירים עצמות לסיר לבישול נוסף אם רצוי.
-2. אם משתמשים בעוף ללא עצמות, מחממים כמות קטנה של שמן בסיר גדול וצורבים חתיכות עוף, אז מסירים ומניחים בצד.
-3. באותו סיר, מוסיפים בצלים, גזר וסלרי. מטגנים 5–7 דקות עד שהירקות מתחילים להתרכך.
-4. מוסיפים שום ומבשלים עוד דקה.
-5. מחזירים עוף לסיר (אם הוסר), מוסיפים ציר או מים, עלי דפנה ומביאים לרתיחה.
-6. מנמיכים לאש נמוכה, מכסים ומבשלים 30–45 דקות (או יותר אם משתמשים בעצמות) עד שהעוף רך והטעמים מפותחים היטב.
-7. אם משתמשים בפסטה או אורז, מוסיפים ב־15–20 הדקות האחרונות של הבישול.
-8. מוסיפים ירקות עלים (אם משתמשים) ב־5 הדקות האחרונות של הבישול.
-9. מסירים עלי דפנה, מתבלים במלח ופלפל שחור, מעוטרים בעשבי תיבול טריים ומגישים חם.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו בטטות, פסטינק או לפת למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות עוף או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת כורכום, ג'ינג'ר או תבלינים אחרים לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **פחמימות נמוכות יותר**: השמטת פסטה או אורז, הגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת פטריות לוויטמיני B וסלניום, או הוספת עגבניות לליקופן וויטמין C.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות, ללא פסטה/אורז).
-
-* אנרגיה (קק"ל): ~200–300
-* חלבון: ~20–25 גרם
-* פחמימות: ~10–15 גרם
-* סיבים תזונתיים: ~3–5 גרם
-* שומן: ~8–12 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~1–1.5 מיקרוגרם), ניאצין (~8–10 מ"ג), סלניום (~20–25 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין K (~30–50 מיקרוגרם), אשלגן (~400–500 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

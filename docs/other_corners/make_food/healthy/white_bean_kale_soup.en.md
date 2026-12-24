@@ -1,134 +1,84 @@
 ---
 title: "White Bean and Kale Soup"
-description: "White Bean and Kale Soup — a nutrient-dense, science-based healthy recipe."
+description: "Creamy white beans and dark kale in a garlicky broth, a cousin of the soups of Tuscany."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # White Bean and Kale Soup
 
-## Scientific Rationale & Nutrient Synergy
+Beans, dark leaves, good oil: Tuscan country cooking has been doing this for a very long time. Its famous version is ribollita, which means ["re-boiled", because it is thickened with stale bread and cooked again the next day](https://www.visittuscany.com/en/recipes/ribollita/). This is the lighter, same-day cousin, with the bread as an option.
 
-This plant-based soup combines legumes with dark leafy greens to create a nutrient-dense meal rich in protein, fiber, iron, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 2 hours, plus a night of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-White beans provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), magnesium, and potassium. They contain relatively low levels of phytates compared to some other legumes. Kale contributes iron, vitamin K, folate, vitamin A (as beta-carotene), vitamin C, and various antioxidants including lutein and zeaxanthin.
+**Contains:** celery. Gluten, if you add bread.
 
-The combination creates a balanced meal with good satiety. The vitamin C from kale enhances absorption of non-heme iron from white beans.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried white beans, such as cannellini
+- 27 g (1½ tablespoons) fine salt, for the soaking water only
+- 1 bay leaf
+- 40 g (3 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 200 g carrots (2 medium), diced
+- 100 g celery (2 stalks), diced
+- up to 6 g (1 teaspoon) fine salt, for the soup
+- 5 garlic cloves, sliced
+- 250 g kale, thick stems removed, sliced
+- ½ teaspoon black pepper
+- 1 lemon
 
-- **Iron Absorption Enhancement**: Vitamin C from kale enhances absorption of non-heme iron from white beans. The acidic cooking environment further supports iron bioavailability.
-- **Fiber and Gut Health**: The combination of soluble fiber from beans and insoluble fiber from kale supports digestive health and provides prebiotic substrates.
-- **Calcium Absorption**: While kale provides calcium, the presence of vitamin C and minimal oxalates (when cooked) supports calcium bioavailability.
-- **Antioxidant Synergy**: Various antioxidants from kale (vitamin C, lutein, zeaxanthin, quercetin) work together to reduce oxidative stress.
-- **Protein and Satiety**: The combination of protein from beans and fiber from both beans and kale promotes satiety and helps regulate appetite.
+A heavy 5-litre pot with a lid, a colander and a big bowl.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried white beans, soaked overnight, or 400 g (2 cups) cooked
-2. 200 g fresh kale, stems removed and roughly chopped
-3. 1 large onion, diced
-4. 3–4 cloves garlic, minced
-5. 2 medium carrots, diced
-6. 2 stalks celery, diced
-7. 1.5 liters vegetable stock or water
-8. 2 tablespoons olive oil
-9. 1 bay leaf
-10. Salt and black pepper, to taste
-11. Fresh lemon juice, to taste
+1. **Soak in salty water.** The night before, stir the 27 g of salt into 2 litres of cold water until it dissolves. Add the beans. Leave 8 to 12 hours, in the fridge if your kitchen is hot. Pour the water away and rinse the beans very well.
+2. **Boil hard for 30 minutes.** Put the beans in the pot with 2 litres of fresh water and the bay leaf. Count from when it really bubbles. White beans need the same respect as red kidney beans: raw, they contain lectins that can cause bad vomiting, and [soaking, fresh water and 30 minutes of boiling](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf) is the official answer. Health Canada warns that [a slow cooker is not hot enough for red kidney beans](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html), so skip it here too.
+3. **Simmer 30 to 60 minutes more**, half-covered, until a bean crushes to cream on your tongue. Keep them under water, topping up with boiling water. Drain over a bowl and keep the water. Fish out the bay leaf. Top the water up to 1.2 litres.
+4. **Make the base.** Wipe out the pot. Warm 2 tablespoons of the oil over medium heat. Cook the onion, carrots, celery and half the salt for 10 to 12 minutes, until soft.
+5. **Add the garlic** for 1 minute, until you can smell it.
+6. **Add the beans and their water.** Simmer 10 minutes. Mash a ladleful or two and stir it back in.
+7. **Add the kale.** Cook 8 to 10 minutes, until tender but still dark green.
+8. **Finish** with the pepper and the juice of half the lemon. Taste before you add the rest of the salt, because the beans bring some from their soak. Pour the last tablespoon of oil on top.
+9. **Leftovers:** chill in shallow boxes within two hours. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until steaming.
 
-## Preparation Method
+## Why it works
 
-1. If using dried beans, soak overnight (at least 8 hours), then drain and rinse. This reduces phytates and improves digestibility.
-2. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic, carrots, and celery, continue sautéing for another 5 minutes until vegetables begin to soften.
-4. Add white beans and vegetable stock or water. Add bay leaf and bring to a boil.
-5. Reduce heat to low, cover, and simmer for 45–60 minutes (if using pre-cooked beans) or 1.5–2 hours (if using soaked dried beans), until beans are tender.
-6. Add kale in the last 10 minutes of cooking to preserve vitamin C and other heat-sensitive nutrients.
-7. Remove bay leaf, season with salt, black pepper, and fresh lemon juice to taste.
-8. Serve hot, optionally with whole grain bread for complete protein complementarity.
+**Salt makes beans softer.** You may have heard the opposite. In a salty soak, [sodium takes the place of some of the calcium and magnesium in the skins](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans). The skins take in more water and turn soft.
 
-## Optional Modifications & Variations
+**Kale gives its calcium away.** Spinach locks its calcium up. Kale doesn't, and the body takes it up [about as well as the calcium in milk](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). The kale in one bowl holds about 160 mg.
 
-* **Enhanced Vegetables**: Add additional vegetables such as tomatoes, sweet potatoes, or parsnips for more variety and nutrients.
-* **Higher Protein**: Increase bean quantity or add additional legumes for more protein.
-* **Spice Variations**: Add turmeric, cumin, or red pepper flakes for additional flavor and potential health benefits.
-* **Lower Sodium**: Use low-sodium vegetable stock or water, and reduce salt quantity.
-* **Additional Micronutrients**: Include other leafy greens (spinach, Swiss chard) for additional vitamins and minerals.
+## Make it yours
 
-## Nutritional Values (Estimated — Base Recipe Only)
+- **Towards ribollita:** put a slice of stale wholewheat bread in each bowl, rub it with garlic, and pour the soup over. About 100 more calories, and gluten.
+- **No time to soak?** Use 2 cans (400 g each) of white beans, drained and rinsed. Skip steps 1 to 3 and use 1.2 litres of water in step 6.
+- **No kale:** use the same weight of chard or cabbage. Chard cooks in 5 minutes. Cabbage needs 15.
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+## What's in a portion
 
-* Energy (kcal): ~200–250
-* Protein: ~12–15 g
-* Carbohydrates: ~30–35 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~5–7 g
-* Key Micronutrients: Iron (~3–4 mg), Folate (~120–150 μg), Vitamin K (~200–300 μg), Vitamin A (~600–800 μg RAE), Vitamin C (~40–50 mg), Potassium (~500–600 mg)
+One of 4 portions, with all the oil and the full teaspoon of salt counted:
 
----
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 370 kcal | 18 g | 52 g, fibre included | 15 g | 12 g | 680 mg (1.8 g salt) |
 
-# מרק שעועית לבנה וקייל
+Added up from USDA figures for each ingredient, using dried beans. Bay leaf, pepper and lemon are left out. The beans also keep some salt from the soak, which isn't counted, so the real number may be higher.
 
-## רציונל מדעי וסינרגיה תזונתית
+## From my kitchen
 
-מרק צמחי זה משלבת קטניות עם ירקות עלים כהים ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים, ברזל ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+Not cooked yet. Notes will go here.
 
-שעועית לבנה מספקת חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), מגנזיום ואשלגן. היא מכילה רמות נמוכות יחסית של פיטטים בהשוואה לקטניות אחרות. קייל תורם ברזל, ויטמין K, פולאט, ויטמין A (כבטא-קרוטן), ויטמין C ונוגדי חמצון שונים כולל לוטאין וזאקסנטין.
+## Sources
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מקייל משפר ספיגת ברזל לא-הים משעועית לבנה.
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+- [America's Test Kitchen: How to brine beans](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): the salty soak
+- [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): kale, spinach and milk
+- [Visit Tuscany: Ribollita](https://www.visittuscany.com/en/recipes/ribollita/): the famous cousin
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
-
-- **שיפור ספיגת ברזל**: ויטמין C מקייל משפר ספיגת ברזל לא-הים משעועית לבנה. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים משעועית וסיבים לא מסיסים מקייל תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **ספיגת סידן**: בעוד שקייל מספק סידן, נוכחות ויטמין C ואוקסלטים מינימליים (כאשר מבושל) תומכת בזמינות ביולוגית של סידן.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מקייל (ויטמין C, לוטאין, זאקסנטין, קוורצטין) עובדים יחד להפחתת לחץ חמצוני.
-- **חלבון ושובע**: השילוב של חלבון משעועית וסיבים גם משעועית וגם מקייל מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) שעועית לבנה יבשה, מושרה בין לילה, או 400 גרם (2 כוסות) מבושלת
-2. 200 גרם קייל טרי, גבעולים מוסרים וחתוך גס
-3. 1 בצל גדול, חתוך לקוביות
-4. 3–4 שיני שום, קצוצות
-5. 2 גזרים בינוניים, חתוכים לקוביות
-6. 2 גבעולי סלרי, חתוכים לקוביות
-7. 1.5 ליטר ציר ירקות או מים
-8. 2 כפות שמן זית
-9. 1 עלה דפנה
-10. מלח ופלפל שחור, לפי הטעם
-11. מיץ לימון טרי, לפי הטעם
-
-## אופן ההכנה
-
-1. אם משתמשים בשעועית יבשה, משרים בין לילה (לפחות 8 שעות), אז מסננים ושוטפים. זה מפחית פיטטים ומשפר עיכול.
-2. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום, גזר וסלרי, ממשיכים לטגן עוד 5 דקות עד שהירקות מתחילים להתרכך.
-4. מוסיפים שעועית לבנה וציר ירקות או מים. מוסיפים עלה דפנה ומביאים לרתיחה.
-5. מנמיכים לאש נמוכה, מכסים ומבשלים 45–60 דקות (אם משתמשים בשעועית מבושלת מראש) או 1.5–2 שעות (אם משתמשים בשעועית יבשה מושרה), עד שהשעועית רכה.
-6. מוסיפים קייל ב־10 הדקות האחרונות של הבישול כדי לשמר ויטמין C ורכיבים תזונתיים רגישי חום אחרים.
-7. מסירים עלה דפנה, מתבלים במלח, פלפל שחור ומיץ לימון טרי לפי הטעם.
-8. מגישים חם, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו עגבניות, בטטות או פסטינק למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות שעועית או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת כורכום, כמון או פתיתי פלפל אדום לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **נתרן נמוך יותר**: שימוש בציר ירקות דל נתרן או מים, והפחתת כמות מלח.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים אחרים (תרד, מנגולד) לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~200–250
-* חלבון: ~12–15 גרם
-* פחמימות: ~30–35 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~5–7 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~3–4 מ"ג), פולאט (~120–150 מיקרוגרם), ויטמין K (~200–300 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין C (~40–50 מ"ג), אשלגן (~500–600 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

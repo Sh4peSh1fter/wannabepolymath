@@ -1,136 +1,86 @@
 ---
 title: "Turkey and Vegetable Casserole"
-description: "Turkey and Vegetable Casserole — a nutrient-dense, science-based healthy recipe."
+description: "Minced turkey, sweet potato and broccoli baked in one dish, with the broccoli going in late so it stays green."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Turkey and Vegetable Casserole
 
-## Scientific Rationale & Nutrient Synergy
+"Casserole" is [the French word for a saucepan](https://www.merriam-webster.com/dictionary/casserole). The pot gave its name to the dinner, which tells you how much washing-up to expect. Make it when you want the oven to finish the job, or when you want lunch for tomorrow already sorted.
 
-This meal combines lean animal protein with vegetables in a baked casserole format to create a balanced, nutrient-dense dish. The combination provides complete protein, complex carbohydrates, and various micronutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 25 minutes | 1 hour 15 minutes | 2 days in the fridge, or freeze | Not cooked yet |
 
-Turkey provides complete protein with all essential amino acids, B vitamins (especially niacin, B6, and B12), selenium, zinc, and phosphorus. Vegetables contribute various micronutrients: sweet potatoes provide beta-carotene and complex carbohydrates, bell peppers contribute vitamin C and carotenoids, and broccoli contributes vitamin C and sulforaphane.
+**Contains:** none of the common ones, if you use water. Many stocks have celery. The topping adds milk and wheat.
 
-The combination creates a balanced meal where protein slows carbohydrate digestion, moderating glycemic response. The baking method preserves nutrients while creating a satisfying, one-dish meal.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 27 g (2 tablespoons) olive oil
+- 500 g minced turkey, with about 7% fat
+- 6 g (1 teaspoon) fine salt
+- 200 g onion (1 large), diced
+- 4 garlic cloves, chopped
+- 2 teaspoons sweet paprika
+- 1 teaspoon ground cumin
+- ½ teaspoon black pepper
+- 600 g sweet potatoes (2 medium), peeled, in 2 cm cubes
+- 150 g red pepper (1 medium), diced
+- 150 ml water or unsalted stock
+- 300 g broccoli, in small florets
+- Optional topping: 40 g grated hard cheese and 30 g breadcrumbs
 
-- **Complete Protein**: Turkey provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Beta-Carotene Absorption**: The minimal fat content can be enhanced with healthy fats to improve beta-carotene absorption from sweet potatoes.
-- **Protein-Carbohydrate Balance**: Turkey's protein slows gastric emptying and carbohydrate digestion, moderating glycemic response and providing sustained energy release.
-- **B Vitamin Synergy**: Turkey provides B12 (only in animal foods) while vegetables contribute other B vitamins and folate.
-- **Satiety Support**: The combination of protein, complex carbohydrates, and fiber promotes satiety and helps regulate appetite.
+A wide frying pan, and an oven dish of about 30 × 20 cm. Foil or a lid.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 300–400 g ground turkey or diced turkey breast
-2. 2 medium sweet potatoes, peeled and cubed
-3. 1 bell pepper (any color), diced
-4. 200 g broccoli florets
-5. 1 medium onion, diced
-6. 3–4 cloves garlic, minced
-7. 2–3 tablespoons olive oil
-8. 1 teaspoon paprika
-9. ½ teaspoon cumin
-10. Salt and black pepper, to taste
-11. Optional: low-fat cheese or breadcrumbs for topping
+1. **Heat the oven** to 200°C, or 180°C with a fan.
+2. **Brown the turkey.** Heat 1 tablespoon of oil over medium-high heat. Add the turkey and half the salt. Press it flat, leave it 3 minutes, then break it up and cook about 5 minutes more, until no raw meat is left. Tip it into the oven dish. Wash your hands and anything the raw turkey touched.
+3. **Cook the onion** in 2 more teaspoons of oil for 5 minutes. Add the garlic, paprika, cumin and black pepper and stir for 1 minute.
+4. **Fill the dish.** Add the sweet potato, red pepper, onion mix, water and the rest of the salt to the turkey. Mix, and spread it flat.
+5. **Bake covered for 30 minutes**, until a knife goes into the sweet potato with a little push.
+6. **Add the broccoli.** Toss it with the last teaspoon of oil and press it into the top. Scatter the cheese and crumbs over, if you use them.
+7. **Bake uncovered for 12 to 15 minutes**, until the broccoli is tender with brown tips. The middle of the dish should be bubbling, [at least 74°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+8. **Rest it 5 minutes.** The juices settle, and so do you.
+9. **Leftovers:** take them out of the hot dish so they cool faster, and chill within two hours. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until the middle steams.
 
-## Preparation Method
+## Why it works
 
-1. Preheat oven to 200°C (400°F).
-2. Heat 1 tablespoon olive oil in a large skillet over medium-high heat. Cook turkey until browned and cooked through, about 5–7 minutes. Remove and set aside.
-3. In the same skillet, add remaining oil, then add onions and garlic. Sauté for 2–3 minutes until fragrant.
-4. Add sweet potatoes, bell pepper, and broccoli. Sauté for 3–4 minutes until vegetables begin to soften.
-5. Return turkey to the skillet, add spices (paprika, cumin, salt, black pepper), and mix well.
-6. Transfer everything to a baking dish. If using, sprinkle with cheese or breadcrumbs.
-7. Cover with foil and bake for 25–30 minutes until vegetables are tender.
-8. Remove foil and bake for another 5–10 minutes until top is golden (if using topping).
-9. Remove from oven and let rest for 5 minutes before serving.
+**Two groups, two times.** Sweet potato cubes need about 45 minutes in here. Broccoli needs 15. Put them in together and one of them loses, and it is always the broccoli.
 
-## Optional Modifications & Variations
+**Late is also kinder to the vitamin C.** Broccoli has plenty of it, and [heat and water both take some away](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). So 15 minutes in the oven costs less than 45.
 
-* **Enhanced Vegetables**: Add additional vegetables such as mushrooms, zucchini, or carrots for more variety and nutrients.
-* **Higher Protein**: Increase turkey quantity or add additional protein sources.
-* **Spice Variations**: Add chili powder, oregano, or other spices for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity, omit cheese/breadcrumbs, and increase vegetable content.
-* **Additional Micronutrients**: Include leafy greens or other vegetables for additional vitamins and minerals.
+**The cover comes off for a reason.** Foil keeps the steam in, which softens the hard vegetables. Taking it off [lets that water leave, so the top can brown](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable).
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4 servings).
+- **Saucier:** use 400 g of canned chopped tomatoes in place of the water. Add 5 minutes under the cover.
+- **Diced turkey breast:** use 500 g in 2 cm cubes. Brown them 4 minutes. They finish cooking in the oven, so check that one from the middle is 74°C.
+- **Cauliflower for broccoli:** same weight, 5 minutes longer.
 
-* Energy (kcal): ~300–400
-* Protein: ~25–30 g
-* Carbohydrates: ~25–30 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~10–12 g
-* Key Micronutrients: Vitamin B12 (~2–3 μg), Niacin (~12–15 mg), Selenium (~25–30 μg), Vitamin A (~800–1000 μg RAE), Vitamin C (~60–80 mg)
+## What's in a portion
 
----
+One of 4 portions, without the topping, with all the oil and salt counted:
 
-# תבשיל הודו וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 440 kcal | 31 g | 44 g, fibre included | 9 g | 17 g | 770 mg (2.0 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each raw ingredient. Black pepper is left out.
 
-ארוחה זו משלבת חלבון בעלי חיים רזה עם ירקות בפורמט תבשיל אפוי ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, פחמימות מורכבות ומיקרונוטריאנטים שונים.
+## From my kitchen
 
-הודו מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד ניאצין, B6 ו-B12), סלניום, אבץ וזרחן. ירקות תורמים מיקרונוטריאנטים שונים: בטטות מספקות בטא-קרוטן ופחמימות מורכבות, פלפלים תורמים ויטמין C וקרוטנואידים, וברוקולי תורם ויטמין C וסולפוראפן.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול פחמימות, מאזן תגובה גליקמית. שיטת האפייה שומרת על רכיבים תזונתיים תוך יצירת ארוחה מספקת, מנה אחת.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry, casseroles and leftovers
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): cover first, uncover later
+- [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): heat and water
+- [Merriam-Webster: casserole](https://www.merriam-webster.com/dictionary/casserole): where the word comes from
 
-- **חלבון מלא**: הודו מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית יכולה להיות משופרת עם שומנים בריאים לשיפור ספיגת בטא-קרוטן מבטטות.
-- **איזון חלבון-פחמימה**: החלבון של הודו מאט התרוקנות קיבה ועיכול פחמימות, מאזן תגובה גליקמית ומספק שחרור אנרגיה מתמשך.
-- **סינרגיה ויטמיני B**: הודו מספק B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים ופולאט.
-- **תמיכה בשובע**: השילוב של חלבון, פחמימות מורכבות וסיבים מקדם שובע ועוזר לווסת תיאבון.
-
-## מצרכים (מתכון בסיס)
-
-1. 300–400 גרם הודו טחון או חזה הודו חתוך לקוביות
-2. 2 בטטות בינוניות, מקולפות וחתוכות לקוביות
-3. 1 פלפל (כל צבע), חתוך לקוביות
-4. 200 גרם פרחי ברוקולי
-5. 1 בצל בינוני, חתוך לקוביות
-6. 3–4 שיני שום, קצוצות
-7. 2–3 כפות שמן זית
-8. 1 כפית פפריקה
-9. ½ כפית כמון
-10. מלח ופלפל שחור, לפי הטעם
-11. אופציונלי: גבינה דלת שומן או פירורי לחם לעיטור
-
-## אופן ההכנה
-
-1. מחממים תנור מראש ל־200°C.
-2. מחממים 1 כף שמן זית במחבת גדולה על אש בינונית-גבוהה. מבשלים הודו עד השחמה ובישול מלא, כ־5–7 דקות. מסירים ומניחים בצד.
-3. באותה מחבת, מוסיפים שמן זית נותר, אז מוסיפים בצלים ושום. מטגנים 2–3 דקות עד ריחניות.
-4. מוסיפים בטטות, פלפל וברוקולי. מטגנים 3–4 דקות עד שהירקות מתחילים להתרכך.
-5. מחזירים הודו למחבת, מוסיפים תבלינים (פפריקה, כמון, מלח, פלפל שחור), ומערבבים היטב.
-6. מעבירים הכול לתבנית אפייה. אם משתמשים, מפזרים גבינה או פירורי לחם.
-7. מכסים בנייר כסף ואופים 25–30 דקות עד שהירקות רכים.
-8. מסירים נייר כסף ואופים עוד 5–10 דקות עד שהחלק העליון זהוב (אם משתמשים בעיטור).
-9. מסירים מהתנור ונותנים לנוח 5 דקות לפני ההגשה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו פטריות, קישואים או גזר למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות הודו או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת אבקת צ'ילי, אורגנו או תבלינים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית, השמטת גבינה/פירורי לחם, והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים או ירקות אחרים לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4 מנות).
-
-* אנרגיה (קק"ל): ~300–400
-* חלבון: ~25–30 גרם
-* פחמימות: ~25–30 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~10–12 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~2–3 מיקרוגרם), ניאצין (~12–15 מ"ג), סלניום (~25–30 מיקרוגרם), ויטמין A (~800–1000 מיקרוגרם RAE), ויטמין C (~60–80 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

@@ -1,136 +1,87 @@
 ---
 title: "White Bean and Vegetable Stew"
-description: "White Bean and Vegetable Stew — a nutrient-dense, science-based healthy recipe."
+description: "White beans, carrots, celery and tomato in plenty of olive oil, very close to the Greek fasolada."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # White Bean and Vegetable Stew
 
-## Scientific Rationale & Nutrient Synergy
+Take white beans, carrots, onion, celery, tomato and olive oil, and you have nearly made *fasolada*, the bean soup that Greeks [call their national dish](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/). Nothing here is fancy or expensive. It is what beans have been waiting for.
 
-This plant-based stew combines legumes with a variety of vegetables to create a nutrient-dense meal rich in protein, fiber, and various micronutrients. The combination optimizes mineral absorption and provides substantial nutritional value.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 25 minutes | About 2½ hours, plus a night of soaking | 2 days in the fridge, or freeze | Not cooked yet |
 
-White beans provide plant protein, complex carbohydrates, dietary fiber, folate, iron (non-heme), magnesium, and potassium. They contain relatively low levels of phytates compared to some other legumes. Vegetables contribute various micronutrients: tomatoes provide lycopene and vitamin C, bell peppers contribute vitamin C and carotenoids, carrots provide beta-carotene, and celery contributes vitamin K and various phytonutrients.
+**Contains:** celery.
 
-The combination creates a balanced meal with good satiety. The vitamin C from vegetables enhances absorption of non-heme iron from white beans.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 250 g (1¼ cups) dried white beans
+- 1 bay leaf
+- 54 g (4 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 250 g carrots (2 or 3), in thick coins
+- 150 g celery (3 stalks), sliced, with the leaves
+- 150 g red pepper (1 medium), diced
+- 6 g (1 teaspoon) fine salt
+- 3 garlic cloves, chopped
+- 300 g ripe tomatoes (3 medium), grated or finely chopped
+- 1 teaspoon dried thyme or oregano
+- ½ teaspoon black pepper
+- 1 tablespoon red wine vinegar, or lemon juice
+- Optional: a handful of parsley
 
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (tomatoes, bell peppers) enhances absorption of non-heme iron from white beans. The acidic cooking environment further supports iron bioavailability.
-- **Fiber and Gut Health**: The combination of soluble fiber from beans and insoluble fiber from vegetables supports digestive health and provides prebiotic substrates.
-- **Lycopene Bioavailability**: The cooking process and minimal fat content enhance lycopene absorption from tomatoes.
-- **Beta-Carotene Absorption**: The minimal fat content can be enhanced with healthy fats to improve beta-carotene absorption from carrots.
-- **Antioxidant Synergy**: Various antioxidants from vegetables work together to reduce oxidative stress.
+A heavy 5-litre pot with a lid, a colander and a big bowl.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) dried white beans, soaked overnight, or 400 g (2 cups) cooked
-2. 2 medium tomatoes, diced
-3. 1 bell pepper (any color), diced
-4. 2 medium carrots, diced
-5. 2 stalks celery, diced
-6. 1 large onion, diced
-7. 3–4 cloves garlic, minced
-8. 1.5 liters vegetable stock or water
-9. 2 tablespoons olive oil
-10. 1 bay leaf
-11. Fresh herbs (thyme, rosemary, or parsley)
-12. Salt and black pepper, to taste
+1. **Soak.** The night before, cover the beans with 1.5 litres of cold water. Leave 8 to 12 hours, in the fridge if your kitchen is hot. Pour the water away and rinse.
+2. **Boil hard for 30 minutes** in 2 litres of fresh water with the bay leaf. This step is about safety. Raw beans hold a natural toxin, a lectin, and [soaking, fresh water and half an hour at a real boil](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf) destroy it. Health Canada warns that [slow cookers don't get hot enough for red kidney beans](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html), and the same care makes sense for white ones.
+3. **Simmer 30 to 60 minutes more**, until the beans are creamy with no chalky middle. Keep them covered, and top up with boiling water. Fish out the bay leaf. Drain, and save 700 ml of the water, or make it up with plain water. Wipe out the pot.
+4. **Soften the vegetables.** Warm 3 tablespoons of the oil over medium heat. Cook the onion, carrots, celery, pepper and salt for 12 minutes. Add the garlic for 1 minute.
+5. **Add the tomatoes and thyme.** Cook 6 to 8 minutes, until the oil starts to show at the edges.
+6. **Add the beans and the 700 ml of water.** Simmer 25 to 30 minutes, lid ajar, until the carrots are soft and the stew is thick. Crush a few beans if it needs help.
+7. **Finish off the heat.** Stir in the last tablespoon of oil, the vinegar, black pepper and parsley. Taste for salt. Leave it 10 minutes before serving, because it thickens as it cools.
+8. **Leftovers:** divide into shallow boxes and chill within two hours. [Eat within 48 hours or freeze](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Reheat until steaming.
 
-## Preparation Method
+## Why it works
 
-1. If using dried beans, soak overnight (at least 8 hours), then drain and rinse. This reduces phytates and improves digestibility.
-2. Heat olive oil in a large pot over medium heat. Add onions and sauté until translucent, about 5 minutes.
-3. Add garlic, carrots, and celery, continue sautéing for another 5 minutes until vegetables begin to soften.
-4. Add tomatoes and bell pepper, cook for 3–4 minutes until vegetables begin to break down.
-5. Add white beans, vegetable stock or water, and bay leaf. Bring to a boil.
-6. Reduce heat to low, cover, and simmer for 45–60 minutes (if using pre-cooked beans) or 1.5–2 hours (if using soaked dried beans), until beans are tender.
-7. Remove bay leaf, season with salt, black pepper, and fresh herbs to taste.
-8. Serve hot, optionally with whole grain bread for complete protein complementarity.
+**Tomatoes wait their turn.** It is tempting to throw everything in at once. But when Saveur's cooks tested it, [acid slowed the beans down dramatically](https://www.saveur.com/article/Techniques/Good-Beans). So the beans get soft first. They also found that salt in the cooking water makes no difference to the time, so salt when you like.
 
-## Optional Modifications & Variations
+**You don't need bread to "complete" the protein.** Beans are low in one building block of protein, and grains have plenty of it. But [you don't have to eat them in the same meal](https://www.nutritionletter.tufts.edu/?p=1946). Different foods through the day are enough. Have the bread because you want to mop the bowl.
 
-* **Enhanced Vegetables**: Add additional vegetables such as zucchini, sweet potatoes, or leafy greens for more variety and nutrients.
-* **Higher Protein**: Increase bean quantity or add additional legumes for more protein.
-* **Spice Variations**: Add turmeric, cumin, or other spices for additional flavor and potential health benefits.
-* **Lower Sodium**: Use low-sodium vegetable stock or water, and reduce salt quantity.
-* **Additional Micronutrients**: Include leafy greens (spinach, kale) in the last 10 minutes of cooking for additional vitamins and minerals.
+**Oil at two moments.** The first three spoons cook the vegetables. The last one goes in raw, so you can still taste the olives in it.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values per serving (assuming 4–6 servings).
+- **No time to soak?** Use 2 cans (400 g each) of white beans, drained and rinsed. Skip steps 1 to 3 and use plain water in step 6.
+- **Less oil:** use 1 tablespoon for the vegetables and 1 at the end, and save 7 g of fat a portion. It will taste thinner.
+- **Bigger beans:** giant white beans work too. They can need another 30 minutes in step 3, so taste before you go on.
 
-* Energy (kcal): ~200–250
-* Protein: ~12–15 g
-* Carbohydrates: ~30–35 g
-* Dietary Fiber: ~10–12 g
-* Fat: ~5–7 g
-* Key Micronutrients: Iron (~3–4 mg), Folate (~120–150 μg), Vitamin A (~600–800 μg RAE), Vitamin C (~30–40 mg), Potassium (~500–600 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# תבשיל שעועית לבנה וירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 410 kcal | 17 g | 56 g, fibre included | 14 g | 15 g | 670 mg (1.7 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient, using dried beans. Bay leaf, thyme, pepper, vinegar and parsley are left out.
 
-תבשיל צמחי זה משלבת קטניות עם מגוון ירקות ליצירת ארוחה צפופה תזונתית עשירה בחלבון, סיבים ומיקרונוטריאנטים שונים. השילוב ממטב ספיגת מינרלים ומספק ערך תזונתי משמעותי.
+## From my kitchen
 
-שעועית לבנה מספקת חלבון צמחי, פחמימות מורכבות, סיבים תזונתיים, פולאט, ברזל (לא-הים), מגנזיום ואשלגן. היא מכילה רמות נמוכות יחסית של פיטטים בהשוואה לקטניות אחרות. ירקות תורמים מיקרונוטריאנטים שונים: עגבניות מספקות ליקופן וויטמין C, פלפלים תורמים ויטמין C וקרוטנואידים, גזר מספק בטא-קרוטן, וסלרי תורם ויטמין K ופיטונוטריאנטים שונים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם שובע טוב. ויטמין C מירקות משפר ספיגת ברזל לא-הים משעועית לבנה.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): acid, salt and cooking time
+- [Tufts nutrition letter](https://www.nutritionletter.tufts.edu/?p=1946): protein through the day
+- [Greek Reporter: Fasolada](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/): the national dish
 
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (עגבניות, פלפלים) משפר ספיגת ברזל לא-הים משעועית לבנה. סביבת הבישול החומצית תומכת עוד יותר בזמינות ביולוגית של ברזל.
-- **סיבים ובריאות מעי**: השילוב של סיבים מסיסים משעועית וסיבים לא מסיסים מירקות תומך בבריאות מערכת עיכול ומספק מצעים פריביוטיים.
-- **זמינות ביולוגית של ליקופן**: תהליך הבישול ותכולת השומן המינימלית משפרים ספיגת ליקופן מעגבניות.
-- **ספיגת בטא-קרוטן**: תכולת השומן המינימלית יכולה להיות משופרת עם שומנים בריאים לשיפור ספיגת בטא-קרוטן מגזר.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות עובדים יחד להפחתת לחץ חמצוני.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (1 כוס) שעועית לבנה יבשה, מושרה בין לילה, או 400 גרם (2 כוסות) מבושלת
-2. 2 עגבניות בינוניות, חתוכות לקוביות
-3. 1 פלפל (כל צבע), חתוך לקוביות
-4. 2 גזרים בינוניים, חתוכים לקוביות
-5. 2 גבעולי סלרי, חתוכים לקוביות
-6. 1 בצל גדול, חתוך לקוביות
-7. 3–4 שיני שום, קצוצות
-8. 1.5 ליטר ציר ירקות או מים
-9. 2 כפות שמן זית
-10. 1 עלה דפנה
-11. עשבי תיבול טריים (טימין, רוזמרין או פטרוזיליה)
-12. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. אם משתמשים בשעועית יבשה, משרים בין לילה (לפחות 8 שעות), אז מסננים ושוטפים. זה מפחית פיטטים ומשפר עיכול.
-2. מחממים שמן זית בסיר גדול על אש בינונית. מוסיפים בצלים ומטגנים עד שקיפות, כ־5 דקות.
-3. מוסיפים שום, גזר וסלרי, ממשיכים לטגן עוד 5 דקות עד שהירקות מתחילים להתרכך.
-4. מוסיפים עגבניות ופלפל, מבשלים 3–4 דקות עד שהירקות מתחילים להתפרק.
-5. מוסיפים שעועית לבנה, ציר ירקות או מים, ועלה דפנה. מביאים לרתיחה.
-6. מנמיכים לאש נמוכה, מכסים ומבשלים 45–60 דקות (אם משתמשים בשעועית מבושלת מראש) או 1.5–2 שעות (אם משתמשים בשעועית יבשה מושרה), עד שהשעועית רכה.
-7. מסירים עלה דפנה, מתבלים במלח, פלפל שחור ועשבי תיבול טריים לפי הטעם.
-8. מגישים חם, אופציונלית עם לחם דגנים מלאים להשלמת חלבון מלאה.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו קישואים, בטטות או ירקות עלים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות שעועית או הוספת קטניות נוספות ליותר חלבון.
-* **וריאציות תבלינים**: הוספת כורכום, כמון או תבלינים אחרים לטעם נוסף ויתרונות בריאותיים פוטנציאליים.
-* **נתרן נמוך יותר**: שימוש בציר ירקות דל נתרן או מים, והפחתת כמות מלח.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, קייל) ב־10 הדקות האחרונות של הבישול לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למנה אחת (בהנחה של 4–6 מנות).
-
-* אנרגיה (קק"ל): ~200–250
-* חלבון: ~12–15 גרם
-* פחמימות: ~30–35 גרם
-* סיבים תזונתיים: ~10–12 גרם
-* שומן: ~5–7 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~3–4 מ"ג), פולאט (~120–150 מיקרוגרם), ויטמין A (~600–800 מיקרוגרם RAE), ויטמין C (~30–40 מ"ג), אשלגן (~500–600 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
