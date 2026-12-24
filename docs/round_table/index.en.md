@@ -10,7 +10,7 @@ hide:
 # Round Table
 
 <figure markdown="span">
-  ![Round Table Banner](./_assets/round_table_banner.png){: .center }
+  ![Round Table Banner](../assets/sketches/round_table.svg#only-light){: .center }![Round Table Banner](../assets/sketches/round_table_dark.svg#only-dark){: .center }
   <figcaption>Dissecting challenges, brainstorming solutions, and envisioning a better future</figcaption>
 </figure>
 

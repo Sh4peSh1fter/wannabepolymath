@@ -10,7 +10,7 @@ hide:
 # Observatory
 
 <figure markdown="span">
-  ![Observatory Banner](./_assets/observatory_banner.png){: .center }
+  ![Observatory Banner](../assets/sketches/observatory.svg#only-light){: .center }![Observatory Banner](../assets/sketches/observatory_dark.svg#only-dark){: .center }
   <figcaption>Map the constellations of knowledge</figcaption>
 </figure>
 
