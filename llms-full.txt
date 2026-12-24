@@ -4143,7 +4143,7 @@ Our roadmap is a flexible guide, evolving as we learn and grow with our communit
 # Academy
 
 <figure markdown="span">
-  ![Academy Banner](../assets/sketches/academy.svg#only-light){: .center }![Academy Banner](../assets/sketches/academy_dark.svg#only-dark){: .center }
+  ![Academy Banner](../assets/sketches/academy_framed.svg#only-light){: .center }![Academy Banner](../assets/sketches/academy_framed_dark.svg#only-dark){: .center }
   <figcaption>Hub for learning and skill-sharing</figcaption>
 </figure>
 
@@ -5549,7 +5549,7 @@ flowchart LR
 # Bazaar
 
 <figure markdown="span">
-  ![Bazaar Banner](../assets/sketches/bazaar.svg#only-light){: .center }![Bazaar Banner](../assets/sketches/bazaar_dark.svg#only-dark){: .center }
+  ![Bazaar Banner](../assets/sketches/bazaar_framed.svg#only-light){: .center }![Bazaar Banner](../assets/sketches/bazaar_framed_dark.svg#only-dark){: .center }
   <figcaption>Needs, comparisons and recommendations of items</figcaption>
 </figure>
 
@@ -19280,7 +19280,7 @@ This is an ongoing process for me, and I'd love your input:
 # Hall of Fame
 
 <figure markdown="span">
-  ![Hall of Fame Banner](../assets/sketches/hall_of_fame.svg#only-light){: .center }![Hall of Fame Banner](../assets/sketches/hall_of_fame_dark.svg#only-dark){: .center }
+  ![Hall of Fame Banner](../assets/sketches/hall_of_fame_framed.svg#only-light){: .center }![Hall of Fame Banner](../assets/sketches/hall_of_fame_framed_dark.svg#only-dark){: .center }
   <figcaption>Dedicated space to honor the people, organizations, and ideas that inspire and motivate me</figcaption>
 </figure>
 
@@ -19670,7 +19670,7 @@ This section is dedicated to scientists, researchers, and communicators who have
 # Incubator
 
 <figure markdown="span">
-  ![Incubator Banner](../assets/sketches/incubator.svg#only-light){: .center }![Incubator Banner](../assets/sketches/incubator_dark.svg#only-dark){: .center }
+  ![Incubator Banner](../assets/sketches/incubator_framed.svg#only-light){: .center }![Incubator Banner](../assets/sketches/incubator_framed_dark.svg#only-dark){: .center }
   <figcaption>Workshop for bringing ideas to life</figcaption>
 </figure>
 
@@ -20661,7 +20661,7 @@ This section contains all tech-related projects currently in the incubator.
 # Observatory
 
 <figure markdown="span">
-  ![Observatory Banner](../assets/sketches/observatory.svg#only-light){: .center }![Observatory Banner](../assets/sketches/observatory_dark.svg#only-dark){: .center }
+  ![Observatory Banner](../assets/sketches/observatory_framed.svg#only-light){: .center }![Observatory Banner](../assets/sketches/observatory_framed_dark.svg#only-dark){: .center }
   <figcaption>Map the constellations of knowledge</figcaption>
 </figure>
 
@@ -39701,7 +39701,7 @@ This section explores the doctrines, theories, and historical precedents that go
 # Round Table
 
 <figure markdown="span">
-  ![Round Table Banner](../assets/sketches/round_table.svg#only-light){: .center }![Round Table Banner](../assets/sketches/round_table_dark.svg#only-dark){: .center }
+  ![Round Table Banner](../assets/sketches/round_table_framed.svg#only-light){: .center }![Round Table Banner](../assets/sketches/round_table_framed_dark.svg#only-dark){: .center }
   <figcaption>Dissecting challenges, brainstorming solutions, and envisioning a better future</figcaption>
 </figure>
 
