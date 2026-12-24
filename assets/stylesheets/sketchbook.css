@@ -56,7 +56,10 @@
 .md-content:has(.sk-hero) .md-content__inner { padding-top: 0; margin-top: 0; }
 .md-main__inner:has(.sk-hero) { margin-top: 0; }
 .md-content:has(.sk-hero) .md-content__inner::before { display: none; }
-.md-content:has(.sk-hero) .md-content__button { position: relative; z-index: 1; margin-top: .4rem; }
+.md-content:has(.sk-hero) .md-content__button { position: relative; z-index: 1; margin-top: .4rem; margin-bottom: -2rem; }
+/* Keep the site name in the header here; the page's own title is already large on the page. */
+body:has(.sk-hero) .md-header__title--active .md-header__topic { opacity: 1; transform: none; z-index: 0; pointer-events: initial; }
+body:has(.sk-hero) .md-header__title--active .md-header__topic + .md-header__topic { opacity: 0; pointer-events: none; z-index: -1; }
 .md-content:has(.sk-hero) :is(h1, h2, h3) {
   font-family: var(--sk-hand);
   font-weight: 700;
