@@ -10,7 +10,7 @@ hide:
 <div class="sk-hero" markdown>
 <div class="sk-hello" markdown>
 
-![כבשה מצוירת אומרת שלום](./assets/sketches/hello.svg){ .sk-greeter }
+![כבשה מצוירת אומרת שלום](./assets/sketches/hello.svg#only-light){ .sk-greeter }![כבשה מצוירת אומרת שלום](./assets/sketches/hello_dark.svg#only-dark){ .sk-greeter }
 
 <div class="sk-bubble" markdown>
 
@@ -38,7 +38,7 @@ hide:
 
 <div class="sk-bye" markdown>
 
-![כבשה עוברת בדלת פתוחה](./assets/sketches/happy_learning.svg){ loading=lazy }
+![כבשה עוברת בדלת פתוחה](./assets/sketches/happy_learning.svg#only-light){ loading=lazy }![כבשה עוברת בדלת פתוחה](./assets/sketches/happy_learning_dark.svg#only-dark){ loading=lazy }
 
 למידה נעימה!
 

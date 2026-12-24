@@ -43,19 +43,19 @@ Three common ways to join wood.
 
 <div class="sk-words" markdown>
 
--   ![A tenon beside its mortise](../assets/sketches/mortise_and_tenon.svg)
+-   ![A tenon beside its mortise](../assets/sketches/mortise_and_tenon.svg#only-light)![A tenon beside its mortise](../assets/sketches/mortise_and_tenon_dark.svg#only-dark)
 
     **Mortise and tenon**
 
     A tenon on one piece fits a matching hole, the mortise, cut into another.
 
--   ![A dovetail and the board it slides into](../assets/sketches/dovetail_joint.svg)
+-   ![A dovetail and the board it slides into](../assets/sketches/dovetail_joint.svg#only-light)![A dovetail and the board it slides into](../assets/sketches/dovetail_joint_dark.svg#only-dark)
 
     **Dovetail joint**
 
     Interlocking tails and pins that resist being pulled apart. Often used in drawers.
 
--   ![Two dowels beside their holes](../assets/sketches/dowel.svg)
+-   ![Two dowels beside their holes](../assets/sketches/dowel.svg#only-light)![Two dowels beside their holes](../assets/sketches/dowel_dark.svg#only-dark)
 
     **Dowel**
 
@@ -105,23 +105,23 @@ A hallway has room for a bench of 120 cm instead of 100 cm. Which parts change?
 
     The wall whiteboard, on lockable wheels.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Desk Helping Hand**](../incubator/furniture/desk_helping_hand.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Desk Helping Hand**](../incubator/furniture/desk_helping_hand.en.md)
 
     Arms on the desk that hold small parts.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Wall Storage**](../incubator/furniture/wall_storage.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Wall Storage**](../incubator/furniture/wall_storage.en.md)
 
     A tool wall, up to 1.5 by 2 meters.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Closet Storage Wall**](../incubator/furniture/closet_storage_wall.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Closet Storage Wall**](../incubator/furniture/closet_storage_wall.en.md)
 
     A storage strip on the side of the closet.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Lantern**](../incubator/furniture/lantern.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Lantern**](../incubator/furniture/lantern.en.md)
 
     A hanging lantern for the smart home.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
 
     A robotic arm, still being explored.
 

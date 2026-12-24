@@ -189,6 +189,11 @@ body:has(.sk-hero) .md-header__title--active .md-header__topic + .md-header__top
 .sk-bye { margin-top: 2.4rem; text-align: center; font-family: var(--sk-hand); font-size: 1rem; }
 .md-typeset .sk-bye img { width: 100%; max-width: 22rem; height: auto; }
 
+/* Each drawing has a light and a dark file; show the one that fits the current mode. The
+   theme has this rule too, but the picture lists above would override it. */
+[data-md-color-scheme="slate"] .md-typeset img[src$="#only-light"],
+[data-md-color-scheme="default"] .md-typeset img[src$="#only-dark"] { display: none; }
+
 @media (max-width: 59.9375em) {
   .md-typeset .sk-projects > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

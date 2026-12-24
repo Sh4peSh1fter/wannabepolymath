@@ -225,8 +225,6 @@ extra:
 # Use BASE filenames here. The i18n plugin will find the suffixed versions.
 nav:
   - Home: index.md
-  - Topics:
-    - Woodworking: topics/woodworking.en.md
   - Observatory:
     - Overview: observatory/index.md
     - "Cross-Cutting Concepts": observatory/cross_cutting/index.en.md
