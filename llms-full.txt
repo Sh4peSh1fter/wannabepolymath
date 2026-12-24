@@ -8,7 +8,7 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 <div class="sk-hero" markdown>
 <div class="sk-hello" markdown>
 
-![A hand-drawn sheep saying hello](./assets/sketches/hello.svg){ .sk-greeter }
+![A hand-drawn sheep saying hello](./assets/sketches/hello.svg#only-light){ .sk-greeter }![A hand-drawn sheep saying hello](./assets/sketches/hello_dark.svg#only-dark){ .sk-greeter }
 
 <div class="sk-bubble" markdown>
 
@@ -80,27 +80,27 @@ One subject, gathered from every Corner.
 
 <div class="sk-corners" markdown>
 
--   [![](./assets/sketches/observatory.svg){ loading=lazy }**Observatory**](./observatory/index.en.md)
+-   [![](./assets/sketches/observatory.svg#only-light){ loading=lazy }![](./assets/sketches/observatory_dark.svg#only-dark){ loading=lazy }**Observatory**](./observatory/index.en.md)
 
     Collect, define, and connect key terms, concepts, influential figures, and sources.
 
--   [![](./assets/sketches/round_table.svg){ loading=lazy }**Round Table**](./round_table/index.en.md)
+-   [![](./assets/sketches/round_table.svg#only-light){ loading=lazy }![](./assets/sketches/round_table_dark.svg#only-dark){ loading=lazy }**Round Table**](./round_table/index.en.md)
 
     Dissecting challenges, brainstorming solutions, and conceptualizing projects.
 
--   [![](./assets/sketches/incubator.svg){ loading=lazy }**Incubator**](./incubator/index.en.md)
+-   [![](./assets/sketches/incubator.svg#only-light){ loading=lazy }![](./assets/sketches/incubator_dark.svg#only-dark){ loading=lazy }**Incubator**](./incubator/index.en.md)
 
     Showcasing projects and ideas being designed and developed.
 
--   [![](./assets/sketches/academy.svg){ loading=lazy }**Academy**](./academy/index.en.md)
+-   [![](./assets/sketches/academy.svg#only-light){ loading=lazy }![](./assets/sketches/academy_dark.svg#only-dark){ loading=lazy }**Academy**](./academy/index.en.md)
 
     Learning and skill-sharing hub I write.
 
--   [![](./assets/sketches/bazaar.svg){ loading=lazy }**Bazaar**](./bazaar/index.en.md)
+-   [![](./assets/sketches/bazaar.svg#only-light){ loading=lazy }![](./assets/sketches/bazaar_dark.svg#only-dark){ loading=lazy }**Bazaar**](./bazaar/index.en.md)
 
     Collection of needs, and researched and recommended items to fit them.
 
--   [![](./assets/sketches/hall_of_fame.svg){ loading=lazy }**Hall of Fame**](./hall_of_fame/index.en.md)
+-   [![](./assets/sketches/hall_of_fame.svg#only-light){ loading=lazy }![](./assets/sketches/hall_of_fame_dark.svg#only-dark){ loading=lazy }**Hall of Fame**](./hall_of_fame/index.en.md)
 
     Take inspiration and honor different figures.
 
@@ -117,7 +117,7 @@ Any feedback will be very helpful! so feel free to reach :)
 
 <div class="sk-bye" markdown>
 
-![A sheep walking through an open door](./assets/sketches/happy_learning.svg){ loading=lazy }
+![A sheep walking through an open door](./assets/sketches/happy_learning.svg#only-light){ loading=lazy }![A sheep walking through an open door](./assets/sketches/happy_learning_dark.svg#only-dark){ loading=lazy }
 
 Happy Learning!
 
@@ -41139,19 +41139,19 @@ Three common ways to join wood.
 
 <div class="sk-words" markdown>
 
--   ![A tenon beside its mortise](../assets/sketches/mortise_and_tenon.svg)
+-   ![A tenon beside its mortise](../assets/sketches/mortise_and_tenon.svg#only-light)![A tenon beside its mortise](../assets/sketches/mortise_and_tenon_dark.svg#only-dark)
 
     **Mortise and tenon**
 
     A tenon on one piece fits a matching hole, the mortise, cut into another.
 
--   ![A dovetail and the board it slides into](../assets/sketches/dovetail_joint.svg)
+-   ![A dovetail and the board it slides into](../assets/sketches/dovetail_joint.svg#only-light)![A dovetail and the board it slides into](../assets/sketches/dovetail_joint_dark.svg#only-dark)
 
     **Dovetail joint**
 
     Interlocking tails and pins that resist being pulled apart. Often used in drawers.
 
--   ![Two dowels beside their holes](../assets/sketches/dowel.svg)
+-   ![Two dowels beside their holes](../assets/sketches/dowel.svg#only-light)![Two dowels beside their holes](../assets/sketches/dowel_dark.svg#only-dark)
 
     **Dowel**
 
@@ -41201,23 +41201,23 @@ A hallway has room for a bench of 120 cm instead of 100 cm. Which parts change?
 
     The wall whiteboard, on lockable wheels.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Desk Helping Hand**](../incubator/furniture/desk_helping_hand.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Desk Helping Hand**](../incubator/furniture/desk_helping_hand.en.md)
 
     Arms on the desk that hold small parts.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Wall Storage**](../incubator/furniture/wall_storage.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Wall Storage**](../incubator/furniture/wall_storage.en.md)
 
     A tool wall, up to 1.5 by 2 meters.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Closet Storage Wall**](../incubator/furniture/closet_storage_wall.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Closet Storage Wall**](../incubator/furniture/closet_storage_wall.en.md)
 
     A storage strip on the side of the closet.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Lantern**](../incubator/furniture/lantern.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Lantern**](../incubator/furniture/lantern.en.md)
 
     A hanging lantern for the smart home.
 
--   [![](../assets/sketches/hello.svg){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
 
     A robotic arm, still being explored.
 
