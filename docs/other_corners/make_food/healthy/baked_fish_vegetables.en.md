@@ -1,132 +1,81 @@
 ---
 title: "Baked Fish with Vegetables"
-description: "Baked Fish with Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "White fish baked over tomatoes, zucchini and peppers that make their own sauce."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Baked Fish with Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+This is the juicy one. Tomatoes and zucchini are mostly water, so instead of fighting that, let them collapse into a sauce and lay the fish on top. If you want crisp edges and something starchy, go to [the one with roasted vegetables](./white_fish_roasted_veggies.md).
 
-This meal combines lean fish with a variety of vegetables to create a balanced, nutrient-dense dish. The combination provides complete protein, complex carbohydrates, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 20 minutes | 55 minutes | 2 days in the fridge | Not cooked yet |
 
-Fish (such as cod, haddock, tilapia, or other white fish) provides complete protein with all essential amino acids, B vitamins (especially B12 and niacin), selenium, phosphorus, and is low in fat. Vegetables contribute various micronutrients: bell peppers provide vitamin C and carotenoids, zucchini provides potassium and small amounts of various nutrients, tomatoes provide lycopene and vitamin C, and broccoli contributes vitamin C and sulforaphane.
+**Contains:** fish.
 
-The combination creates a balanced meal where protein slows carbohydrate digestion, moderating glycemic response. Adding healthy fats enhances absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 400 g cherry tomatoes, halved
+- 400 g zucchini (2 medium), in 1 cm half moons
+- 150 g red pepper (1 medium), in strips
+- 300 g broccoli, in small florets
+- 3 garlic cloves, sliced
+- 45 g (3½ tablespoons) olive oil
+- 6 g (1 teaspoon) fine salt
+- ½ teaspoon black pepper
+- 600 g white fish fillet (cod, haddock, tilapia or sea bass) in 4 pieces, about 2.5 cm thick, thawed in the fridge if frozen
+- 1 lemon
+- A handful of basil, dill or parsley, chopped
 
-- **Complete Protein**: Fish provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Beta-Carotene Absorption**: Healthy fats (from olive oil) enhance absorption of carotenoids from vegetables.
-- **Protein-Carbohydrate Balance**: Fish protein slows gastric emptying and carbohydrate digestion, moderating glycemic response and providing sustained energy release.
-- **B Vitamin Synergy**: Fish provides B12 (only in animal foods) while vegetables contribute other B vitamins and folate.
-- **Selenium Support**: Fish provides selenium, which works as part of antioxidant enzyme systems in the body.
+One deep baking dish, about 25 × 35 cm.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g white fish fillets (cod, haddock, tilapia, or similar)
-2. 1 bell pepper (any color), sliced
-3. 1 medium zucchini, sliced
-4. 200 g cherry tomatoes, halved
-5. 200 g broccoli florets
-6. 2–3 tablespoons olive oil
-7. 2–3 cloves garlic, minced
-8. 1 lemon, juiced
-9. Fresh herbs (dill, parsley, or thyme)
-10. Salt and black pepper, to taste
+1. **Heat the oven** to 210°C.
+2. **Give the vegetables a head start.** Mix the tomatoes, zucchini, pepper and garlic in the dish with 2½ tablespoons of the oil, 4 g of the salt (a heaped half teaspoon) and the black pepper. It will look too full. It sinks. Roast 15 minutes. Stir in the broccoli and roast 10 minutes more, until the tomatoes burst and there's juice at the bottom.
+3. **Prepare the fish meanwhile.** Pat it dry and sprinkle with the rest of the salt. Put it back in the fridge until its turn. Wash your hands, the board and anything else it touched.
+4. **Fish on top.** Take the dish out, stir, and lay the fish on the vegetables. Spoon the last tablespoon of oil over it. Wash your hands again, and anything the raw fish touched.
+5. **Bake 10 to 15 minutes** for a piece 2.5 cm thick. Start checking thin tilapia or sea bass after 7. The fish should be white all through and [separate easily with a fork. A thermometer in the thickest part reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+6. **Finish** with the juice of half the lemon and the herbs. Serve with a spoon, because the sauce is the best argument for bread.
+7. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until it steams all through.
 
-## Preparation Method
+## Why it works
 
-1. Preheat oven to 200°C (400°F).
-2. Prepare vegetables: slice bell pepper and zucchini, halve cherry tomatoes, and prepare broccoli florets.
-3. Toss vegetables with 1 tablespoon olive oil, minced garlic, salt, and black pepper.
-4. Spread vegetables on a baking sheet in a single layer.
-5. Season fish fillets with salt, black pepper, and herbs. Place on the same baking sheet.
-6. Drizzle remaining olive oil over fish and vegetables.
-7. Bake for 15–20 minutes until fish is cooked through and flakes easily, and vegetables are tender but still crisp.
-8. Remove from oven, drizzle with lemon juice, and serve immediately.
+**The dish makes the sauce.** Salt and heat pull the water out of tomatoes and zucchini. In a deep dish it stays there and mixes with the oil. On a flat tray it would dry up and burn.
 
-## Optional Modifications & Variations
+**Red tomatoes, hot oil.** The red in tomatoes is called lycopene. In a small study, people ate cooked tomatoes every day. [With olive oil in the pan, the main form of it in their blood rose by 82%. Without oil, it hardly changed](https://pubmed.ncbi.nlm.nih.gov/15927929/). What that does for your health is still an open question.
 
-* **Enhanced Vegetables**: Add additional vegetables such as carrots, asparagus, or mushrooms for more variety and nutrients.
-* **Higher Protein**: Increase fish portion or add additional protein sources.
-* **Spice Variations**: Add paprika, cumin, or other spices for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and focus on baking without additional fats.
-* **Additional Micronutrients**: Include leafy greens or other vegetables for additional vitamins and minerals.
+**Ten minutes for each 2.5 cm** is [the usual rule for fish](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html). On top of hot, wet vegetables it can take a little longer than on a dry tray, so check with a fork.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Olives and capers:** add 60 g of pitted olives and 1 tablespoon of capers with the fish, and leave the salt off the fish.
+- **From the pantry:** use 1 can (400 g) of chopped tomatoes for the cherry tomatoes, and roast until it bubbles.
+- **More filling:** stir a can (240 g drained) of chickpeas into the vegetables just before the fish goes on. That's about 100 kcal and 5 g of protein more each.
 
-* Energy (kcal): ~350–450
-* Protein: ~30–35 g
-* Carbohydrates: ~20–25 g
-* Dietary Fiber: ~6–8 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin B12 (~2–3 μg), Selenium (~40–50 μg), Vitamin C (~80–100 mg), Lycopene (~5–10 mg), Potassium (~600–800 mg)
+## What's in a portion
 
----
+One of 4 portions, without bread, with all the oil and salt counted:
 
-# דג אפוי עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 300 kcal | 31 g | 16 g, fibre included | 5 g | 13 g | 700 mg (1.8 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for raw cod and raw vegetables. Black pepper and herbs are left out.
 
-ארוחה זו משלבת דג רזה עם מגוון ירקות ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, פחמימות מורכבות ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-דגים (כמו בקלה, חדק, טילאפיה או דגים לבנים אחרים) מספקים חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד B12 וניאצין), סלניום, זרחן ונמוכים בשומן. ירקות תורמים מיקרונוטריאנטים שונים: פלפלים מספקים ויטמין C וקרוטנואידים, קישואים מספקים אשלגן וכמויות קטנות של רכיבים תזונתיים שונים, עגבניות מספקות ליקופן וויטמין C, וברוקולי תורם ויטמין C וסולפוראפן.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול פחמימות, מאזן תגובה גליקמית. הוספת שומנים בריאים משפרת ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
+- [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא**: דגים מספקים כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת בטא-קרוטן**: שומנים בריאים (משמן זית) משפרים ספיגת קרוטנואידים מירקות.
-- **איזון חלבון-פחמימה**: חלבון דגים מאט התרוקנות קיבה ועיכול פחמימות, מאזן תגובה גליקמית ומספק שחרור אנרגיה מתמשך.
-- **סינרגיה ויטמיני B**: דגים מספקים B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים ופולאט.
-- **תמיכה בסלניום**: דגים מספקים סלניום, העובד כחלק ממערכות אנזימים נוגדי חמצון בגוף.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פילה דג לבן (בקלה, חדק, טילאפיה או דומה)
-2. 1 פלפל (כל צבע), חתוך לפרוסות
-3. 1 קישוא בינוני, חתוך לפרוסות
-4. 200 גרם עגבניות שרי, חתוכות לחצי
-5. 200 גרם פרחי ברוקולי
-6. 2–3 כפות שמן זית
-7. 2–3 שיני שום, קצוצות
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (שמיר, פטרוזיליה או טימין)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים תנור מראש ל־200°C.
-2. מכינים ירקות: חותכים פלפל וקישוא לפרוסות, חותכים עגבניות שרי לחצי, ומכינים פרחי ברוקולי.
-3. מערבבים ירקות עם 1 כף שמן זית, שום קצוץ, מלח ופלפל שחור.
-4. מפזרים ירקות על תבנית אפייה בשכבה אחת.
-5. מתבלים פילה דגים במלח, פלפל שחור ועשבי תיבול. מניחים על אותה תבנית אפייה.
-6. מזלפים שמן זית נותר מעל דגים וירקות.
-7. אופים 15–20 דקות עד שהדג מבושל ומתפרק בקלות, והירקות רכים אך עדיין פריכים.
-8. מסירים מהתנור, מזלפים מיץ לימון ומגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו גזר, אספרגוס או פטריות למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת דגים או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פפריקה, כמון או תבלינים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והתמקדות באפייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים או ירקות אחרים לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~30–35 גרם
-* פחמימות: ~20–25 גרם
-* סיבים תזונתיים: ~6–8 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~2–3 מיקרוגרם), סלניום (~40–50 מיקרוגרם), ויטמין C (~80–100 מ"ג), ליקופן (~5–10 מ"ג), אשלגן (~600–800 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

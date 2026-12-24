@@ -1,118 +1,72 @@
 ---
 title: "Overnight Oats"
-description: "Overnight Oats — a nutrient-dense, science-based healthy recipe."
+description: "Oats and yogurt that turn into breakfast while you sleep, with nothing to cook."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Overnight Oats
 
-## Scientific Rationale & Nutrient Synergy
+Two things in a jar, a night in the fridge, and it's porridge without a pot. Soaking oats isn't new. Around 1900 a Swiss doctor, Maximilian Bircher-Benner, [soaked a spoonful of them for 12 hours](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic) and served them with a pile of grated apple. That dish became muesli.
 
-Overnight oats combine whole-grain oats with yogurt to create a balanced meal rich in complex carbohydrates, complete protein, probiotics, and prebiotic fiber. The overnight soaking process enhances nutrient bioavailability through enzymatic activation and phytic acid reduction.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 1 | 5 minutes | 8 to 12 hours, mostly asleep | 2 days in the fridge | Not cooked yet |
 
-Oats provide beta-glucan, a soluble fiber that moderates glycemic response and supports cardiovascular health through cholesterol modulation. The resistant starch formed during cold soaking acts as a prebiotic, feeding beneficial gut bacteria. Yogurt contributes complete protein with all essential amino acids, calcium, B vitamins (particularly B12 and riboflavin), and live probiotic cultures that support gut microbiome diversity.
+**Contains:** milk, gluten (oats, unless the packet says gluten-free), and tree nuts if you top it with them.
 
-The combination creates a synergistic effect: yogurt's protein slows carbohydrate digestion, reducing glycemic impact, while oats' fiber provides sustained energy release. The fat content in yogurt (1.7%) aids absorption of fat-soluble vitamins and supports satiety.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 200 g (¾ cup) plain yogurt, about 1.7% fat
+- 40 g (a scant ½ cup) rolled oats, or 30 g of quick oats
+- 2 to 4 tablespoons of water or milk, to loosen
+- Optional: a pinch of salt, and fruit for the top
 
-- **Protein-Carbohydrate Balance**: Yogurt's complete protein complements oats' amino acid profile, creating a more balanced protein source. The protein slows gastric emptying, moderating glucose absorption from oats.
-- **Prebiotic-Probiotic Synergy**: Oats' beta-glucan and resistant starch serve as prebiotic substrates for yogurt's probiotic bacteria, enhancing gut health outcomes.
-- **Calcium Absorption**: Yogurt provides calcium in a bioavailable form, with lactose and protein enhancing calcium absorption efficiency.
-- **Phytic Acid Reduction**: The overnight soaking process activates phytase enzymes naturally present in oats, reducing phytic acid content and improving mineral (iron, zinc, magnesium) bioavailability.
-- **Fat-Soluble Nutrient Support**: The modest fat content in yogurt supports absorption of any fat-soluble vitamins present in optional toppings.
+A jar or a box with a lid, about 400 ml.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 200 g (1 cup) BIO yogurt, 1.7% fat
-2. 30–35 g quick oats **or** 40–45 g rolled oats
-3. Small amount of water or milk for thinning (optional)
+1. **Mix** the yogurt and oats in the jar with 2 tablespoons of water. It should be a little looser than you want it, because the oats keep drinking all night.
+2. **Cover and chill** for 8 to 12 hours, at the back of the fridge where it's coldest.
+3. **Stir and look.** Too stiff? Add another spoon or two of water or milk. The oats should be soft with a little chew.
+4. **Top it now, not last night.** Berries, a grated apple, a few nuts. Fresh [kiwi and pineapple turn yogurt bitter if they sit in it](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html), so those two go in right before you eat.
+5. **Keep it cold.** It isn't for a warm bag all morning. Take an ice pack, or eat it at home. Finish it within 2 days.
 
-## Preparation Method
+## Why it works
 
-1. Add the oats to the yogurt and mix thoroughly until well combined.
-2. If needed, add a small amount of water or milk to achieve desired consistency (the mixture will thicken during soaking, so slight liquidity at this stage is acceptable).
-3. Cover the container and refrigerate overnight (minimum 8 hours, ideally 12 hours).
-4. After soaking, the texture will naturally thicken into a creamy, porridge-like consistency due to beta-glucan hydration and starch gelatinization.
-5. Serve cold or at room temperature, adding toppings as desired.
+**Water does the cooking.** Rolled oats have already been steamed and flattened at the mill, so they only need to drink. Quick oats are cut smaller and drink faster, so you need less. Whole oat groats won't work here.
 
-## Optional Modifications & Variations
+**Oats have a real talent.** They hold a soluble fibre called beta-glucan. It turns thick and slippery in water. The European food authority accepts that it lowers cholesterol, [at 3 g a day or more](https://www.efsa.europa.eu/en/efsajournal/pub/1885). One bowl like this gives only part of that, so think of it as a habit and not a cure.
 
-* **Higher Protein**: Add 1–2 tablespoons of chia seeds or hemp seeds, which provide complete protein and omega-3 fatty acids.
-* **Enhanced Micronutrients**: Include fresh berries (blueberries, strawberries) for vitamin C, antioxidants, and additional fiber.
-* **Lower Glycemic Load**: Increase fiber content by adding ground flaxseed or psyllium husk.
-* **Fat-Soluble Vitamin Support**: Add nuts (almonds, walnuts) or nut butter to provide healthy fats that enhance absorption of fat-soluble vitamins from other ingredients.
-* **Mineral Enhancement**: Include shelled pistachios or pumpkin seeds for zinc, magnesium, and iron.
-* **Probiotic Diversity**: Use Greek yogurt for higher protein content, or kefir for additional probiotic strains.
+**Why yogurt and not only milk?** It's thick to begin with, it brings its own sourness, and it carries more than half of the protein in this bowl.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the base meal using quick oats.
+- **Bircher's way:** grate in 1 apple and a squeeze of lemon in the morning.
+- **More to chew:** add 15 g of walnuts just before eating. That's about 100 kcal, and tree nuts.
+- **Seeds:** add 10 g (2 teaspoons) of chia at night with 3 more tablespoons of water. It adds about 50 kcal and 3 g of fibre.
+- **Without milk:** use 200 g of plain soy yogurt. The protein depends on the brand, and it contains soy.
 
-* Energy (kcal): ~240–280
-* Protein: ~16–18 g
-* Carbohydrates: ~30–36 g
-* Dietary Fiber: ~4–5 g
-* Fat: ~6–7 g
-* Key Micronutrients: Calcium (~200–250 mg), Phosphorus (~200–250 mg), B vitamins (B12, riboflavin), Magnesium (~50–60 mg)
+## What's in a portion
 
-*Note: Values will be higher when using rolled oats due to the larger quantity required.*
+The whole jar, made with rolled oats and water, before toppings:
 
----
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 280 kcal | 16 g | 41 g, fibre included | 4 g | 6 g | 140 mg (0.4 g salt) |
 
-# דייסת שיבולת שועל בין לילה
+It also has close to 400 mg of calcium. Added up from USDA figures for low-fat plain yogurt and rolled oats. Yogurts differ, so your label knows better.
 
-## רציונל מדעי וסינרגיה תזונתית
+## From my kitchen
 
-דייסת שיבולת שועל בין לילה משלבת שיבולת שועל מלאה עם יוגורט ליצירת ארוחה מאוזנת עשירה בפחמימות מורכבות, חלבון מלא, פרוביוטיקה וסיבים פריביוטיים. תהליך ההשריה בין לילה משפר את הזמינות הביולוגית של רכיבים תזונתיים דרך הפעלה אנזימתית והפחתת חומצה פיטית.
+Not cooked yet. Notes will go here.
 
-שיבולת שועל מספקת בטא-גלוקן, סיב מסיס המאזן תגובה גליקמית ותומך בבריאות לב וכלי דם דרך ויסות כולסטרול. העמילן העמיד הנוצר במהלך השריה קרה משמש כפריביוטיקה, המזינה חיידקים מועילים במעי. יוגורט תורם חלבון מלא עם כל חומצות האמינו החיוניות, סידן, ויטמיני B (במיוחד B12 וריבופלבין), ותרבויות פרוביוטיות חיות התומכות בגיוון מיקרוביום המעי.
+## Sources
 
-השילוב יוצר אפקט סינרגי: החלבון ביוגורט מאט עיכול פחמימות, מפחית השפעה גליקמית, בעוד שהסיבים בשיבולת שועל מספקים שחרור אנרגיה מתמשך. תכולת השומן ביוגורט (1.7%) מסייעת לספיגת ויטמינים מסיסי שומן ותומכת בשובע.
+- [About Switzerland: Muesli](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): Dr Bircher-Benner and his apples
+- [EFSA: Oat beta-glucan and cholesterol](https://www.efsa.europa.eu/en/efsajournal/pub/1885): how much a day
+- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
-
-- **איזון חלבון-פחמימה**: החלבון המלא ביוגורט משלים את פרופיל חומצות האמינו בשיבולת שועל, יוצר מקור חלבון מאוזן יותר. החלבון מאט התרוקנות קיבה, מאזן ספיגת גלוקוז משיבולת שועל.
-- **סינרגיה פריביוטיקה-פרוביוטיקה**: בטא-גלוקן ועמילן עמיד בשיבולת שועל משמשים כמצע פריביוטי לחיידקים הפרוביוטיים ביוגורט, משפרים תוצאות בריאות מעי.
-- **ספיגת סידן**: יוגורט מספק סידן בצורה זמינה ביולוגית, עם לקטוז וחלבון המשפרים יעילות ספיגת סידן.
-- **הפחתת חומצה פיטית**: תהליך ההשריה בין לילה מפעיל אנזימי פיטאז הקיימים באופן טבעי בשיבולת שועל, מפחית תכולת חומצה פיטית ומשפר זמינות ביולוגית של מינרלים (ברזל, אבץ, מגנזיום).
-- **תמיכה ברכיבים מסיסי שומן**: תכולת השומן הצנועה ביוגורט תומכת בספיגת ויטמינים מסיסי שומן הקיימים בתוספות אופציונליות.
-
-## מצרכים (מתכון בסיס)
-
-1. 200 גרם (גביע אחד) יוגורט BIO 1.7% שומן
-2. 30–35 גרם שיבולת שועל דקה **או** 40–45 גרם שיבולת שועל עבה
-3. מעט מים או חלב לדילול (לא חובה)
-
-## אופן ההכנה
-
-1. מוסיפים את שיבולת השועל ליוגורט ומערבבים היטב עד לאיחוד מלא.
-2. במידת הצורך, מוסיפים מעט מים או חלב להשגת מרקם רצוי (התערובת תתעבה במהלך ההשריה, כך שנוזליות קלה בשלב זה מקובלת).
-3. מכסים את המיכל ומעבירים למקרר בין לילה (מינימום 8 שעות, אידיאלי 12 שעות).
-4. לאחר ההשריה, המרקם יתעבה באופן טבעי למרקם קרמי ודייסתי בשל הידרציה של בטא-גלוקן וג'לטיניזציה של עמילן.
-5. מגישים קר או בטמפרטורת החדר, מוסיפים תוספות לפי הטעם.
-
-## התאמות ושינויים אופציונליים
-
-* **חלבון גבוה יותר**: הוספת 1–2 כפות זרעי צ'יה או זרעי המפ, המספקים חלבון מלא וחומצות שומן אומגה-3.
-* **מיקרונוטריאנטים משופרים**: כלילת פירות יער טריים (אוכמניות, תותים) לויטמין C, נוגדי חמצון וסיבים נוספים.
-* **עומס גליקמי נמוך יותר**: הגדלת תכולת סיבים על ידי הוספת זרעי פשתן טחונים או קליפת פסיליום.
-* **תמיכה בוויטמינים מסיסי שומן**: הוספת אגוזים (שקדים, אגוזי מלך) או חמאת אגוזים לספק שומנים בריאים המשפרים ספיגת ויטמינים מסיסי שומן ממרכיבים אחרים.
-* **שיפור מינרלים**: כלילת פיסטוקים קלופים או זרעי דלעת לאבץ, מגנזיום וברזל.
-* **גיוון פרוביוטי**: שימוש ביוגורט יווני לתכולת חלבון גבוהה יותר, או קפיר לזני פרוביוטיקה נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית למתכון הבסיסי עם שיבולת שועל דקה.
-
-* אנרגיה (קק"ל): ~240–280
-* חלבון: ~16–18 גרם
-* פחמימות: ~30–36 גרם
-* סיבים תזונתיים: ~4–5 גרם
-* שומן: ~6–7 גרם
-* מיקרונוטריאנטים מרכזיים: סידן (~200–250 מ"ג), זרחן (~200–250 מ"ג), ויטמיני B (B12, ריבופלבין), מגנזיום (~50–60 מ"ג)
-
-*הערה: ערכים גבוהים יותר במידה ובוחרים בשיבולת שועל עבה, בשל הכמות הגדולה יותר הנדרשת.*
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

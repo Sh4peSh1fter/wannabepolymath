@@ -1,140 +1,82 @@
 ---
 title: "Whole Grain Pasta with Vegetables"
-description: "Whole Grain Pasta with Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Wholewheat pasta with zucchini, pepper and quick-cooked tomatoes, held together by pasta water and parmesan."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Whole Grain Pasta with Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+Wholewheat pasta tastes of something, which is why some people don't like it. Give it soft vegetables, plenty of garlic and a proper spoon of oil, and it stops tasting like a duty.
 
-This plant-based meal combines whole grain pasta with vegetables and healthy fats to create a balanced, nutrient-dense dish. The combination provides complex carbohydrates, fiber, plant protein, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 45 minutes | 45 minutes | 2 days in the fridge | Not cooked yet |
 
-Whole grain pasta provides complex carbohydrates, dietary fiber, B vitamins (especially thiamine, niacin, and folate), protein, and various minerals including magnesium, phosphorus, and iron. Unlike refined pasta, whole grain versions retain the bran and germ, providing more fiber and micronutrients. Vegetables contribute various micronutrients: tomatoes provide lycopene and vitamin C, bell peppers contribute vitamin C and carotenoids, zucchini provides potassium and small amounts of various nutrients, and garlic provides allicin and other bioactive compounds.
+**Contains:** gluten (pasta), milk (parmesan).
 
-The combination creates a balanced meal where fiber slows carbohydrate digestion, moderating glycemic response. The healthy fats from olive oil enhance absorption of fat-soluble vitamins and carotenoids from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 54 g (4 tablespoons) olive oil: 3 for the pan, 1 for the end
+- 400 g zucchini (2 medium), in half moons 1 cm thick
+- 150 g red pepper (1 medium), in thin strips
+- 150 g onion (1 medium), sliced thin
+- 4.5 g (¾ teaspoon) fine salt, plus salt for the pasta water
+- 4 garlic cloves, sliced
+- 500 g ripe tomatoes (4 medium), diced, or 1 can
+- 320 g wholewheat pasta, any shape
+- ½ teaspoon black pepper
+- 40 g parmesan, grated
+- A big handful of basil or parsley
 
-- **Fiber and Glycemic Response**: The fiber content from whole grain pasta and vegetables slows carbohydrate digestion, moderating glycemic response and providing sustained energy release.
-- **Fat-Soluble Vitamin Absorption**: Healthy fats from olive oil enhance absorption of carotenoids (lycopene, beta-carotene) from vegetables.
-- **Lycopene Bioavailability**: The cooking process and fat content enhance lycopene absorption from tomatoes.
-- **Iron Absorption Enhancement**: Vitamin C from vegetables (tomatoes, bell peppers) enhances absorption of non-heme iron from whole grain pasta.
-- **Protein Complementarity**: While pasta provides some protein, combining with legumes (if added) creates a more complete amino acid profile.
-- **Antioxidant Synergy**: Various antioxidants from vegetables (vitamin C, lycopene, carotenoids) work together to reduce oxidative stress.
+A big pot for the pasta, and a 30 cm frying pan with high sides.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g whole grain pasta (spaghetti, penne, or fusilli)
-2. 2–3 medium tomatoes, diced
-3. 1 medium bell pepper (any color), sliced
-4. 1 medium zucchini, sliced or diced
-5. 3–4 cloves garlic, minced
-6. 1 small onion, diced
-7. 3–4 tablespoons extra virgin olive oil
-8. Fresh basil or parsley, chopped
-9. Salt and black pepper, to taste
-10. Optional: grated Parmesan cheese or nutritional yeast
+1. **Boil the water.** Use 4 litres, with 1 tablespoon of salt.
+2. **Brown the zucchini.** Work in two batches, with half a tablespoon of oil for each. Heat the oil in the frying pan over high heat. Spread the zucchini in one layer, leave it 3 minutes, turn, and cook 2 to 3 minutes more, until it has brown spots. Move it to a plate.
+3. **Soften the rest.** Turn the heat to medium. Add 2 tablespoons of oil, the onion, red pepper and the ¾ teaspoon of salt. Cook 8 minutes, until soft. Add the garlic for 1 minute.
+4. **Add the tomatoes** and cook 8 to 10 minutes, until they fall apart and thicken.
+5. **Cook the pasta meanwhile**, as the packet says, and stop 1 minute early. Save a mug of the water before you drain it.
+6. **Finish in the pan.** Add the pasta and 150 ml of the water to the sauce. Toss over high heat for 1 to 2 minutes, until it's glossy and nothing pools at the bottom. Add a splash more if it looks dry.
+7. **Off the heat**, fold in the zucchini, the last tablespoon of oil, most of the parmesan, the black pepper and the torn herbs. The rest of the cheese goes on top.
+8. **Leftovers** go in the fridge [as soon as they stop steaming](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus), two hours at most. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), with a splash of water, heated until steaming.
 
-## Preparation Method
+## Why it works
 
-1. Bring a large pot of salted water to a boil. Add whole grain pasta and cook according to package instructions until al dente (typically 8–12 minutes for whole grain pasta).
-2. While pasta cooks, heat olive oil in a large skillet over medium heat.
-3. Add onions and sauté until translucent, about 3–4 minutes.
-4. Add garlic and cook for another minute until fragrant.
-5. Add bell peppers and zucchini, sauté for 3–4 minutes until vegetables begin to soften.
-6. Add tomatoes and continue cooking for 3–5 minutes until tomatoes begin to break down and release their juices.
-7. Season with salt and black pepper.
-8. Drain cooked pasta, reserving a small amount of pasta water.
-9. Add pasta to the skillet with vegetables, tossing to combine. Add a splash of pasta water if needed to create a light sauce.
-10. Remove from heat, add fresh herbs, and toss again.
-11. Serve immediately, optionally topped with grated cheese or nutritional yeast.
+**The pan finishes the pasta.** In its last minute it lets go of more starch, and [that starch ties the water and the oil into a sauce](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce).
 
-## Optional Modifications & Variations
+**Zucchini alone, first.** It's mostly water. Add it with the tomatoes and it goes grey and soft. Give it five minutes alone over high heat, and it stays zucchini.
 
-* **Enhanced Protein**: Add chickpeas, white beans, or lentils for additional protein and fiber, creating protein complementarity.
-* **Increased Vegetables**: Include additional vegetables such as eggplant, mushrooms, or spinach for more variety and nutrients.
-* **Spice Variations**: Add red pepper flakes, oregano, or other Italian herbs for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity, increase vegetable content, or use vegetable-based sauces.
-* **Additional Micronutrients**: Include leafy greens (spinach, arugula) added at the end for additional vitamins and minerals.
+**Whole grain, in numbers.** The [WHO suggests at least 25 g of fibre a day](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) for adults. One plate here is close to half of that, and the pasta brings most of it.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Vegan:** use 40 g of toasted breadcrumbs with 1 tablespoon of nutritional yeast for the parmesan. Check that the crumbs have no milk.
+- **More protein:** add a can (240 g drained) of chickpeas with the tomatoes. That's about 100 kcal and 5 g of protein more each.
+- **Eggplant for zucchini:** use 400 g in 1½ cm cubes, with 1 more tablespoon of oil and 10 to 12 minutes in the pan, until brown and soft all through.
 
-* Energy (kcal): ~400–500
-* Protein: ~12–15 g
-* Carbohydrates: ~60–70 g
-* Dietary Fiber: ~8–12 g
-* Fat: ~15–20 g
-* Key Micronutrients: Iron (~3–4 mg), Folate (~80–100 μg), Magnesium (~60–80 mg), Vitamin C (~40–50 mg), Lycopene (~3–5 mg)
+## What's in a portion
 
----
+One of 4 portions, with the parmesan, all the oil and the ¾ teaspoon of salt counted:
 
-# פסטה דגנים מלאים עם ירקות
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 510 kcal | 17 g | 75 g, fibre included | 11 g | 19 g | 640 mg (1.6 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for each ingredient. The salt that the pasta takes from its water isn't counted, so the real sodium is a bit higher. Pepper and herbs are left out.
 
-ארוחה צמחית זו משלבת פסטה דגנים מלאים עם ירקות ושומנים בריאים ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק פחמימות מורכבות, סיבים, חלבון צמחי ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-פסטה דגנים מלאים מספקת פחמימות מורכבות, סיבים תזונתיים, ויטמיני B (במיוחד תיאמין, ניאצין ופולאט), חלבון ומינרלים שונים כולל מגנזיום, זרחן וברזל. בניגוד לפסטה מזוקקת, גרסאות דגנים מלאים שומרות על הסובין והנבט, מספקות יותר סיבים ומיקרונוטריאנטים. ירקות תורמים מיקרונוטריאנטים שונים: עגבניות מספקות ליקופן וויטמין C, פלפלים תורמים ויטמין C וקרוטנואידים, קישואים מספקים אשלגן וכמויות קטנות של רכיבים תזונתיים שונים, ושום מספק אליצין ותרכובות ביואקטיביות אחרות.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה סיבים מאטים עיכול פחמימות, מאזנים תגובה גליקמית. השומנים הבריאים משמן זית משפרים ספיגת ויטמינים מסיסי שומן וקרוטנואידים מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+- [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): fibre
+- [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked pasta
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **סיבים ותגובה גליקמית**: תכולת הסיבים מפסטה דגנים מלאים וירקות מאטה עיכול פחמימות, מאזנת תגובה גליקמית ומספקת שחרור אנרגיה מתמשך.
-- **ספיגת ויטמינים מסיסי שומן**: שומנים בריאים משמן זית משפרים ספיגת קרוטנואידים (ליקופן, בטא-קרוטן) מירקות.
-- **זמינות ביולוגית של ליקופן**: תהליך הבישול ותכולת השומן משפרים ספיגת ליקופן מעגבניות.
-- **שיפור ספיגת ברזל**: ויטמין C מירקות (עגבניות, פלפלים) משפר ספיגת ברזל לא-הים מפסטה דגנים מלאים.
-- **השלמת חלבון**: בעוד שפסטה מספקת קצת חלבון, שילוב עם קטניות (אם מתווסף) יוצר פרופיל חומצות אמינו מלא יותר.
-- **סינרגיה נוגדת חמצון**: נוגדי חמצון שונים מירקות (ויטמין C, ליקופן, קרוטנואידים) עובדים יחד להפחתת לחץ חמצוני.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פסטה דגנים מלאים (ספגטי, פנה או פוזילי)
-2. 2–3 עגבניות בינוניות, חתוכות לקוביות
-3. 1 פלפל בינוני (כל צבע), חתוך לפרוסות
-4. 1 קישוא בינוני, חתוך לפרוסות או קוביות
-5. 3–4 שיני שום, קצוצות
-6. 1 בצל קטן, חתוך לקוביות
-7. 3–4 כפות שמן זית כתית מעולה
-8. בזיליקום או פטרוזיליה טריים, קצוצים
-9. מלח ופלפל שחור, לפי הטעם
-10. אופציונלי: גבינת פרמזן מגוררת או שמרים תזונתיים
-
-## אופן ההכנה
-
-1. מביאים סיר גדול של מים מומלחים לרתיחה. מוסיפים פסטה דגנים מלאים ומבשלים לפי הוראות האריזה עד אל דנטה (בדרך כלל 8–12 דקות לפסטה דגנים מלאים).
-2. בזמן שהפסטה מתבשלת, מחממים שמן זית במחבת גדולה על אש בינונית.
-3. מוסיפים בצלים ומטגנים עד שקיפות, כ־3–4 דקות.
-4. מוסיפים שום ומבשלים עוד דקה עד ריחניות.
-5. מוסיפים פלפלים וקישואים, מטגנים 3–4 דקות עד שהירקות מתחילים להתרכך.
-6. מוסיפים עגבניות וממשיכים בישול 3–5 דקות עד שהעגבניות מתחילות להתפרק ומשחררות את המיצים שלהן.
-7. מתבלים במלח ופלפל שחור.
-8. מסננים פסטה מבושלת, שומרים כמות קטנה של מי פסטה.
-9. מוסיפים פסטה למחבת עם ירקות, מערבבים לאיחוד. מוסיפים שפריץ של מי פסטה אם נדרש ליצירת רוטב קל.
-10. מסירים מהאש, מוסיפים עשבי תיבול טריים ומערבבים שוב.
-11. מגישים מיד, אופציונלית מעוטרים בגבינה מגוררת או שמרים תזונתיים.
-
-## התאמות ושינויים אופציונליים
-
-* **חלבון משופר**: הוספת חומוס, שעועית לבנה או עדשים לחלבון וסיבים נוספים, יוצרת השלמת חלבון.
-* **ירקות מוגברים**: כלילת ירקות נוספים כמו חציל, פטריות או תרד למגוון ורכיבים תזונתיים נוספים.
-* **וריאציות תבלינים**: הוספת פתיתי פלפל אדום, אורגנו או עשבי תיבול איטלקיים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית, הגדלת תכולת ירקות, או שימוש ברוטבי ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים (תרד, ארוגולה) מתווספים בסוף לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~400–500
-* חלבון: ~12–15 גרם
-* פחמימות: ~60–70 גרם
-* סיבים תזונתיים: ~8–12 גרם
-* שומן: ~15–20 גרם
-* מיקרונוטריאנטים מרכזיים: ברזל (~3–4 מ"ג), פולאט (~80–100 מיקרוגרם), מגנזיום (~60–80 מ"ג), ויטמין C (~40–50 מ"ג), ליקופן (~3–5 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

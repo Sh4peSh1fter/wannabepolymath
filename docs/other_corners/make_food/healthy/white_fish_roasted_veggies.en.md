@@ -1,132 +1,81 @@
 ---
 title: "White Fish with Roasted Vegetables"
-description: "White Fish with Roasted Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Crisp-edged sweet potato, peppers and broccoli with smoky paprika, and white fish on top."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # White Fish with Roasted Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+This is the crisp one: a hot oven, two trays, and vegetables with dark edges. The fish comes in at the end, with paprika. If you'd rather have sauce, go to [the juicy one](./baked_fish_vegetables.md).
 
-This meal combines lean white fish with roasted vegetables to create a balanced, nutrient-dense dish. The combination provides complete protein, complex carbohydrates, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 25 minutes | 55 minutes | 2 days in the fridge | Not cooked yet |
 
-White fish (such as cod, haddock, or tilapia) provides complete protein with all essential amino acids, B vitamins (especially B12 and niacin), selenium, phosphorus, and is low in fat. Roasted vegetables contribute various micronutrients: sweet potatoes provide beta-carotene and complex carbohydrates, bell peppers contribute vitamin C and carotenoids, and broccoli contributes vitamin C and sulforaphane.
+**Contains:** fish.
 
-The combination creates a balanced meal where protein slows carbohydrate digestion, moderating glycemic response. Adding healthy fats enhances absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 600 g sweet potatoes (2 to 3), peeled, in 2 cm cubes
+- 300 g red peppers (2 medium), in wide strips
+- 400 g broccoli, in florets
+- 45 g (3½ tablespoons) olive oil
+- 6 g (1 teaspoon) fine salt
+- 600 g white fish fillet (cod, haddock, tilapia or sea bass) in 4 pieces, about 2.5 cm thick, thawed in the fridge if frozen
+- 2 teaspoons smoked or sweet paprika
+- 2 garlic cloves, grated
+- ½ teaspoon black pepper
+- 1 lemon
 
-- **Complete Protein**: White fish provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Beta-Carotene Absorption**: Healthy fats (from olive oil) enhance absorption of beta-carotene from sweet potatoes, converting it to vitamin A more efficiently.
-- **Protein-Carbohydrate Balance**: Fish protein slows gastric emptying and carbohydrate digestion, moderating glycemic response from vegetables and providing sustained energy release.
-- **B Vitamin Synergy**: Fish provides B12 (only in animal foods) while vegetables contribute other B vitamins and folate.
-- **Selenium Support**: Fish provides selenium, which works as part of antioxidant enzyme systems in the body.
+2 baking trays, lined.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g white fish fillets (cod, haddock, or tilapia)
-2. 2 medium sweet potatoes, peeled and cut into wedges
-3. 1 bell pepper (any color), sliced
-4. 200 g broccoli florets
-5. 2–3 tablespoons olive oil
-6. 2 cloves garlic, minced
-7. 1 lemon, juiced
-8. Fresh herbs (dill, parsley, or thyme)
-9. Salt and black pepper, to taste
+1. **Heat the oven** to 220°C, with racks near the top and the bottom.
+2. **First tray.** Toss the sweet potatoes with 1 tablespoon of the oil and a third of the salt. Spread them out and roast 15 minutes on the upper rack.
+3. **Mix the paprika oil.** In a cup, mix 1½ tablespoons of oil with the paprika, garlic and pepper. Pat the fish dry, sprinkle it with another third of the salt, and brush all the oil on top. Put it back in the fridge until its turn. Wash your hands, the brush, the cup and the board.
+4. **Second tray.** Toss the peppers and broccoli with the last tablespoon of oil and the last of the salt. Turn the sweet potatoes, add the peppers to their tray, and move it to the lower rack. Put the broccoli on the second tray, above. Roast 10 minutes.
+5. **Fish in.** Make four gaps between the broccoli and lay the fish in them. Wash your hands again, and anything the raw fish touched. Roast 10 to 12 minutes more, and check thin fillets after 7.
+6. **Check the fish.** It should be white all through under the paprika and [separate easily with a fork. A thermometer in the thickest part reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). The vegetables should have dark edges. If they need longer, take the fish out and let them go on.
+7. **Finish** with plenty of lemon.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), heated until it steams all through.
 
-## Preparation Method
+## Why it works
 
-1. Preheat oven to 200°C (400°F).
-2. Prepare vegetables: cut sweet potatoes into wedges, slice bell pepper, and prepare broccoli florets.
-3. Toss vegetables with 1 tablespoon olive oil, minced garlic, salt, and black pepper.
-4. Spread vegetables on a baking sheet and roast for 20–25 minutes until tender and lightly browned.
-5. While vegetables roast, season fish fillets with salt, black pepper, and herbs.
-6. After vegetables have roasted for 15 minutes, add fish fillets to the baking sheet.
-7. Drizzle remaining olive oil over fish.
-8. Continue roasting for 10–12 minutes until fish is cooked through and flakes easily.
-9. Remove from oven, drizzle with lemon juice, and serve immediately.
+**Space makes it crisp.** Vegetables let out steam. Packed together they boil in it, and [with space between them they brown](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable). That's why there are two trays for four people.
 
-## Optional Modifications & Variations
+**Paprika under oil.** Paprika burns fast and turns bitter. Mixed into oil on wet fish, with only ten minutes in the oven, it stays on the right side of that.
 
-* **Enhanced Vegetables**: Add additional vegetables such as carrots, zucchini, or asparagus for more variety and nutrients.
-* **Higher Protein**: Increase fish portion or add additional protein sources.
-* **Spice Variations**: Add paprika, cumin, or other spices for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and focus on baking without additional fats.
-* **Additional Micronutrients**: Include leafy greens or other vegetables for additional vitamins and minerals.
+**Mild, and low in mercury.** Cod, haddock and tilapia are all on [the FDA's list of best choices](https://www.fda.gov/food/consumers/advice-about-eating-fish), fish that are lower in mercury. That list is made for people who are pregnant, might be soon, or are breastfeeding, and for children.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Potatoes:** use 600 g of potatoes in 2 cm cubes for the sweet potatoes, and give them 5 minutes more at the start.
+- **Yogurt sauce:** mix 200 g of plain yogurt with the juice of half the lemon and a pinch of salt. It adds about 30 kcal each, and contains milk.
+- **Cauliflower for the broccoli:** 400 g, with 5 minutes more before the fish goes in.
 
-* Energy (kcal): ~400–500
-* Protein: ~30–35 g
-* Carbohydrates: ~40–50 g
-* Dietary Fiber: ~8–10 g
-* Fat: ~12–15 g
-* Key Micronutrients: Vitamin B12 (~2–3 μg), Selenium (~40–50 μg), Vitamin A (~1000–1200 μg RAE), Vitamin C (~80–100 mg), Potassium (~800–1000 mg)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# דג לבן עם ירקות צלויים
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 410 kcal | 33 g | 43 g, fibre included | 9 g | 13 g | 780 mg (2.0 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for raw cod and raw vegetables. Black pepper is left out.
 
-ארוחה זו משלבת דג לבן רזה עם ירקות צלויים ליצירת מנה מאוזנת וצפופה תזונתית. השילוב מספק חלבון מלא, פחמימות מורכבות ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+## From my kitchen
 
-דג לבן (כמו בקלה, חדק או טילאפיה) מספק חלבון מלא עם כל חומצות האמינו החיוניות, ויטמיני B (במיוחד B12 וניאצין), סלניום, זרחן ונמוך בשומן. ירקות צלויים תורמים מיקרונוטריאנטים שונים: בטטות מספקות בטא-קרוטן ופחמימות מורכבות, פלפלים תורמים ויטמין C וקרוטנואידים, וברוקולי תורם ויטמין C וסולפוראפן.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת שבה חלבון מאט עיכול פחמימות, מאזן תגובה גליקמית. הוספת שומנים בריאים משפרת ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
+- [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): mercury, and who should count servings
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא**: דג לבן מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **ספיגת בטא-קרוטן**: שומנים בריאים (משמן זית) משפרים ספיגת בטא-קרוטן מבטטות, ממירים אותו לוויטמין A ביעילות רבה יותר.
-- **איזון חלבון-פחמימה**: חלבון דגים מאט התרוקנות קיבה ועיכול פחמימות, מאזן תגובה גליקמית מירקות ומספק שחרור אנרגיה מתמשך.
-- **סינרגיה ויטמיני B**: דגים מספקים B12 (רק במזונות בעלי חיים) בעוד שירקות תורמים ויטמיני B אחרים ופולאט.
-- **תמיכה בסלניום**: דגים מספקים סלניום, העובד כחלק ממערכות אנזימים נוגדי חמצון בגוף.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פילה דג לבן (בקלה, חדק או טילאפיה)
-2. 2 בטטות בינוניות, מקולפות וחתוכות לפלחים
-3. 1 פלפל (כל צבע), חתוך לפרוסות
-4. 200 גרם פרחי ברוקולי
-5. 2–3 כפות שמן זית
-6. 2 שיני שום, קצוצות
-7. 1 לימון, סחוט
-8. עשבי תיבול טריים (שמיר, פטרוזיליה או טימין)
-9. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים תנור מראש ל־200°C.
-2. מכינים ירקות: חותכים בטטות לפלחים, חותכים פלפל לפרוסות, ומכינים פרחי ברוקולי.
-3. מערבבים ירקות עם 1 כף שמן זית, שום קצוץ, מלח ופלפל שחור.
-4. מפזרים ירקות על תבנית אפייה ואופים 20–25 דקות עד רכות והשחמה קלה.
-5. בזמן שהירקות נאפים, מתבלים פילה דגים במלח, פלפל שחור ועשבי תיבול.
-6. לאחר שהירקות נאפו 15 דקות, מוסיפים פילה דגים לתבנית האפייה.
-7. מזלפים שמן זית נותר מעל דגים.
-8. ממשיכים אפייה 10–12 דקות עד שהדג מבושל ומתפרק בקלות.
-9. מסירים מהתנור, מזלפים מיץ לימון ומגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו גזר, קישואים או אספרגוס למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת דגים או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פפריקה, כמון או תבלינים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והתמקדות באפייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות עלים או ירקות אחרים לוויטמינים ומינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~400–500
-* חלבון: ~30–35 גרם
-* פחמימות: ~40–50 גרם
-* סיבים תזונתיים: ~8–10 גרם
-* שומן: ~12–15 גרם
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~2–3 מיקרוגרם), סלניום (~40–50 מיקרוגרם), ויטמין A (~1000–1200 מיקרוגרם RAE), ויטמין C (~80–100 מ"ג), אשלגן (~800–1000 מ"ג)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

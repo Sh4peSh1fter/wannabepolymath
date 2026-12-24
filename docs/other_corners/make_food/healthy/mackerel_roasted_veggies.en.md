@@ -1,130 +1,82 @@
 ---
 title: "Mackerel with Roasted Vegetables"
-description: "Mackerel with Roasted Vegetables — a nutrient-dense, science-based healthy recipe."
+description: "Mackerel baked over soft eggplant, peppers, zucchini and onion, with oregano and lemon."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Mackerel with Roasted Vegetables
 
-## Scientific Rationale & Nutrient Synergy
+Eggplant, peppers, zucchini and onion, roasted with a good pour of oil until they give in. Greece has a cousin of this called [briam](https://www.americastestkitchen.com/articles/3479-briam-is-for-evoo-lovers), with tomatoes and potatoes. The mackerel is a guest here, and it stays for ten minutes.
 
-This meal combines oily fish rich in omega-3 fatty acids with roasted vegetables to create a nutritionally complete dish. The combination provides complete protein, long-chain omega-3s, and various micronutrients while supporting optimal nutrient absorption.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 20 minutes | 1 hour | 2 days in the fridge | Not cooked yet |
 
-Mackerel provides complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, and various minerals. It is a sustainable fish choice and typically lower in mercury than larger predatory fish. Roasted vegetables (such as bell peppers, zucchini, eggplant) contribute fiber, vitamin C, carotenoids, and various phytonutrients. The roasting method enhances flavors and may improve bioavailability of certain carotenoids.
+**Contains:** fish.
 
-### Key Synergies & Bioavailability Mechanisms
+## What you need
 
-- **Complete Protein**: Mackerel provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Omega-3 Fatty Acids**: EPA and DHA from mackerel have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Fat-Soluble Vitamin Absorption**: The healthy fats from mackerel enhance absorption of carotenoids and fat-soluble vitamins from vegetables.
-- **Antioxidant Synergy**: Omega-3 fatty acids work synergistically with antioxidants from vegetables to reduce inflammation and oxidative stress.
-- **Vitamin D and Calcium**: Mackerel provides vitamin D, which enhances calcium absorption from any calcium-containing vegetables or accompaniments.
+- 400 g eggplant (1 medium), in 2 cm cubes
+- 300 g red peppers (2 medium), in wide strips
+- 300 g zucchini (2 small), in thick half moons
+- 200 g onions (2 small), in wedges
+- 45 g (3½ tablespoons) olive oil
+- 6 g (1 teaspoon) fine salt
+- 1 teaspoon dried oregano, or a few sprigs of thyme
+- ½ teaspoon black pepper
+- 3 garlic cloves, sliced
+- 600 g fresh mackerel fillets, skin on, thawed in the fridge if frozen
+- 1 lemon
 
-## Ingredients (Base Recipe)
+2 baking trays, lined, and a big bowl.
 
-1. 150–200 g mackerel fillets
-2. 1 medium bell pepper (any color), sliced
-3. 1 medium zucchini, sliced
-4. 1 small eggplant, cubed
-5. 1 medium onion, cut into wedges
-6. 2–3 tablespoons olive oil
-7. 2 cloves garlic, minced
-8. 1 lemon, juiced
-9. Fresh herbs (rosemary, thyme, or oregano)
-10. Salt and black pepper, to taste
+## How to make it
 
-## Preparation Method
+1. **Heat the oven** to 220°C, with racks near the top and the bottom. Leave the fish in the fridge.
+2. **Oil the vegetables.** Toss the eggplant, peppers, zucchini and onions in the big bowl with all but 1 teaspoon of the oil, 4 g of the salt (a heaped half teaspoon), the oregano and the pepper. Do it quickly, because eggplant drinks all the oil it meets first.
+3. **Roast 30 minutes** on both trays, spread out. Halfway, turn the vegetables and swap the trays. They should be soft, with brown edges.
+4. **Now the fish.** Pat the mackerel dry and rub it with the last of the oil and salt. Tuck the garlic under the vegetables, so it doesn't burn. Lay the fillets skin side up on top, half on each tray. Wash your hands, and anything the raw fish touched.
+5. **Roast 8 to 12 minutes**, by thickness. The flesh should be no longer see-through and [separate easily with a fork. A thermometer reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+6. **Finish** with the juice of the whole lemon. Mackerel can take it.
+7. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), cold or heated until it steams all through.
 
-1. Preheat oven to 200°C (400°F).
-2. Prepare vegetables: slice bell pepper and zucchini, cube eggplant, and cut onion into wedges.
-3. Toss vegetables with olive oil, garlic, salt, and black pepper in a large bowl.
-4. Spread vegetables on a baking sheet in a single layer.
-5. Roast vegetables for 15–20 minutes until tender and lightly browned.
-6. While vegetables roast, season mackerel fillets with salt, black pepper, and herbs.
-7. After vegetables have roasted for 10 minutes, add mackerel fillets to the baking sheet.
-8. Continue roasting for 10–12 minutes until fish is cooked through and flakes easily.
-9. Remove from oven, drizzle with lemon juice, and serve immediately.
+## Why it works
 
-## Optional Modifications & Variations
+**Two speeds.** The vegetables need over half an hour and the fish about ten minutes. Cook them together from the start and one of them loses.
 
-* **Enhanced Vegetables**: Add cherry tomatoes, mushrooms, or asparagus for additional variety and nutrients.
-* **Higher Protein**: Increase mackerel portion or add additional protein sources.
-* **Spice Variations**: Add paprika, cumin, or chili flakes for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and focus on roasting without additional fats.
-* **Additional Micronutrients**: Include sweet potatoes or carrots for beta-carotene and additional vitamins.
+**Straight from the fridge.** Mackerel left in the warm can build up histamine. It gives you something like an allergic attack, and [cooking doesn't destroy it](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid). So the fish waits in the cold until the vegetables are ready.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+**Spread out.** Eggplant and zucchini hold a lot of water. [Space between the pieces lets it escape](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable), and then they brown. In a pile they turn grey.
 
-Approximate nutritional values for the complete meal.
+## Make it yours
 
-* Energy (kcal): ~400–500
-* Protein: ~30–35 g
-* Carbohydrates: ~20–25 g
-* Dietary Fiber: ~6–8 g
-* Fat: ~20–25 g (including ~2–3 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~8–10 μg), Vitamin D (~400–600 IU), Selenium (~50–60 μg), Vitamin C (~60–80 mg), Omega-3 EPA+DHA (~1.5–2 g)
+- **Tomatoes:** add 250 g of cherry tomatoes halfway through step 3. More juice, fewer crisp edges.
+- **Without fish:** use 200 g of feta in thick slices, for the last 10 minutes, and halve the salt. It contains milk.
+- **Bread or bulgur:** 50 g of fine bulgur each, covered with 75 ml of boiling water for 20 minutes, adds about 170 kcal. Both contain gluten.
 
----
+## What's in a portion
 
-# מקרל עם ירקות צלויים
+One of 4 portions, without bread, with all the oil and salt counted:
 
-## רציונל מדעי וסינרגיה תזונתית
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 490 kcal | 31 g | 19 g, fibre included | 6 g | 33 g | 730 mg (1.9 g salt) |
 
-ארוחה זו משלבת דגים שמנוניים עשירים בחומצות שומן אומגה-3 עם ירקות צלויים ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, אומגה-3 ארוכות שרשרת ומיקרונוטריאנטים שונים תוך תמיכה בספיגת רכיבים תזונתיים אופטימלית.
+Added up from USDA figures for raw Atlantic mackerel and raw vegetables. Herbs and black pepper are left out.
 
-מקרל מספק חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום ומינרלים שונים. זהו בחירת דגים קיימת ונמוכה יותר בכספית בדרך כלל מדגים טורפים גדולים יותר. ירקות צלויים (כמו פלפלים, קישואים, חציל) תורמים סיבים, ויטמין C, קרוטנואידים ופיטונוטריאנטים שונים. שיטת הצלייה משפרת טעמים ועשויה לשפר זמינות ביולוגית של קרוטנואידים מסוימים.
+## From my kitchen
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+Not cooked yet. Notes will go here.
 
-- **חלבון מלא**: מקרל מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **חומצות שומן אומגה-3**: EPA ו-DHA ממקרל בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים ממקרל משפרים ספיגת קרוטנואידים וויטמינים מסיסי שומן מירקות.
-- **סינרגיה נוגדת חמצון**: חומצות שומן אומגה-3 עובדות בסינרגיה עם נוגדי חמצון מירקות להפחתת דלקת ולחץ חמצוני.
-- **ויטמין D וסידן**: מקרל מספק ויטמין D, המשפר ספיגת סידן מכל ירקות או תוספות המכילות סידן.
+## Sources
 
-## מצרכים (מתכון בסיס)
+- [America's Test Kitchen: Briam](https://www.americastestkitchen.com/articles/3479-briam-is-for-evoo-lovers): the Greek vegetable dish this leans on
+- [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-1. 150–200 גרם פילה מקרל
-2. 1 פלפל בינוני (כל צבע), חתוך לפרוסות
-3. 1 קישוא בינוני, חתוך לפרוסות
-4. 1 חציל קטן, חתוך לקוביות
-5. 1 בצל בינוני, חתוך לפלחים
-6. 2–3 כפות שמן זית
-7. 2 שיני שום, קצוצות
-8. 1 לימון, סחוט
-9. עשבי תיבול טריים (רוזמרין, טימין או אורגנו)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים תנור מראש ל־200°C.
-2. מכינים ירקות: חותכים פלפל וקישוא לפרוסות, חותכים חציל לקוביות, וחותכים בצל לפלחים.
-3. מערבבים ירקות עם שמן זית, שום, מלח ופלפל שחור בקערה גדולה.
-4. מפזרים ירקות על תבנית אפייה בשכבה אחת.
-5. אופים ירקות 15–20 דקות עד רכות והשחמה קלה.
-6. בזמן שהירקות נאפים, מתבלים פילה מקרל במלח, פלפל שחור ועשבי תיבול.
-7. לאחר שהירקות נאפו 10 דקות, מוסיפים פילה מקרל לתבנית האפייה.
-8. ממשיכים אפייה 10–12 דקות עד שהדג מבושל ומתפרק בקלות.
-9. מסירים מהתנור, מזלפים מיץ לימון ומגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת עגבניות שרי, פטריות או אספרגוס למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת מקרל או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פפריקה, כמון או פתיתי צ'ילי למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והתמקדות בצלייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת בטטות או גזר לבטא-קרוטן וויטמינים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~400–500
-* חלבון: ~30–35 גרם
-* פחמימות: ~20–25 גרם
-* סיבים תזונתיים: ~6–8 גרם
-* שומן: ~20–25 גרם (כולל ~2–3 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~8–10 מיקרוגרם), ויטמין D (~400–600 IU), סלניום (~50–60 מיקרוגרם), ויטמין C (~60–80 מ"ג), אומגה-3 EPA+DHA (~1.5–2 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

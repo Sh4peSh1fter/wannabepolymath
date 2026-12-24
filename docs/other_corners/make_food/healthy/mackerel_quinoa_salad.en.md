@@ -1,130 +1,82 @@
 ---
 title: "Mackerel Salad with Quinoa"
-description: "Mackerel Salad with Quinoa — a nutrient-dense, science-based healthy recipe."
+description: "A cold salad of flaked mackerel, quinoa, cucumber and tomato in a lemon dressing."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Mackerel Salad with Quinoa
 
-## Scientific Rationale & Nutrient Synergy
+Mackerel is a loud fish, and a cold salad with a lot of lemon is the polite way to invite it. Cook it fresh, or open a tin and skip the oven.
 
-This meal combines oily fish rich in omega-3 fatty acids with complete plant protein and vegetables to create a nutritionally complete dish. The combination provides complete protein from both sources, long-chain omega-3s, and various micronutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | 50 minutes | 1 to 2 days in the fridge | Not cooked yet |
 
-Mackerel provides complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, and various minerals. Quinoa provides complete plant protein, complex carbohydrates, fiber, magnesium, and various B vitamins. Vegetables provide vitamin C, fiber, and various antioxidants.
+**Contains:** fish.
 
-The combination creates a balanced meal with excellent protein quality and omega-3 content. The healthy fats from mackerel enhance absorption of fat-soluble vitamins from vegetables.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 200 g (a little over 1 cup) quinoa
+- 440 ml (a little under 2 cups) water
+- 4.5 g (¾ teaspoon) fine salt
+- 500 g fresh mackerel fillets, skin on, thawed in the fridge if frozen
+- 40 g (3 tablespoons) olive oil
+- 40 g red onion (half a small one), sliced thin
+- 45 ml (3 tablespoons) lemon juice, from 1 to 2 lemons
+- ½ teaspoon black pepper
+- 200 g cucumbers (2 small), diced
+- 300 g tomatoes (3 small), diced
+- 150 g red pepper (1 medium), diced
+- 20 g parsley or dill (a small bunch), chopped
 
-- **Complete Protein from Multiple Sources**: Both mackerel and quinoa provide complete proteins, ensuring optimal amino acid availability.
-- **Omega-3 Fatty Acids**: EPA and DHA from mackerel have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Fat-Soluble Vitamin Absorption**: The healthy fats from mackerel enhance absorption of carotenoids and fat-soluble vitamins from vegetables.
-- **Antioxidant Synergy**: Omega-3 fatty acids work synergistically with antioxidants from vegetables to reduce inflammation and oxidative stress.
-- **Fiber and Gut Health**: Quinoa and vegetables provide fiber that supports digestive health.
+A 2-litre pot with a lid, a fine sieve, 2 trays and a big bowl.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g cooked mackerel, flaked
-2. 100–150 g (½–¾ cup) uncooked quinoa
-3. 1 medium cucumber, diced
-4. 2 medium tomatoes, diced
-5. 1 bell pepper (any color), diced
-6. ¼ red onion, thinly sliced
-7. 3–4 tablespoons extra virgin olive oil
-8. 2–3 tablespoons lemon juice
-9. Fresh herbs (parsley, dill, or cilantro)
-10. Salt and black pepper, to taste
+1. **Heat the oven** to 200°C, and leave the fish in the fridge until it's hot. This matters more with mackerel than with most fish, see below.
+2. **Cook the quinoa.** Rinse it in the sieve for a minute. Bring it to a boil with the water and a third of the salt. Turn the heat to low, cover, and cook 15 minutes. Rest it 5 minutes, fluff it, and spread it on a tray to cool.
+3. **Bake the mackerel.** Pat the fillets dry, rub them with 1 teaspoon of the oil and another third of the salt, and lay them skin side down on a lined tray. Wash your hands and the board. Bake 8 to 12 minutes, until the flesh is no longer see-through and [separates easily with a fork. A thermometer reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+4. **Start the dressing.** Meanwhile, put the onion, lemon juice and the rest of the salt in the big bowl. Leave 10 minutes, then whisk in the rest of the oil and the pepper.
+5. **Flake the fish.** Let it cool 10 minutes. Lift the flesh off the skin in big flakes, and feel for bones with your fingers.
+6. **Mix.** Once the quinoa is cool to the touch, add it with the cucumbers, tomatoes, red pepper and herbs, and turn it all over. Fold in the mackerel last, so it stays in pieces.
+7. **Eat it, or chill it** within two hours. [Finish it within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), and sooner is nicer.
 
-## Preparation Method
+## Why it works
 
-1. Rinse quinoa thoroughly and cook according to package instructions until fluffy. Allow to cool.
-2. In a large bowl, combine cooled quinoa with flaked mackerel.
-3. Add vegetables: cucumber, tomatoes, bell pepper, and red onion.
-4. In a small bowl, whisk together olive oil, lemon juice, salt, and black pepper to create the dressing.
-5. Pour dressing over the salad and toss gently to combine.
-6. Add fresh herbs and mix again.
-7. Let the salad sit for 10–15 minutes before serving to allow flavors to meld, or serve immediately.
+**Cold fish, always.** When mackerel, tuna and their relatives get warm, bacteria in them make histamine, and enough of it gives you something like an allergic attack. [Cooking doesn't destroy it, and the fish may not smell bad](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid). So buy it cold, carry it home cold, and take it out of the fridge last.
 
-## Optional Modifications & Variations
+**Lemon against oil.** Mackerel is one of the fattier fish. That's why it's so soft, and why it needs something sharp beside it.
 
-* **Enhanced Vegetables**: Add additional vegetables such as radishes, carrots, or leafy greens for more variety and nutrients.
-* **Higher Protein**: Increase mackerel quantity or add additional protein sources.
-* **Spice Variations**: Add sumac, za'atar, or other herbs for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and increase vegetable content.
-* **Additional Micronutrients**: Include avocado for healthy fats and potassium, or add seeds for additional minerals.
+**Which mackerel?** Atlantic mackerel is on [the FDA's list of best choices for low mercury. King mackerel is on the list to avoid](https://www.fda.gov/food/consumers/advice-about-eating-fish), for people who are pregnant or breastfeeding and for children. They're different fish with one name.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **From a tin:** use 3 tins of mackerel in oil or water (about 300 g drained) and skip the oven. Check the label for mustard and soy. It's cooked already, and saltier, so leave the salt out of the dressing until you've tasted it.
+- **Smoked mackerel:** use 250 g, flaked, skip the oven, and leave the salt out of the dressing. It isn't for anyone who is pregnant, older or has a weak immune system: [chilled smoked fish can carry listeria](https://www.foodsafety.gov/risk/pregnant), and nothing here cooks it. Use a tin.
+- **Bulgur for quinoa:** use 200 g of fine or medium bulgur. Add the salt meant for the quinoa, pour over 300 ml of boiling water, cover, and leave 20 minutes. It contains gluten.
 
-* Energy (kcal): ~450–550
-* Protein: ~30–35 g
-* Carbohydrates: ~35–40 g
-* Dietary Fiber: ~5–7 g
-* Fat: ~20–25 g (including ~2–3 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~8–10 μg), Vitamin D (~400–600 IU), Selenium (~50–60 μg), Vitamin C (~40–50 mg), Omega-3 EPA+DHA (~1.5–2 g)
+## What's in a portion
 
----
+One of 4 portions, with all the oil and salt counted:
 
-# סלט מקרל עם קינואה
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 570 kcal | 32 g | 41 g, fibre included | 6 g | 31 g | 560 mg (1.4 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for raw Atlantic mackerel and dry quinoa. Black pepper is left out.
 
-ארוחה זו משלבת דגים שמנוניים עשירים בחומצות שומן אומגה-3 עם חלבון צמחי מלא וירקות ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא משני המקורות, אומגה-3 ארוכות שרשרת ומיקרונוטריאנטים שונים.
+## From my kitchen
 
-מקרל מספק חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום ומינרלים שונים. קינואה מספקת חלבון צמחי מלא, פחמימות מורכבות, סיבים, מגנזיום וויטמיני B שונים. ירקות מספקים ויטמין C, סיבים ונוגדי חמצון שונים.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם איכות חלבון מעולה ותכולת אומגה-3. השומנים הבריאים ממקרל משפרים ספיגת ויטמינים מסיסי שומן מירקות.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
+- [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): which mackerel is which
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא ממקורות מרובים**: גם מקרל וגם קינואה מספקים חלבונים מלאים, מוודאים זמינות אופטימלית של חומצות אמינו.
-- **חומצות שומן אומגה-3**: EPA ו-DHA ממקרל בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים ממקרל משפרים ספיגת קרוטנואידים וויטמינים מסיסי שומן מירקות.
-- **סינרגיה נוגדת חמצון**: חומצות שומן אומגה-3 עובדות בסינרגיה עם נוגדי חמצון מירקות להפחתת דלקת ולחץ חמצוני.
-- **סיבים ובריאות מעי**: קינואה וירקות מספקים סיבים התומכים בבריאות מערכת עיכול.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם מקרל מבושל, מפורר
-2. 100–150 גרם (½–¾ כוס) קינואה לא מבושלת
-3. 1 מלפפון בינוני, חתוך לקוביות
-4. 2 עגבניות בינוניות, חתוכות לקוביות
-5. 1 פלפל (כל צבע), חתוך לקוביות
-6. ¼ בצל אדום, חתוך דק
-7. 3–4 כפות שמן זית כתית מעולה
-8. 2–3 כפות מיץ לימון
-9. עשבי תיבול טריים (פטרוזיליה, שמיר או כוסברה)
-10. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. שוטפים קינואה היטב ומבשלים לפי הוראות האריזה עד פריכה. נותנים להתקרר.
-2. בקערה גדולה, מערבבים קינואה קרה עם מקרל מפורר.
-3. מוסיפים ירקות: מלפפון, עגבניות, פלפל ובצל אדום.
-4. בקערה קטנה, מערבבים יחד שמן זית, מיץ לימון, מלח ופלפל שחור ליצירת הרוטב.
-5. יוצקים רוטב על הסלט ומערבבים בעדינות לאיחוד.
-6. מוסיפים עשבי תיבול טריים ומערבבים שוב.
-7. נותנים לסלט לשבת 10–15 דקות לפני ההגשה כדי לאפשר לטעמים להתמזג, או מגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת ירקות נוספים כמו צנוניות, גזר או ירקות עלים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת כמות מקרל או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת סומאק, זעתר או עשבי תיבול אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והגדלת תכולת ירקות.
-* **מיקרונוטריאנטים נוספים**: כלילת אבוקדו לשומנים בריאים ואשלגן, או הוספת זרעים למינרלים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~450–550
-* חלבון: ~30–35 גרם
-* פחמימות: ~35–40 גרם
-* סיבים תזונתיים: ~5–7 גרם
-* שומן: ~20–25 גרם (כולל ~2–3 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~8–10 מיקרוגרם), ויטמין D (~400–600 IU), סלניום (~50–60 מיקרוגרם), ויטמין C (~40–50 מ"ג), אומגה-3 EPA+DHA (~1.5–2 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.

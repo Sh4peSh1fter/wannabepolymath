@@ -1,124 +1,80 @@
 ---
 title: "Baked Salmon with Asparagus"
-description: "Baked Salmon with Asparagus — a nutrient-dense, science-based healthy recipe."
+description: "Salmon and asparagus on one tray, with garlic and lemon, in 35 minutes."
 tags:
   - topic:cooking
   - type:recipe
-  - status:published
+  - status:seedling
 ---
 
 # Baked Salmon with Asparagus
 
-## Scientific Rationale & Nutrient Synergy
+Two things that are easy to overcook, on the same tray, on purpose. They happen to need about the same time, so watching one means watching both.
 
-This meal combines oily fish rich in omega-3 fatty acids with a nutrient-dense vegetable to create a nutritionally complete dish. The combination provides complete protein, long-chain omega-3s, and various micronutrients.
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 15 minutes | 35 minutes | 2 days in the fridge | Not cooked yet |
 
-Salmon provides complete protein, long-chain omega-3 fatty acids (EPA and DHA), vitamin D, vitamin B12, selenium, and various minerals. Asparagus contributes folate, vitamin K, vitamin C, fiber, and various antioxidants. It also contains inulin, a prebiotic fiber that supports gut health.
+**Contains:** fish.
 
-The combination creates a balanced meal with excellent protein quality and omega-3 content. The healthy fats from salmon enhance absorption of fat-soluble vitamins.
+## What you need
 
-### Key Synergies & Bioavailability Mechanisms
+- 600 g salmon fillet in 4 pieces, skin on, about 2.5 cm thick, thawed in the fridge if frozen
+- 4.5 g (¾ teaspoon) fine salt
+- 800 g asparagus (2 to 3 bunches)
+- 27 g (2 tablespoons) olive oil
+- 2 garlic cloves, grated
+- ½ teaspoon black pepper
+- 1 lemon
+- A handful of dill or parsley, chopped
 
-- **Complete Protein**: Salmon provides all essential amino acids in optimal ratios for protein synthesis and metabolic functions.
-- **Omega-3 Fatty Acids**: EPA and DHA from salmon have well-established benefits for cardiovascular health, brain function, and anti-inflammatory processes.
-- **Fat-Soluble Vitamin Absorption**: The healthy fats from salmon enhance absorption of fat-soluble vitamins (A, D, E, K) from asparagus and other ingredients.
-- **Folate and B12 Synergy**: Salmon provides B12 while asparagus provides folate, creating a comprehensive B-complex profile important for DNA synthesis and neurological function.
-- **Prebiotic Support**: Asparagus provides inulin, a prebiotic fiber that supports beneficial gut bacteria.
+2 baking trays, lined.
 
-## Ingredients (Base Recipe)
+## How to make it
 
-1. 150–200 g salmon fillet
-2. 200–250 g asparagus spears, trimmed
-3. 2–3 tablespoons olive oil
-4. 2 cloves garlic, minced
-5. 1 lemon, juiced
-6. Fresh herbs (dill, parsley, or thyme)
-7. Salt and black pepper, to taste
+1. **Heat the oven** to 200°C, with racks near the top and the bottom. Pat the salmon dry and sprinkle it with half the salt. Leave it on the counter while the oven warms. Wash your hands and the board.
+2. **Trim the asparagus.** Bend one spear near the bottom. It snaps where the woody part ends. Cut the rest at about the same place.
+3. **Dress it.** Toss the asparagus on the trays with 1 tablespoon of oil, half the garlic, the rest of the salt and the pepper. Spread it in one layer and leave room for the fish in the middle.
+4. **Add the salmon**, skin side down, two pieces on each tray. Mix the last tablespoon of oil with the rest of the garlic and the grated peel of half the lemon, and spoon it on top. Wash your hands again, and anything the raw fish touched.
+5. **Roast 12 to 15 minutes.** Swap the trays halfway. Thin spears are done in 10, so pull them out if they start to wrinkle.
+6. **Check the salmon.** Push a fork into the thickest part. It should [separate easily and not look see-through in the middle. A thermometer reads 63°C](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+7. **Finish** with the juice of half the lemon and the herbs.
+8. **Leftovers** go in the fridge within two hours. [Eat within 48 hours](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), cold on a salad or heated until it steams all through.
 
-## Preparation Method
+## Why it works
 
-1. Preheat oven to 200°C (400°F).
-2. Prepare asparagus: trim tough ends and toss with 1 tablespoon olive oil, minced garlic, salt, and black pepper.
-3. Arrange asparagus on a baking sheet in a single layer.
-4. Season salmon fillet with salt, black pepper, and herbs. Place on the same baking sheet.
-5. Drizzle remaining olive oil over salmon.
-6. Bake for 12–15 minutes until salmon is cooked through and flakes easily, and asparagus is tender but still crisp.
-7. Remove from oven, drizzle with lemon juice, and serve immediately.
+**The white stuff.** Those pale beads on cooked salmon are [a protein called albumin](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff). It's harmless. America's Test Kitchen gets less of it by giving the fish [15 minutes in salty water](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff) first. The dry salt here is the lazy version, and may help a little.
 
-## Optional Modifications & Variations
+**A fatty fish, in the good sense.** Salmon is one of the main foods with [the omega-3 fats called EPA and DHA](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/). The body makes very little of them itself, so food is the practical way to get them. The American Heart Association suggests [one to two seafood servings a week](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/), above all in place of less healthy food. People who eat that way tend to have healthier hearts, though it isn't clear how much of that is the omega-3.
 
-* **Enhanced Vegetables**: Add cherry tomatoes, bell peppers, or other vegetables for more variety and nutrients.
-* **Higher Protein**: Increase salmon portion or add additional protein sources.
-* **Spice Variations**: Add paprika, cumin, or other spices for additional flavor complexity.
-* **Lower Calorie**: Reduce olive oil quantity and focus on baking without additional fats.
-* **Additional Micronutrients**: Include other vegetables or serve with whole grains for additional nutrients.
+**And vitamin D.** Few foods have much. A small cooked portion of sockeye salmon, about 85 g, [has more than half a day's worth](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/). That's a wild fish, and the table has no figure for farmed.
 
-## Nutritional Values (Estimated — Base Recipe Only)
+## Make it yours
 
-Approximate nutritional values for the complete meal.
+- **Green beans or broccoli:** use 600 g for the asparagus, and give them 8 minutes in the oven before the fish goes in.
+- **With potatoes:** roast 600 g of small potatoes, halved, with 1 tablespoon of oil on one of the trays for 35 to 40 minutes, then take them out before the fish goes in. Give them 5 minutes in the oven at the end. It adds about 145 kcal each, and 40 minutes.
+- **Mustard top:** mix 1 tablespoon of Dijon mustard into the garlic oil. Then it contains mustard.
 
-* Energy (kcal): ~350–450
-* Protein: ~30–35 g
-* Carbohydrates: ~8–12 g
-* Dietary Fiber: ~4–6 g
-* Fat: ~20–25 g (including ~2–3 g omega-3 fatty acids)
-* Key Micronutrients: Vitamin B12 (~4–6 μg), Vitamin D (~400–600 IU), Selenium (~40–50 μg), Folate (~100–150 μg), Vitamin K (~50–70 μg), Omega-3 EPA+DHA (~1.5–2 g)
+## What's in a portion
 
----
+One of 4 portions, without potatoes, with all the oil and salt counted:
 
-# סלמון אפוי עם אספרגוס
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 420 kcal | 35 g | 9 g, fibre included | 4 g | 27 g | 530 mg (1.4 g salt) |
 
-## רציונל מדעי וסינרגיה תזונתית
+Added up from USDA figures for raw farmed Atlantic salmon and raw asparagus. Black pepper, herbs and lemon peel are left out. Wild salmon is leaner.
 
-ארוחה זו משלבת דגים שמנוניים עשירים בחומצות שומן אומגה-3 עם ירק צפוף תזונתית ליצירת מנה תזונתית מלאה. השילוב מספק חלבון מלא, אומגה-3 ארוכות שרשרת ומיקרונוטריאנטים שונים.
+## From my kitchen
 
-סלמון מספק חלבון מלא, חומצות שומן אומגה-3 ארוכות שרשרת (EPA ו-DHA), ויטמין D, ויטמין B12, סלניום ומינרלים שונים. אספרגוס תורם פולאט, ויטמין K, ויטמין C, סיבים ונוגדי חמצון שונים. הוא גם מכיל אינולין, סיב פריביוטי התומך בבריאות מעי.
+Not cooked yet. Notes will go here.
 
-השילוב יוצר ארוחה מאוזנת עם איכות חלבון מעולה ותכולת אומגה-3. השומנים הבריאים מסלמון משפרים ספיגת ויטמינים מסיסי שומן.
+## Sources
 
-### סינרגיות ומנגנוני ספיגה מרכזיים
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
+- [America's Test Kitchen: That white stuff on salmon](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): albumin and salt
+- [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): where they are, and what is and isn't known
+- [NIH: Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/): salmon among the foods that have it
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-- **חלבון מלא**: סלמון מספק כל חומצות אמינו חיוניות ביחסים אופטימליים לסינתזת חלבון ותפקודים מטבוליים.
-- **חומצות שומן אומגה-3**: EPA ו-DHA מסלמון בעלי יתרונות מבוססים היטב לבריאות לב וכלי דם, תפקוד מוח ותהליכים אנטי-דלקתיים.
-- **ספיגת ויטמינים מסיסי שומן**: השומנים הבריאים מסלמון משפרים ספיגת ויטמינים מסיסי שומן (A, D, E, K) מאספרגוס ומרכיבים אחרים.
-- **סינרגיה פולאט ו-B12**: סלמון מספק B12 בעוד שאספרגוס מספק פולאט, יוצרים פרופיל B-קומפלקס מקיף חשוב לסינתזת DNA ותפקוד נוירולוגי.
-- **תמיכה פריביוטית**: אספרגוס מספק אינולין, סיב פריביוטי התומך בחיידקים מועילים במעי.
-
-## מצרכים (מתכון בסיס)
-
-1. 150–200 גרם פילה סלמון
-2. 200–250 גרם גבעולי אספרגוס, מגולחים
-3. 2–3 כפות שמן זית
-4. 2 שיני שום, קצוצות
-5. 1 לימון, סחוט
-6. עשבי תיבול טריים (שמיר, פטרוזיליה או טימין)
-7. מלח ופלפל שחור, לפי הטעם
-
-## אופן ההכנה
-
-1. מחממים תנור מראש ל־200°C.
-2. מכינים אספרגוס: מגלחים קצוות קשים ומערבבים עם 1 כף שמן זית, שום קצוץ, מלח ופלפל שחור.
-3. מסדרים אספרגוס על תבנית אפייה בשכבה אחת.
-4. מתבלים פילה סלמון במלח, פלפל שחור ועשבי תיבול. מניחים על אותה תבנית אפייה.
-5. מזלפים שמן זית נותר מעל סלמון.
-6. אופים 12–15 דקות עד שהסלמון מבושל ומתפרק בקלות, והאספרגוס רך אך עדיין פריך.
-7. מסירים מהתנור, מזלפים מיץ לימון ומגישים מיד.
-
-## התאמות ושינויים אופציונליים
-
-* **ירקות משופרים**: הוספת עגבניות שרי, פלפלים או ירקות אחרים למגוון ורכיבים תזונתיים נוספים.
-* **חלבון גבוה יותר**: הגדלת מנת סלמון או הוספת מקורות חלבון נוספים.
-* **וריאציות תבלינים**: הוספת פפריקה, כמון או תבלינים אחרים למורכבות טעם נוספת.
-* **קלוריות נמוכות יותר**: הפחתת כמות שמן זית והתמקדות באפייה ללא שומנים נוספים.
-* **מיקרונוטריאנטים נוספים**: כלילת ירקות אחרים או הגשה עם דגנים מלאים לרכיבים תזונתיים נוספים.
-
-## ערכים תזונתיים משוערים (למתכון הבסיס בלבד)
-
-הערכה ריאלית לארוחה המלאה.
-
-* אנרגיה (קק"ל): ~350–450
-* חלבון: ~30–35 גרם
-* פחמימות: ~8–12 גרם
-* סיבים תזונתיים: ~4–6 גרם
-* שומן: ~20–25 גרם (כולל ~2–3 גרם חומצות שומן אומגה-3)
-* מיקרונוטריאנטים מרכזיים: ויטמין B12 (~4–6 מיקרוגרם), ויטמין D (~400–600 IU), סלניום (~40–50 מיקרוגרם), פולאט (~100–150 מיקרוגרם), ויטמין K (~50–70 מיקרוגרם), אומגה-3 EPA+DHA (~1.5–2 גרם)
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
