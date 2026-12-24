@@ -10,7 +10,7 @@ hide:
 # Bazaar
 
 <figure markdown="span">
-  ![Bazaar Banner](../assets/sketches/bazaar.svg#only-light){: .center }![Bazaar Banner](../assets/sketches/bazaar_dark.svg#only-dark){: .center }
+  ![Bazaar Banner](../assets/sketches/bazaar_framed.svg#only-light){: .center }![Bazaar Banner](../assets/sketches/bazaar_framed_dark.svg#only-dark){: .center }
   <figcaption>Needs, comparisons and recommendations of items</figcaption>
 </figure>
 

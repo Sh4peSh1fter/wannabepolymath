@@ -10,7 +10,7 @@ hide:
 # Incubator
 
 <figure markdown="span">
-  ![Incubator Banner](../assets/sketches/incubator.svg#only-light){: .center }![Incubator Banner](../assets/sketches/incubator_dark.svg#only-dark){: .center }
+  ![Incubator Banner](../assets/sketches/incubator_framed.svg#only-light){: .center }![Incubator Banner](../assets/sketches/incubator_framed_dark.svg#only-dark){: .center }
   <figcaption>Workshop for bringing ideas to life</figcaption>
 </figure>
 

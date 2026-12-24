@@ -10,7 +10,7 @@ hide:
 # Hall of Fame
 
 <figure markdown="span">
-  ![Hall of Fame Banner](../assets/sketches/hall_of_fame.svg#only-light){: .center }![Hall of Fame Banner](../assets/sketches/hall_of_fame_dark.svg#only-dark){: .center }
+  ![Hall of Fame Banner](../assets/sketches/hall_of_fame_framed.svg#only-light){: .center }![Hall of Fame Banner](../assets/sketches/hall_of_fame_framed_dark.svg#only-dark){: .center }
   <figcaption>Dedicated space to honor the people, organizations, and ideas that inspire and motivate me</figcaption>
 </figure>
 
