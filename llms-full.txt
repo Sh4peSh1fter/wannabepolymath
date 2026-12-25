@@ -38,6 +38,7 @@ The goal is simple - I want to be a polymath, I want to document things I learn 
 <div id="wander-pages" hidden markdown>
 
 - [Shoe Bench](./incubator/furniture/shoe_bench.en.md)
+- [LED Hourglass](./incubator/tech/led_hourglass.en.md)
 - [Astronomy](./observatory/natural_sciences/astronomy/index.en.md)
 - [Rambam](./hall_of_fame/polymaths/rambam.en.md)
 - [Sourdough](./incubator/other/sourdough_starter.en.md)
@@ -19690,9 +19691,14 @@ The `projects` are grouped into different `themes`.
 
     Exploring electronics, home automation, and other tech-based DIY projects.
 
-    - [Anti-pigeon](./tech/anti-pigeon.en.md)
-    - [Flying Dog](./tech/flying_dog.en.md)
+    - [LED Hourglass](./tech/led_hourglass.en.md)
+    - [CS:GO Prop](./tech/csgo_prop.en.md)
     - [Smart Home Automation](./tech/smart-home-automation.en.md)
+    - [Anti-pigeon](./tech/anti-pigeon.en.md)
+    - [Smart Robotic Arm](./tech/smart_robotic_arm.en.md)
+    - [Ultrasonic Radar](./tech/ultrasonic_radar.en.md)
+    - [Wi-Fi People Detection](./tech/wifi_people_detection.en.md)
+    - [All 26 projects](./tech/index.en.md)
 
 -   [**Furniture**](./furniture/index.en.md)
 
@@ -19762,12 +19768,6 @@ This section contains all furniture projects currently in the incubator.
     ---
 
     A practical guide to building a bench for shoe storage.
-
--   [**Smart Robotic Arm**](./smart_robotic_arm.en.md)
-
-    ---
-
-    Developing a smart robotic arm for home automation tasks.
 
 -   [**Wall Storage**](./wall_storage.en.md)
 
@@ -20092,26 +20092,6 @@ get your hands on some wooden plates and follow these steps:
 3.  Let it dry thoroughly – At least 24 hours in a well-ventilated space.
 4.  Install hardware – Hinges, knobs, handles, etc. if needed.
 5.  Inspect and clean – Make sure all joints are secure and surfaces clean before use.
-
-## Smart Robotic Arm
-<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/smart_robotic_arm/ -->
-
-# smart robotic arm
-
-## Models
-
-LeRobot
-
-SO-ARM100
-
-# Sources
-
-1. 3D-Printable Open-Source Robotic Arm with AI
-    - <https://youtu.be/n32OmyoQkfs?si=BgElCKoQUW8OuibF>
-2. How I Made A Deep Learning Robot
-    - <https://youtu.be/ZIXHwzermOw?si=4ReLBNj_cMjoUdAq>
-3. Running AI robotics experiments at home with LeRobot and SO-ARM100
-    - <https://youtu.be/DeBLc2D6bvg?si=sHwzxNN6azHrpN8k>
 
 ## Wall Storage
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/wall_storage/ -->
@@ -20556,53 +20536,291 @@ triceps surae, extrinsic foor muscles, intrinsic foor muscles
 ## Overview
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ -->
 
-# Tech Projects
+# Tech projects
 
-This section contains all tech-related projects currently in the incubator.
+Electronics and smart things I want to build, with wires, sensors and motors. Some are a weekend, some are a year. Level 1 is a good place to start and level 3 will take patience.
 
-<div class="grid cards" markdown>
+Each page keeps the idea as it was first written, then adds what I need to know to build it: how it works, the parts, the steps, and what could go wrong. Names with a link have a page. The others are coming.
 
--   [**Anti-pigeon**](./anti-pigeon.en.md)
+The people, guides, videos and tools behind all of them are in [Sources and tools](./sources.en.md).
 
-    ---
+## Desk and wall
 
-    A humane, tech-based solution to deter pigeons from nesting in unwanted areas.
+| Project | As first written | Level | State |
+| --- | --- | --- | --- |
+| [LED hourglass](./led_hourglass.en.md) | led hourglass (adjustable pomedoro) | 1 | Idea |
+| [CS:GO prop](./csgo_prop.en.md) | csgo prop bomb | 1 | Idea |
+| Billy Bass | Billy Bass Mouth (connected to AI and smarthome) | 2 | Idea |
+| E-ink cards | ink cards with dock station | 3 | Idea |
+| Holographic LED fan | Holographic LED Fan that draws whatever you tell it to | 3 | Idea |
+| Starry projector | starry projector | Not set | Idea |
 
--   [**Flying Dog**](./flying_dog.en.md)
+## Home and kitchen
 
-    ---
+| Project | As first written | Level | State |
+| --- | --- | --- | --- |
+| [Smart home](./smart-home-automation.en.md) | smart home | 1 | Started |
+| Soil moisture meter | Soil moisture meter for plants | 2 | Idea |
+| Solar battery charger | battery charger with solar panel | 2 | Idea |
+| Smart mirror | smart mirror (weather, hand recognition, AI) | 3 | Idea |
+| [Anti-pigeon turret](./anti-pigeon.en.md) | Anti-Pigeon Turret (detect pigeons and fire water at them) | 3 | Idea |
+| Smart fridge | smart fridge | 3 | Idea |
 
-    An experimental project to create a small, autonomous flying device.
+## Robots
 
--   [**Smart Home Automation**](./smart-home-automation.en.md)
+| Project | As first written | Level | State |
+| --- | --- | --- | --- |
+| Bluetooth car | bluetooth controlled car | 2 | Idea |
+| [Robotic arm](./smart_robotic_arm.en.md) | robotic arm (lerobot so101) | 3 | Started |
+| Drone | drone | 3 | Idea |
+| Robotic snake | robotic snake | 3 | Idea |
+| Robotic spider | robotic spider | 3 | Idea |
+| Kitchen robot | kitchen robot (rick and morty butter robot) | Not set | Idea |
 
-    ---
+## Wearables
 
-    A comprehensive guide to setting up a smart home automation system.
+| Project | As first written | Level | State |
+| --- | --- | --- | --- |
+| Smart glasses | smart glasses (recognize environment, AI) | 3 | Idea |
+| Vision glasses | vision glasses connecting to all the other robots with camera and seeing through them | 3 | Idea |
+| Posture wearable | smart posture wearable (like upright go) | Not set | Idea |
 
-</div>
+## Sensing and radio
+
+| Project | As first written | Level | State |
+| --- | --- | --- | --- |
+| [Ultrasonic radar](./ultrasonic_radar.en.md) | Ultrasonic Radar | 1 | Idea |
+| Face scanner | face scanner device that gets all the data available in the internet about the person. *Changed: only at home, and only with people who agreed* | 3 | Idea |
+| [Wi-Fi people detection](./wifi_people_detection.en.md) | detect people through walls using wifi | Not set | Idea |
+| Flipper Zero | flipper zero | Not set | Idea |
+| Device and camera detector | מזהה/גלאי מכשירים אלקטרוניים ומצלמות | Not set | Idea |
 
 ## Anti-pigeon
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/anti-pigeon/ -->
 
+# Anti-pigeon turret
 
+> Anti-Pigeon Turret (detect pigeons and fire water at them)
 
-## Flying Dog
-<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/flying_dog/ -->
+From the project sheet · **Level** 3 of 3 · **State** an idea
 
-# Flying Dog
+Only the idea for now. The full page is on its way.
+
+## CS:GO Prop
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/ -->
+
+# CS:GO prop
+
+> csgo prop bomb
+
+From the project sheet · **Level** 1 of 3 · **State** an idea, nobody has built it here yet
+
+A game prop from Counter-Strike: a box with a keypad, a small screen and a speaker. Type the code and the round starts beeping. Type it again in time and you win. There's nothing in it but a toy's worth of electronics, and it's a good way to learn how to put many small parts into one project.
+
+!!! warning "A game prop, for home"
+    Make it look like a toy on purpose, and never take it outside. More on that [below](#careful-with).
+
+## How it works
+
+The Arduino is always in one of four moods, and it only moves between them when something happens. Programmers call this a **state machine**, and it's the one idea that keeps a project like this from turning into spaghetti.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Waiting
+    Waiting --> Counting: code typed
+    Counting --> Won: code typed again in time
+    Counting --> Lost: time runs out
+    Won --> Waiting: switch off and on
+    Lost --> Waiting: switch off and on
+```
+
+In the game, the round gives you [40 seconds, and stopping the timer takes 10, or 5 with a kit](https://counterstrike.fandom.com/wiki/Bomb_Defusal). The code players know by heart is 7355608.
+
+**Try it:** the round started 28 seconds ago and you have no kit. Can you still make it?
+
+??? question "Check your answer"
+    Yes, with 2 seconds to spare. There are 12 seconds left and you need 10.
+
+## Parts
+
+| Part | How many | What it does | From |
+| --- | --- | --- | --- |
+| Arduino Nano | 1 | Runs the game | Sheet |
+| 3x4 keypad | 1 | Typing the code | Sheet |
+| 16x2 LCD screen, I2C | 1 | Shows the stars and the time | Sheet |
+| Toggle switch with a cover | 1 | On, off and new round | Sheet |
+| DFPlayer Mini | 1 | Plays sounds from a card | Sheet |
+| microSD card, up to 32 GB | 1 | Holds the sounds | Sheet |
+| 8 Ω, 2 W speaker | 1 | Voice and effects | Sheet |
+| 5 mm red LED | 1 | Blinks with the beep | Sheet |
+| Active buzzer | 1 | The beep | Sheet |
+| 220 Ω resistor | 1 | Protects the LED | Added |
+| 1 kΩ resistor | 1 | Goes on the wire into the DFPlayer | Added |
+| USB power bank | 1 | Power, instead of the 7.4 V battery and barrel jack in the sheet | Added |
+
+**Why a power bank:** everything here runs on 5 volts. A 7.4 volt pack needs its own charger and a converter, and pulling the speaker's power through the tiny Nano would make it hot. A power bank already has all of that inside.
+
+## Three builds to learn from
+
+- [ArTDsL's prop](https://github.com/ArTDsL/CSPROPBOMB) (from the sheet). An Uno, a keypad, a screen, a buzzer and an LED, with code under the MIT license. The closest match, and a good base to add sound to.
+- [Counter Strike C4 Prop](https://www.instructables.com/Counter-Strike-C4-Prop-1/) by aidanq (from the sheet). Cardboard, an old keypad and a 555 timer chip, with no Arduino at all.
+- [Richard Moore's video series](https://youtu.be/67wqRzfRMnE) (from the sheet). Part 1 of 4.
+
+## Build it
+
+1. **Start on screen.** [Wokwi](https://docs.wokwi.com/getting-started/supported-hardware) can simulate the Nano, a keypad, the LCD, the buzzer and the LED. It has no DFPlayer, so sound waits for real parts.
+2. **Screen and keypad first.** Show a star for every key. The I2C screen needs only two wires for data, A4 and A5, which leaves room for the keypad's seven.
+3. **Add the four moods.** Get the whole game working with nothing but text.
+4. **Add the beep and the LED.** Make the gap shorter as the time runs down.
+5. **Add the sound.** Use a card formatted as FAT32, and record your own voice for the messages. It's funnier, and the game's own sounds belong to its makers.
+6. **Give it a silly case.** Bright colors, a sheep, the words GAME PROP in big letters.
+
+## Features
+
+The sheet lists none yet. Ideas added:
+
+- [ ] A new code every round, hidden somewhere in the house
+- [ ] Two players: one hides it, one looks for it by the beep
+- [ ] Kitchen mode: the same box, set to 9 minutes, for eggs
+
+## What you learn
+
+- What a state machine is, and why it saves you
+- How a screen with 32 characters gets by on two data wires
+- How to add one part at a time and still know what broke
+
+## Careful with
+
+- **Being mistaken for the real thing.** This is the serious one. Someone who doesn't know the game sees a box with wires, a keypad and a countdown. Keep it at home, tell the people who live there, and never take it to a school, a street, a bus or an event. In airports, [replicas of explosives are banned from every bag](https://www.tsa.gov/travel/security-screening/whatcanibring/items/toy-guns-and-weapons) (that's the US rule).
+- **The LED resistor.** ArTDsL's parts list says 20 Ω. With 5 volts that lets far too much current through an Arduino pin, so use 220 Ω.
+- **Noise from the DFPlayer.** Its maker suggests [a 1 kΩ resistor](https://wiki.dfrobot.com/dfr0299) between the Arduino and the player's RX pin. Don't pull the card out while it's on.
+- **Sleepy power banks.** Some switch off when a project draws very little. If yours does, try another one before you blame the code.
+
+## Sources
+
+**Builds that inspired it:** [CSPROPBOMB](https://github.com/ArTDsL/CSPROPBOMB), [Counter Strike C4 Prop](https://www.instructables.com/Counter-Strike-C4-Prop-1/) and [Make a CSGO C4 prop](https://youtu.be/67wqRzfRMnE), all from the sheet.
+
+**Parts and safety:** [DFPlayer Mini, DFRobot](https://wiki.dfrobot.com/dfr0299), [TSA on toy weapons and replicas](https://www.tsa.gov/travel/security-screening/whatcanibring/items/toy-guns-and-weapons).
+
+**The game:** [Bomb Defusal, Counter-Strike Wiki](https://counterstrike.fandom.com/wiki/Bomb_Defusal).
+
+## Build log
+
+Nothing yet.
+
+*Drafted with AI from the project sheet and the sources above. Links checked on December 25, 2026.*
+
+## LED Hourglass
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/ -->
+
+# LED hourglass
+
+> led hourglass (adjustable pomedoro)
+
+From the project sheet · **Level** 1 of 3 · **State** an idea, nobody has built it here yet
+
+An hourglass where the sand is made of light. Turn it over and sixty dots fall, one at a time, from the top screen to the bottom one. A dial sets how long that takes, so it can time a work session.
+
+## How it works
+
+Two small LED screens are the two bulbs of the glass. A motion sensor feels which end is up, and the Arduino moves the dots down from there.
+
+The [code most of these builds share](https://gist.github.com/EDISON-SCIENCE-CORNER/9a33d6693f959a75e11d310e047d1148) uses a neat trick. There are always 60 grains, so if you set it to 25 minutes, a grain falls every 25 seconds. For a 5 minute break, one falls every 5 seconds.
+
+**Try it:** you want a 50 minute session. How often does a grain fall?
+
+??? question "Check your answer"
+    Every 50 seconds. Sixty grains times 50 seconds is 3,000 seconds, which is 50 minutes.
+
+## Parts
+
+| Part | How many | What it does | From |
+| --- | --- | --- | --- |
+| Arduino Nano | 1 | Runs the code | Sheet |
+| MAX7219 8x8 LED matrix | 2 to start | The sand. The sheet says 4, and both builds below use a pair | Sheet, changed |
+| MPU6050 motion sensor | 1 | Feels which end is up | Sheet |
+| Rotary encoder with a push button | 1 | The dial that sets the minutes | Sheet |
+| Buzzer | 1 | Sounds when the sand runs out | Sheet |
+| Lithium battery, with a charger and 5 V booster module | 1 of each | Only for a cordless version | Added |
+| 3D printed case | 1 | Holds the two screens and hides the wires | Added |
+
+If you buy four screens, check that they come as separate pieces. They are often sold as [one strip of four](https://docs.wokwi.com/parts/wokwi-max7219-matrix), and a strip can't make an hourglass.
+
+## Two builds to learn from
+
+- [Edison Science Corner's LED hourglass](https://projecthub.arduino.cc/edison-science-corner/led-hourglass-using-arduino-41789d) (from the sheet). Two screens, a Nano and a different sensor, the ADXL335. It has the wiring, and [printable case files](https://github.com/EDISON-SCIENCE-CORNER/LED-HOUR-GLASS).
+- [Circuit Digest's hourglass](https://circuitdigest.com/microcontroller-projects/making-arduino-based-hourglass-using-led-matrix-displays) (added). The same idea with the MPU6050, the sensor in the sheet, so it is the closer match.
+
+There is a pleasant surprise in the code of both: it already reads a dial on pins 2, 3 and 7 and a buzzer on pin 14, though neither parts list mentions them. The Pomodoro dial is mostly wiring, not programming.
+
+## Build it
+
+1. **Try it on screen first.** [Wokwi](https://docs.wokwi.com/getting-started/supported-hardware) can simulate the Nano, the LED matrix, the MPU6050, the dial and the buzzer.
+2. **Wire the two screens** on a breadboard, powered over USB. Data goes to pin 5, clock to pin 4 and select to pin 6. The first screen's DOUT feeds the second screen's DIN.
+3. **Load the code and add the sensor.** Tip the board over. The grains should turn around and fall the other way.
+4. **Add the dial and the buzzer.** A press moves between running, setting minutes and setting hours. The dial goes up to 64.
+5. **Use it for a week on USB.** Change what annoys you while it is still easy to change.
+6. **Then give it a battery and a case.**
+
+## Features
+
+From the sheet:
+
+- [ ] Add a rotary encoder dial to set exactly how many minutes you want for a Pomodoro timer.
+
+Ideas added:
+
+- [ ] Turn it over for a break: one end is 25 minutes, the other is 5.
+- [ ] Remember the last setting. The shared code forgets it when the power goes off.
+- [ ] Use the spare two screens to show the minutes left.
+
+## What you learn
+
+- **What a level shifter is.** The screen's chip only counts a signal as "on" [above 3.5 volts](https://www.analog.com/media/en/knowledge-bundles/max7219-max7221.md). A Nano sends 5 volts, so it just works. Swap in an ESP32, which sends 3.3, and you need a [level shifter](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide/all) in between.
+- **How a boost module works.** The battery gives about 3.7 volts and the Nano wants 5. The module stores energy in a coil, then [releases it at a higher voltage](https://www.allaboutcircuits.com/technical-articles/understanding-the-operation-of-a-boost-converter/).
+
+Both were on the sheet's list of things to learn.
+
+## Careful with
+
+- **The battery.** Buy a protected pack, and stay away from [loose 18650 cells](https://www.cpsc.gov/ko/node/48082). They can short and catch fire.
+- **Sensor voltage.** The first build links a [sensor rated for 3.6 volts at most](https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-adxl335.html), but its wiring gives it 5. Read the label on your own board before you connect it.
+- **Brightness.** One screen with everything lit at full power can draw about 330 mA. Sixty dots at low brightness need far less.
+- **Copying the code.** I found no license on the [original code](https://github.com/fbrnc/Arduino_Hourglass), which its owner archived in October 2026. Link to it and don't paste it here.
+
+## Sources
+
+**Builds that inspired it:** [LED Hourglass Using Arduino](https://projecthub.arduino.cc/edison-science-corner/led-hourglass-using-arduino-41789d) and [its video](https://youtu.be/23EBLhm-rG8), both from the sheet. [Circuit Digest's version](https://circuitdigest.com/microcontroller-projects/making-arduino-based-hourglass-using-led-matrix-displays), added.
+
+**Parts and safety:** [MAX7219 datasheet](https://www.analog.com/media/en/knowledge-bundles/max7219-max7221.md), [SparkFun ADXL335](https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-adxl335.html), [CPSC on loose cells](https://www.cpsc.gov/ko/node/48082).
+
+**Search words from the sheet:** Matrix LED sand hourglass Arduino.
+
+## Build log
+
+Nothing yet.
+
+*Drafted with AI from the project sheet and the sources above. Links checked on December 25, 2026.*
 
 ## Smart Home Automation
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart-home-automation/ -->
 
-# Project Goals
+# Smart home
+
+> smart home
+
+From the project sheet · **Level** 1 of 3 · **State** started, not finished
+
+A home that does the small things by itself, without asking a company's computer for permission. The plan comes first, as I wrote it. After it: what has changed since, and an order to build it in.
+
+## Project Goals
 
 1.  Automate daily routines to enhance comfort, efficiency, and wellbeing.
 2.  Maintain full local control where possible for privacy and reliability.
 3.  Integrate sensors, automation, and interface seamlessly with minimal latency.
 4.  Ensure compatibility between all devices and software for scalable upgrades.
 
-# Target Automations
+## Target Automations
 
 1.  Living Room Motion → Kitchen Light Automation
     Description: Detect motion in the living room and trigger the kitchen light to turn on.
@@ -20632,7 +20850,7 @@ This section contains all tech-related projects currently in the incubator.
     Description: Bedroom lights that gradually turn on with warm tones simulating sunrise when the alarm goes off.  
     Use case: Gentle wake up aligned with circadian rhythms.
 
-# Required Devices and Compatibility Plan
+## Required Devices and Compatibility Plan
 
 | Automation # | Device(s)                                   | Example Products                                                                                                   | Compatibility Notes                                                                                       |
 | ------------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
@@ -20645,15 +20863,443 @@ This section contains all tech-related projects currently in the incubator.
 | 6            | Smart Clicker or Motor                      | SwitchBot Bot                                                                                                      | Can be automated via Bluetooth or SwitchBot Hub Mini integrated to Home Assistant                         |
 | 7            | Smart Lights with Sunrise Mode              | Philips Hue, Yeelight, or IKEA Tradfri                                                                             | Must support gradual brightness changes via automation scheduler                                          |
 
-# Core Hub/Server Design
+## Core Hub/Server Design
 
  -  Central Hub: Home Assistant (running on Raspberry Pi 4, Intel NUC, or Home Assistant Yellow).
  -  Protocol: Zigbee (via Conbee II stick or SkyConnect) + WiFi + optional Z-Wave if needed later.
  -  Voice/LLM Server: Intel NUC or powerful Raspberry Pi 5 with local LLM container or Mycroft.
 
-# Sources
+## What has changed since the plan
 
-<https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/comments/18nu3kk/i_just_finished_integrating_chat_gpt_into_a_billy/>
+Added in December 2026.
+
+| In the plan | What's new |
+| --- | --- |
+| SkyConnect stick | It was [renamed Connect ZBT-1](https://www.home-assistant.io/blog/2024/06/13/zbt1-annoucement/), and the one sold now is the [ZBT-2](https://www.home-assistant.io/connect/zbt-2). One stick speaks Zigbee or Thread, not both at once |
+| Home Assistant Yellow | [No longer made](https://www.home-assistant.io/blog/2025/10/15/yellow-end-of-life/) since October 2025. It still gets updates. The ready-made box they suggest now is the Home Assistant Green |
+| Raspberry Pi 4 | Still fine. [A Pi 4 or 5 with 2 GB of memory](https://www.home-assistant.io/installation/dedicated/) is enough |
+| Mycroft | [Development stopped in early 2023](https://en.wikipedia.org/wiki/Mycroft_(software)), and OpenVoiceOS carries it on. Home Assistant now has [its own voice assistant that works offline](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) |
+
+**About voice in Hebrew:** the light option, Speech-to-Phrase, runs well on a Pi but [doesn't list Hebrew](https://github.com/OHF-Voice/speech-to-phrase). The heavier one, Whisper, takes about 8 seconds on a Pi 4 and under one on an Intel NUC. There are [free Hebrew models for Whisper from ivrit.ai](https://huggingface.co/ivrit-ai), and they are large, so the NUC in the plan is the right idea. How to plug them into Home Assistant is still to be checked.
+
+## Build it
+
+The plan has seven automations. This order starts with what's easy to undo and leaves the front door for last.
+
+1. **The hub.** Install Home Assistant, add the Zigbee stick, and connect one lamp.
+2. **Living room motion, kitchen light (1).** One sensor, one lamp, one rule. Live with it for a week.
+3. **Sunrise lights (7).** There's a [ready-made recipe for it](https://community.home-assistant.io/t/wake-up-light-alarm-with-sunrise-effect/255193/440). It needs a lamp that can change both brightness and warmth.
+4. **Bedroom sensors (5).** Just collect numbers for two weeks before you automate anything with them.
+5. **Window opener (6).** The bedroom's CO2 numbers from step 4 will tell you if it helps.
+6. **Touch display (4).** By now you know which buttons you really use.
+7. **Kitchen microphone (2).** The slowest one to get right.
+8. **Front door (3).** Start with "someone is at the door", and leave unlocking out.
+
+**Try it:** the kitchen light goes off while you stand still and stir a pot. The motion sensor works fine. What happened?
+
+??? question "Check your answer"
+    A motion sensor sees movement, not people. Either wait longer before switching off, or use a [presence sensor](../../bazaar/home_automation/sensors/presence-sensors-mmwave.en.md) that notices someone standing still.
+
+The Bazaar has pages for choosing the parts: [hubs](../../bazaar/home_automation/control_interfaces/hubs-and-controllers.en.md), [motion and contact sensors](../../bazaar/home_automation/sensors/sensors-motion-contact.en.md), [bulbs](../../bazaar/home_automation/lighting/smart-bulbs.en.md) and [touch displays](../../bazaar/home_automation/control_interfaces/touch-displays.en.md).
+
+## Features
+
+The sheet lists none, because the plan above already does. Ideas added:
+
+- [ ] One big "everything off" button by the front door
+- [ ] A paper list on the fridge of what does what, for guests
+- [ ] A test day: unplug the internet and see what still works
+
+## What you learn
+
+- What "local" means, and how to check it by pulling out one cable
+- Why every automation needs an ordinary switch next to it
+- How to change one thing at a time
+
+## Careful with
+
+- **Wires in the wall.** The Shelly relay in the plan goes behind a light switch, on mains power. Shelly's guide for one of its relays says it must be installed [by a qualified electrician](https://www.farnell.com/datasheets/4546183.pdf). A smart bulb does the same job without opening the wall.
+- **Updates.** The hub can see and move everything, so keep it fresh. In December 2026 Home Assistant fixed a [critical security hole](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/). Anything older than 2026.12.2 should be updated.
+- **The front door.** Recognizing a face is fine for a greeting. For opening a lock it isn't, because a good photo can sometimes pass. Keep the key.
+- **Microphones and cameras.** Tell the people who live there and the ones who visit. Pick a microphone with a real off switch.
+
+## Sources
+
+**From the plan:** [I just finished integrating ChatGPT into a Billy Bass, on Reddit](https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/comments/18nu3kk/i_just_finished_integrating_chat_gpt_into_a_billy/)
+
+**Added:** [Home Assistant, ways to install](https://www.home-assistant.io/installation/), [local voice assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/), [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2), [end of the Yellow](https://www.home-assistant.io/blog/2025/10/15/yellow-end-of-life/), [security update, December 2026](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), [ivrit.ai](https://huggingface.co/ivrit-ai).
+
+## Build log
+
+Started. What already works goes here.
+
+*The goals, automations, devices and hub design were here first and are unchanged. The rest was drafted with AI from the sources above. Links checked on December 25, 2026.*
+
+## Smart Robotic Arm
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart_robotic_arm/ -->
+
+# Smart robotic arm
+
+> robotic arm (lerobot so101)
+
+From the project sheet · **Level** 3 of 3 · **State** started, not finished
+
+Two small arms on a table. You move the first one with your hand and the second one copies you. Do the same job fifty times, let a computer study the recordings, and the second arm can try it alone.
+
+## Models
+
+LeRobot
+
+SO-ARM100
+
+The sheet names the newer arm, the **SO-101**. Its makers say it has [better wiring, is easier to assemble and uses updated motors in the arm you hold](https://github.com/TheRobotStudio/SO-ARM100). They no longer keep up the SO-100 instructions, so a new build should start with the SO-101. The videos below use the older arm, and the idea is the same.
+
+LeRobot is the free software from Hugging Face that moves the arms, records and trains.
+
+## How it works
+
+The arm you hold is the **leader**, and the one that does the work is the **follower**. Each has six motors that know their own angle. Many times a second, the computer reads the leader's six angles and sends them to the follower.
+
+While you do that, cameras film the table. Now the computer has pairs: "the table looked like this, and the hand moved like that". Learning to copy those pairs is called **imitation learning**.
+
+**Try it:** the guide suggests [at least 50 recordings, with 10 for each place the object can be](https://huggingface.co/docs/lerobot/il_robots). How many places is that?
+
+??? question "Check your answer"
+    Five. That's also why the arm may fail when the object is in a sixth place it never saw.
+
+## Parts
+
+| Part | How many | What it does | From |
+| --- | --- | --- | --- |
+| STS3215 motors, 7.4 V, 1/345 gears | 7 | All 6 in the follower, 1 in the leader | Added |
+| STS3215 motors, 1/191 gears | 2 | Leader: base and elbow | Added |
+| STS3215 motors, 1/147 gears | 3 | Leader: wrist and gripper. Lighter to move by hand | Added |
+| Motor control board | 2 | One for each arm | Added |
+| Power supply | 2 | One for each arm | Added |
+| USB-C cables | 2 | Arms to computer | Added |
+| Table clamps | 4 | Keep the arms from walking away | Added |
+| 3D printed parts, PLA+ | 2 arms | The arms themselves | Added |
+| USB camera | 2 | One above the table, one on the wrist | Added |
+
+The numbers come from [the makers' parts list](https://github.com/TheRobotStudio/SO-ARM100). To start smaller, build only the follower: 6 motors of the first kind and one of everything else. You can move it from the keyboard, but recording good examples is much easier with both arms.
+
+The robotic arm's tab in the sheet holds notes for another project, the vision glasses, so they'll go on that page.
+
+## Build it
+
+1. **Print the gauges first.** They're small test pieces in the makers' files that check if your printer is exact enough. Then print the arms with 15% infill.
+2. **[Install LeRobot](https://huggingface.co/docs/lerobot/so101)** and give each motor its number, one motor at a time. Write the number on the motor with a pen.
+3. **Put one 3-pin cable in every motor before you assemble.** It's hard to reach later.
+4. **Assemble the follower, then the leader,** and clamp both to the table.
+5. **Calibrate.** Put every joint in the middle, then move it all the way each way. Both arms need to agree on what "straight" means.
+6. **Just play.** Move the leader and pick things up with the follower for an evening. Your hand has to learn it too.
+7. **Record one boring job.** One cube, one cup, cameras that don't move. If you can do the job by looking only at the camera pictures, the arm has a chance.
+8. **Train and try.** It takes [several hours on a good graphics card](https://huggingface.co/docs/lerobot/il_robots), or you can use Google Colab.
+
+## Features
+
+The sheet lists none yet. Ideas added:
+
+- [ ] Put the pens back in the cup
+- [ ] Hold a part while I solder it
+- [ ] Water the plant that the soil moisture meter complains about
+
+## What you learn
+
+- Why gears trade speed for strength, by feeling both in your hand
+- What a robot learns from examples, and what it doesn't
+- How to collect good data, which turns out to be most of the work
+
+## Careful with
+
+- **Two kinds of motors.** The same motor is sold for 7.4 and for 12 volts, and [they need different power supplies](https://github.com/TheRobotStudio/SO-ARM100). The leader always uses the 7.4 volt kind. If you ever mix them, label the plugs.
+- **Your home in the recordings.** LeRobot [uploads each recording to your Hugging Face page by default](https://huggingface.co/docs/lerobot/il_robots). The cameras see whatever is behind the table. Add `--dataset.push_to_hub=False` to keep it on your computer.
+- **Fingers.** It's small, but it doesn't know you're there. Keep a hand near the power switch, above all the first time it moves by itself.
+
+## Sources
+
+**Videos that inspired it:**
+
+1. 3D-Printable Open-Source Robotic Arm with AI
+    - <https://youtu.be/n32OmyoQkfs?si=BgElCKoQUW8OuibF>
+2. How I Made A Deep Learning Robot
+    - <https://youtu.be/ZIXHwzermOw?si=4ReLBNj_cMjoUdAq>
+3. Running AI robotics experiments at home with LeRobot and SO-ARM100
+    - <https://youtu.be/DeBLc2D6bvg?si=sHwzxNN6azHrpN8k>
+
+**To build from, added:** [LeRobot's SO-101 guide](https://huggingface.co/docs/lerobot/so101), [parts and printing files](https://github.com/TheRobotStudio/SO-ARM100) (Apache 2.0), [recording and training](https://huggingface.co/docs/lerobot/il_robots).
+
+## Build log
+
+Started. What's already done goes here.
+
+*The model names and the three videos were here first. The rest was drafted with AI from the sources above. Links checked on December 25, 2026.*
+
+## Sources & Tools
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/sources/ -->
+
+# Sources and tools
+
+Where the [tech projects](./index.en.md) come from. Everything from the project sheet is here, and what was added later says so.
+
+## People to watch
+
+- [Joel Creates](https://www.youtube.com/@JoelCreates/videos). In the channel's own words, "improbable and impressively impractical devices".
+- [Michael Reeves](https://www.youtube.com/@MichaelReeves). Robots with terrible manners, like a Roomba that screams when it bumps into things.
+- [Unnecessary Inventions](https://www.youtube.com/@UnnecessaryInventions/videos). Products nobody asked for, made for real.
+- [Jeff Geerling](https://www.youtube.com/@JeffGeerling). Raspberry Pi, home servers and radio.
+- [Aaed Musa](https://www.youtube.com/@aaedmusa/videos). Robot dogs and homemade motors. Good before the spider and the arm.
+- [Allen Pan](https://www.youtube.com/@allenpan/videos).
+- [Mark Rober](https://www.youtube.com/@MarkRober). A former NASA engineer who builds big and explains well.
+- [TheBackyardScientist](https://www.youtube.com/@TheBackyardScientist). Molten metal meets everything. For watching, not for copying.
+- [William Osman](https://www.youtube.com/@williamosman/videos). Promises "dubious quality" and delivers.
+- [Sauce+](https://www.youtube.com/@sauceplusofficial/videos). A streaming service from the Open Sauce people. Some videos are for members only.
+- [Paul Lagier](https://www.youtube.com/@PaulLagierEN/videos). 3D printing and tidy, minimal electronics.
+- [SkySpin FPV](https://www.youtube.com/@jupiterjs031/videos). Flying small drones with a camera on the front.
+- [GabeFPV](https://www.youtube.com/@gabefpv/videos). For the drone project.
+
+## Guides and code
+
+- [LED Hourglass Using Arduino](https://projecthub.arduino.cc/edison-science-corner/led-hourglass-using-arduino-41789d), Edison Science Corner. For the [LED hourglass](./led_hourglass.en.md).
+- [Building an Ultrasonic Radar](https://projecthub.arduino.cc/diegogalvan_1294/building-an-ultrasonic-radar-using-arduino-and-processing-59053e), diegogalvan_1294. For the [radar](./ultrasonic_radar.en.md). Its screen only shows things closer than 20 cm.
+- [Bluetooth Controlled Car](https://projecthub.arduino.cc/samanfern/bluetooth-controlled-car-c71cd0), samanfern. For the car.
+- [Counter Strike C4 Prop](https://www.instructables.com/Counter-Strike-C4-Prop-1/), aidanq, and [a CS:GO prop in Arduino](https://github.com/ArTDsL/CSPROPBOMB), ArTDsL. For the [game prop](./csgo_prop.en.md). The second one is free to reuse under the MIT license.
+- [Animate a Billy Bass Mouth With Any Audio Source](https://www.instructables.com/Animate-a-Billy-Bass-Mouth-With-Any-Audio-Source/), Donald Bell. For the fish.
+
+## Videos
+
+- [3D printed LED hourglass](https://youtu.be/23EBLhm-rG8), Edison Science Corner. LED hourglass.
+- [Radar system using Arduino Uno and ultrasonic sensor](https://youtu.be/mKeVKkZa_r0), Techie Siddh. Ultrasonic radar.
+- [Make a CSGO C4 prop, part 1 of 4](https://youtu.be/67wqRzfRMnE), Richard Moore. CS:GO prop.
+- [Turning Billy Bass into a Smart Home Assistant](https://youtu.be/favga4OUhY8), KeenOnTech. Billy Bass.
+- [Build a Micro FPV Drone for $59](https://youtu.be/4nRgEmdwtJo), Mediocre Nerd. Drone.
+- [Bioinspired Robotic Snake](https://youtu.be/e6Amh1GUPkA), Will Donaldson. Robotic snake.
+- [My First Robot: Building a Hexapod From Scratch](https://youtu.be/VC1T4whJ0OY), Tazer. Robotic spider.
+- [Rick and Morty "Pass the Butter" Robot](https://youtu.be/vNci1JlskhE), Peanutmoose H. Kitchen robot.
+- [Building Your Own Autonomous Navigation Robot](https://youtu.be/1H47OObKevA), Muhammad Luqman. Kitchen robot, for staying on the countertop.
+
+## Try it before you buy it
+
+- [Wokwi](https://wokwi.com/). Simulates Arduino, ESP32, Raspberry Pi Pico and STM32 boards with many sensors.
+- [Tinkercad](https://www.tinkercad.com/dashboard). Free, with circuits and 3D design. Needs an account.
+- [Tinkered](https://www.tinkered.ai/). Describe a device and an AI drafts the circuit and code. Has a 3D simulator.
+- [Circuito.io](https://www.circuito.io/). Pick parts and get a wiring guide and test code. A planner more than a simulator.
+
+## Shopping
+
+- [A singing fish on AliExpress](https://he.aliexpress.com/item/32930619880.html). For Billy Bass. This is the one link here that couldn't be checked.
+
+## On the bench
+
+A 3D printer, a soldering kit, a soldering fume extractor, an adjustable power supply and hot glue.
+
+## Things to learn
+
+- **What is a level shifter?** [SparkFun's guide](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide/all) (added). Try it in the LED hourglass.
+- **How does a boost module work?** [All About Circuits](https://www.allaboutcircuits.com/technical-articles/understanding-the-operation-of-a-boost-converter/) (added). Also in the LED hourglass.
+
+## Official pages, added
+
+- [LeRobot SO-101](https://huggingface.co/docs/lerobot/so101). Parts, motors, assembly and calibration for the [robotic arm](./smart_robotic_arm.en.md).
+- [Home Assistant, ways to install](https://www.home-assistant.io/installation/). For the [smart home](./smart-home-automation.en.md).
+- [What Wokwi can simulate](https://docs.wokwi.com/getting-started/supported-hardware). Check here before you choose parts.
+
+*Drafted with AI. Links checked on December 25, 2026.*
+
+## Ultrasonic Radar
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ultrasonic_radar/ -->
+
+# Ultrasonic radar
+
+> Ultrasonic Radar
+
+From the project sheet · **Level** 1 of 3 · **State** an idea, nobody has built it here yet
+
+A sensor on a little motor turns from side to side and shouts in a voice too high to hear. When the echo comes back, it knows how far away things are, and your computer draws them on a green radar screen. It's the closest thing to a submarine movie you can make in an evening.
+
+Strictly speaking it's sonar, because it uses sound. A real radar uses radio waves.
+
+## How it works
+
+The sensor sends a short click and times the echo. Sound needs about 29 microseconds for each centimeter, and the click has to go there and back. So the code [divides the time by 58.2](https://projecthub.arduino.cc/diegogalvan_1294/building-an-ultrasonic-radar-using-arduino-and-processing-59053e) and gets centimeters.
+
+The Arduino turns the motor one degree, measures, and sends two numbers over the USB cable: the angle and the distance. A free program called Processing reads them and draws the picture.
+
+**Try it:** the echo comes back after 1,164 microseconds. How far away is the thing?
+
+??? question "Check your answer"
+    20 centimeters. 1,164 divided by 58.2 is 20.
+
+The sensor doesn't see a thin line. It listens in [a cone of about 15 degrees](https://www.sparkfun.com/products/15569), which is roughly 26 cm wide at a distance of one meter. That's why a pencil looks fat on the screen.
+
+## Parts
+
+| Part | How many | What it does | From |
+| --- | --- | --- | --- |
+| Arduino Uno | 1 | Turns the motor and times the echo | Sheet |
+| HC-SR04 ultrasonic sensor | 1 | The ears and the voice, from 2 cm to 4 m | Sheet |
+| SG90 micro servo | 1 | Turns the sensor | Sheet |
+| Breadboard | 1 | Holds the wires while you try things | Sheet |
+| Jumper wires, and a 100 µF capacitor | 1 set | The capacitor keeps the motor from shaking the power | Added |
+| Small bracket, printed or cardboard | 1 | Holds the sensor on the motor | Added |
+| Paper arrow | 1 | Points at the closest thing | Sheet, chosen over the laser |
+| A computer with Processing | 1 | The radar screen | Added |
+
+## Two builds to learn from
+
+| | [Diego Galvan's radar](https://projecthub.arduino.cc/diegogalvan_1294/building-an-ultrasonic-radar-using-arduino-and-processing-59053e) (from the sheet) | [How To Mechatronics](https://howtomechatronics.com/projects/arduino-radar-project/) (added) |
+| --- | --- | --- |
+| Turns from | 0 to 180 degrees | 15 to 165 degrees |
+| Shows things up to | 20 cm | 40 cm |
+| Motor, trigger, echo pins | 11, 8, 9 | 12, 10, 11 |
+| Good for | Simple code to start from, GPL3+ | A longer explanation, and a gentler sweep |
+
+Both draw only what's close, though the sensor reaches 4 meters. That limit is one line in the Processing code, so it's a good first thing to change.
+
+## Build it
+
+1. **Try the sensor alone.** Print the distance in the Serial Monitor and check it with a ruler at 10, 20 and 50 cm. [Wokwi](https://docs.wokwi.com/getting-started/supported-hardware) can simulate the Uno, the sensor and the motor, if you want to start with no parts.
+2. **Try the motor alone.** Sweep it slowly from 15 to 165 degrees.
+3. **Put the sensor on the motor.** Leave the wires a loose loop so they don't pull.
+4. **Close the Serial Monitor, then open Processing.** [Only one program can use the USB port at a time](https://itp.nyu.edu/physcomp/labs/serial-output-from-an-arduino/). Change the port name in the code to yours.
+5. **Test what it can't see.** Try a book, a cushion, and a book held at an angle. Write down which ones vanish, and guess why before you look it up.
+6. **Add the arrow.** Remember the closest thing during the sweep, turn back to that angle, and wait two seconds.
+
+## Features
+
+From the sheet:
+
+- [ ] Mount a laser pointer (or compass arrow) on top of the ultrasonic sensor to point at the closest detected object.
+
+Ideas added:
+
+- [ ] Change the range with a key press: 20 cm, 1 meter, 4 meters.
+- [ ] Remember the empty desk, and show only what's new on it.
+- [ ] A beep that gets faster as something comes closer, like parking a car.
+
+## What you learn
+
+- How to measure distance with nothing but a clock
+- How two programs talk over a USB cable
+- Why every sensor has things it can't see
+
+## Careful with
+
+- **The laser.** The thing closest to the radar is usually a person, so a laser on top would point at faces. The US FDA says to [never aim a laser pointer at anyone](https://www.fda.gov/radiation-emitting-products/alerts-and-notices/illuminating-facts-about-laser-pointers). A paper arrow does the same job.
+- **Power for the motor.** A small servo can pull [200 to 500 mA while it moves](https://makeabilitylab.github.io/physcomp/advancedio/servo.html), and a USB port gives about 500 in total. If the Arduino restarts by itself, give the motor its own 5 V supply and connect the two grounds.
+- **The ends of the turn.** Pushing the motor against its limit strips the small gears. Stay between 10 and 170 degrees.
+
+## Sources
+
+**Builds that inspired it:** [Building an Ultrasonic Radar](https://projecthub.arduino.cc/diegogalvan_1294/building-an-ultrasonic-radar-using-arduino-and-processing-59053e) and [Techie Siddh's video](https://youtu.be/mKeVKkZa_r0), both from the sheet. [How To Mechatronics' radar](https://howtomechatronics.com/projects/arduino-radar-project/), added.
+
+**Parts and safety:** [SparkFun's HC-SR04 page](https://www.sparkfun.com/products/15569), [servo lesson, Makeability Lab](https://makeabilitylab.github.io/physcomp/advancedio/servo.html), [FDA on laser pointers](https://www.fda.gov/radiation-emitting-products/alerts-and-notices/illuminating-facts-about-laser-pointers).
+
+**To understand it:** [Serial from Arduino to Processing, NYU](https://itp.nyu.edu/physcomp/labs/serial-output-from-an-arduino/).
+
+**Search words from the sheet:** Arduino processing radar tutorial.
+
+## Build log
+
+Nothing yet.
+
+*Drafted with AI from the project sheet and the sources above. Links checked on December 25, 2026.*
+
+## Wi-Fi People Detection
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/wifi_people_detection/ -->
+
+# Wi-Fi people detection
+
+> detect people through walls using wifi
+
+From the project sheet · **Level** not set there; 2 for one room and 3 for through a wall seems fair · **State** an idea, nobody has built it here yet
+
+Wi-Fi bounces off people. When someone walks through a room, the signal between the router and a small board changes a little, and the board can notice. That is enough to know that something moved, sometimes even behind a wall. It isn't a picture, and it can't tell you who it was.
+
+## What is really possible
+
+| Approach | What it can tell you | What it needs | Where it stops |
+| --- | --- | --- | --- |
+| [ESPectre](https://esphome.io/components/espectre/), part of ESPHome since October 2026 | Something is moving, or not | One ESP32 board per room, and your router | Someone sitting still looks like nobody. It doesn't count people |
+| [Espressif's own example](https://github.com/espressif/esp-csi/blob/master/examples/esp-radar/console_test/README.md) | Empty, someone moving, or someone still | Two ESP32 boards, or one and a router | The room must be empty while it learns. It gives no accuracy or range figures |
+| [Wi-Vi](https://www.mit.edu/~fadel/papers/wivi-paper.pdf), MIT, 2013 | How many people are moving, from 0 to 3 | Three lab radios | Only movement, and not through reinforced concrete |
+| [DensePose From WiFi](https://arxiv.org/abs/2301.00250), 2022 | The pose of several bodies | A trained neural network | A research paper, not something you can buy |
+
+The headlines are about the last row. A first build at home is the first row, and it is still a little bit magic.
+
+## How it works
+
+Wi-Fi sends its signal on many narrow channels at once. For each packet, the receiver can see how every one of them arrived: how strong, and how delayed. This is called **channel state information**, or CSI.
+
+In a still room those numbers stay almost the same. A moving body changes the paths the waves take, and the numbers start to wobble. The board watches the wobble.
+
+Wi-Fi sensing is now official enough to have [its own standard, IEEE 802.11bf-2025](https://webstore.ansi.org/standards/ieee/ieee80211bf2025).
+
+## Which walls
+
+The MIT team's lab radios saw movement behind a 6 inch hollow wall, a solid wood door and 8 inch concrete. They wrote that reinforced concrete would stop it.
+
+That matters in Israel. The walls of a mamad are reinforced concrete, so expect little or nothing through them. For one small ESP32 behind an ordinary wall, I found no measured range. Finding out is the fun part of this project.
+
+## Parts
+
+| Part | How many | What it does | From |
+| --- | --- | --- | --- |
+| ESP32 board | 1 to start, 2 for step 5 | Listens to the Wi-Fi | Added |
+| Your home router | 1 | Sends the signal | Added |
+| USB charger and cable | 1 per board | Power | Added |
+| Home Assistant | 1 | Shows the result and turns on a light. Comes with the [smart home](./smart-home-automation.en.md) project | Added |
+
+Everything here is added, because the sheet has only the name. If you're buying a new board, [Espressif ranks](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/solution-introduction/esp-csi/esp-csi-solution.html) the ESP32-C5 first for this, then the C6, then the C3 and S3, then the original ESP32. An ESP32 you already own is fine for a first try.
+
+## Build it
+
+1. **Pick one room.** Put the board [3 to 8 meters from the router](https://learn.adafruit.com/espectre-human-detector-for-feather/overview). A signal between -40 and -70 dBm works well.
+2. **Install ESPHome with the ESPectre component.** Leave the room still while it starts up, because that is when it learns what quiet looks like.
+3. **Test it honestly.** For two evenings, write down when somebody really walked by. Compare your notes with its log, and count what it missed and what it made up.
+4. **Now put a wall in the way.** Move the board, keep everything else the same, and count again. This is the real experiment.
+5. **Try the two-board version.** Load Espressif's example, leave the room while it calibrates, and see if it notices someone sitting still.
+6. **Let it do something.** Turn on a hallway light through Home Assistant.
+
+**Try it:** you sit and read for half an hour, and the light goes off. What would you add?
+
+??? question "Check your answer"
+    A sensor that notices stillness. ESPectre only sees movement. The page on [mmWave presence sensors](../../bazaar/home_automation/sensors/presence-sensors-mmwave.en.md) covers those.
+
+## Features
+
+The sheet lists none yet. Ideas added:
+
+- [ ] One board per room, and a small map of where something moved last
+- [ ] A quiet mode that keeps no history at all
+- [ ] A chart of misses and false alarms for each kind of wall
+
+## What you learn
+
+- What a radio wave does when it meets a person, a door or concrete
+- How to test a sensor fairly, with notes and not with hope
+- Why "someone is here" and "something moved" are two different questions
+
+## Careful with
+
+- **Other people's privacy.** Movement alone can show when people sleep and when nobody is home. [ESPectre's own page](https://github.com/francescopace/espectre) says to tell the people affected. Keep this to your own home, tell everyone who lives there and anyone who stays over, and don't aim it at a neighbor.
+- **The law.** Israel's [Privacy Protection Law](https://www.hilan.co.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%99%D7%93%D7%A2/%D7%97%D7%A7%D7%99%D7%A7%D7%94/%D7%93%D7%99%D7%A0%D7%99-%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D-%D7%95%D7%9E%D7%99%D7%93%D7%A2/%D7%97%D7%95%D7%A7-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA/) opens by saying that nobody may invade another person's privacy without their consent. Following someone in a way that may harass them is on its list.
+- **Trusting it too much.** It is a toy that sometimes gets it wrong, and not a burglar alarm or a fall detector.
+- **Old software.** ESPHome's own dashboard needed a [critical security update](https://esphome.io/blog/2026/12/11/critical-security-update-in-esphome-2026-11-3/) in December 2026. Start with 2026.11.3 or newer.
+
+## Sources
+
+**From the sheet:** none, only the name.
+
+**To build from:** [ESPectre in ESPHome](https://esphome.io/components/espectre/), [ESPectre](https://github.com/francescopace/espectre) (GPL-3.0), [Adafruit's guide](https://learn.adafruit.com/espectre-human-detector-for-feather/overview), [Espressif's example](https://github.com/espressif/esp-csi/blob/master/examples/esp-radar/console_test/README.md), [Hackaday's short introduction](https://hackaday.com/2026/01/28/make-your-own-esp32-based-person-sensor-no-special-hardware-needed).
+
+**To understand it:** [See Through Walls with Wi-Fi](https://www.mit.edu/~fadel/papers/wivi-paper.pdf), Adib and Katabi, 2013. [DensePose From WiFi](https://arxiv.org/abs/2301.00250), Geng, Huang and De la Torre, 2022.
+
+## Build log
+
+Nothing yet.
+
+*Drafted with AI from the project sheet and the sources above. Links checked on December 25, 2026.*
 
 ## Overview
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/observatory/ -->
@@ -39275,7 +39921,7 @@ A hallway has room for a bench of 120 cm instead of 100 cm. Which parts change?
 
     A hanging lantern for the smart home.
 
--   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/tech/smart_robotic_arm.en.md)
 
     A robotic arm, still being explored.
 

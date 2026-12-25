@@ -150,7 +150,6 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 - [Lantern](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/lantern/)
 - [Portable Whiteboard](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/portable_whiteboard/)
 - [Shoe Bench](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/shoe_bench/)
-- [Smart Robotic Arm](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/smart_robotic_arm/)
 - [Wall Storage](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/wall_storage/)
 - [Overview](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/other/)
 - [Bedroom Plants](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/other/bedroom_plants/)
@@ -159,8 +158,13 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 - [Workout Plan](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/other/workout_plan/)
 - [Overview](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/)
 - [Anti-pigeon](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/anti-pigeon/)
-- [Flying Dog](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/flying_dog/)
+- [CS:GO Prop](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/)
+- [LED Hourglass](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/)
 - [Smart Home Automation](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart-home-automation/)
+- [Smart Robotic Arm](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart_robotic_arm/)
+- [Sources & Tools](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/sources/)
+- [Ultrasonic Radar](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ultrasonic_radar/)
+- [Wi-Fi People Detection](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/wifi_people_detection/)
 
 ## Bazaar (recommendations)
 

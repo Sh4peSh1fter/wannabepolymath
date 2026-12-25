@@ -967,13 +967,6 @@
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/furniture/shoe_bench/"/>
     </url>
     <url>
-        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/smart_robotic_arm/</loc>
-        <lastmod>2026-12-25</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/smart_robotic_arm/"/>
-        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/furniture/smart_robotic_arm/"/>
-    </url>
-    <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/wall_storage/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
@@ -1023,11 +1016,11 @@
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/anti-pigeon/"/>
     </url>
     <url>
-        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/flying_dog/</loc>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/flying_dog/"/>
-        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/flying_dog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/csgo_prop/"/>
     </url>
     <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/</loc>
@@ -1037,11 +1030,46 @@
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/"/>
     </url>
     <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/led_hourglass/"/>
+    </url>
+    <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart-home-automation/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart-home-automation/"/>
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart-home-automation/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart_robotic_arm/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart_robotic_arm/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart_robotic_arm/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/sources/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/sources/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/sources/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ultrasonic_radar/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ultrasonic_radar/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/ultrasonic_radar/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/wifi_people_detection/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/wifi_people_detection/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/wifi_people_detection/"/>
     </url>
     <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/observatory/</loc>
@@ -3851,13 +3879,6 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/shoe_bench/"/>
     </url>
     <url>
-        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/furniture/smart_robotic_arm/</loc>
-        <lastmod>2026-12-25</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/furniture/smart_robotic_arm/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/furniture/smart_robotic_arm/"/>
-    </url>
-    <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/furniture/wall_storage/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
@@ -3907,11 +3928,11 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/anti-pigeon/"/>
     </url>
     <url>
-        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/flying_dog/</loc>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/csgo_prop/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/flying_dog/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/flying_dog/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/csgo_prop/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/"/>
     </url>
     <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/</loc>
@@ -3921,11 +3942,46 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/"/>
     </url>
     <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/led_hourglass/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/led_hourglass/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/"/>
+    </url>
+    <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart-home-automation/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart-home-automation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart-home-automation/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart_robotic_arm/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/smart_robotic_arm/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/smart_robotic_arm/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/sources/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/sources/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/sources/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/ultrasonic_radar/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/ultrasonic_radar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/ultrasonic_radar/"/>
+    </url>
+    <url>
+        <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/wifi_people_detection/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="https://Sh4peSh1fter.github.io/wannabepolymath/he/incubator/tech/wifi_people_detection/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/wifi_people_detection/"/>
     </url>
     <url>
         <loc>https://Sh4peSh1fter.github.io/wannabepolymath/he/observatory/</loc>
