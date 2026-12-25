@@ -77,9 +77,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): עוף ושאריות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): קירור ושמירה
 - [הרשות האירופית לבטיחות מזון (EFSA): בטא־גלוקן משעורה וכולסטרול בדם](https://efsa.europa.eu/en/efsajournal/pub/2471): 3 הגרמים ביום
-- [My Jewish Learning: מרק גריסים ופטריות](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/): הקרופניק והפתגם
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [My Jewish Learning: מרק גריסים ופטריות](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/): הקרופניק והפתגם

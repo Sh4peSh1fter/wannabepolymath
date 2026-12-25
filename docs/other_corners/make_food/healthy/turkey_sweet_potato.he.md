@@ -75,10 +75,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לעוף והודו טחונים
 - [משרד החקלאות האמריקאי (USDA): האם בשר הודו ורוד בטוח?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): למה הצבע לא מספיק
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): המספר על הבטטה
-- [מילון Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): גרזן הקרב
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [מילון Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): גרזן הקרב

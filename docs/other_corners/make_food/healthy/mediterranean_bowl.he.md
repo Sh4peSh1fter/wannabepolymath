@@ -74,9 +74,14 @@ tags:
 
 ## מקורות
 
-- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): אגוזי מלך ופירות ורד הבר
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [ארגון הבריאות העולמי (WHO): תזונה בריאה](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): מלח
 - [רשות התקנים האוסטרלית והניו זילנדית למזון: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): קירור דגנים מבושלים
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): אגוזי מלך ופירות ורד הבר

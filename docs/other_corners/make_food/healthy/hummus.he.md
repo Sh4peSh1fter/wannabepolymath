@@ -74,12 +74,20 @@ tags:
 
 ## מקורות
 
-- [New Lines Magazine: המקורות האמיתיים של החומוס](https://newlinesmag.com/essays/the-true-origins-of-hummus/): ספר הבישול הסורי הישן
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [יותם אוטולנגי: חומוס](https://ottolenghi.co.uk/recipes/hummus-recipe): סודה לשתייה בהשריה ובסיר, וקרח במעבד המזון
-- [Food52: החומוס הבסיסי של אוטולנגי ותמימי](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): חצי השעה של המנוחה
-- [America's Test Kitchen: סודה לשתייה וקטניות](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): שלושת הסירים
-- [America's Test Kitchen: לשדרג את החומוס](https://www.americastestkitchen.com/articles/1958-hummus-elevated): שום בלימון, והקליפות
+- [יותם אוטולנגי וסמי תמימי, ב־Food52: חומוס בסיסי](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): חצי השעה של המנוחה
+- [America's Test Kitchen: לשדרג את החומוס](https://www.americastestkitchen.com/articles/1958-hummus-elevated): שום בלימון, ומה הסודה עושה לקליפות
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [New Lines Magazine: המקורות האמיתיים של החומוס](https://newlinesmag.com/essays/the-true-origins-of-hummus/): ספר הבישול הסורי הישן
+- [America's Test Kitchen: סודה לשתייה וקטניות](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): שלושת הסירים

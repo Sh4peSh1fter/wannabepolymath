@@ -72,9 +72,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): mercury, and who should count servings
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time

@@ -77,10 +77,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [America's Test Kitchen: תרד וחומוס מסביליה](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): המנה עצמה, והלחם המטוגן שאפשר להוסיף
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-- [America's Test Kitchen: Southern Spain's best-kept secret](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): המנה והלחם המטוגן
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): תרד מול חלב
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): ברזל וחום
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

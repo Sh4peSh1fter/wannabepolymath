@@ -75,10 +75,15 @@ tags:
 
 ## מקורות
 
-- [Google Arts & Culture: 400 שנה של טמפה](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): האזכור הראשון, בג'אווה
-- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): בישול במים ומרירות
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/): הטבלה שהטמפה מופיעה בה
-- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): גרייס יאנג על ווק עמוס מדי
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Google Arts & Culture: 400 שנה של טמפה](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): האזכור הראשון, בג'אווה
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): בישול במים ומרירות
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): גרייס יאנג על ווק עמוס מדי

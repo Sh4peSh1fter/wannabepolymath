@@ -72,9 +72,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): דגים ב־63 מעלות, ומה המזלג אמור לעשות
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): ספונינים וטעם הסבון
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): מה חום ומים עושים לו
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): ספונינים וטעם הסבון

@@ -77,10 +77,15 @@ tags:
 
 ## מקורות
 
-- [SBS Food: טדקה](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): מה זה ומתי זה נכנס
-- [Daily Meal: למה עדשים אדומות מתבשלות מהר יותר](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): בלי קליפה, חצויות לשניים
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה כל מה שחומצי מחכה
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [SBS Food: טדקה](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): מה זה ומתי זה נכנס
+- [Daily Meal: למה עדשים אדומות מתבשלות מהר יותר](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): בלי קליפה, חצויות לשניים
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה כל מה שחומצי מחכה

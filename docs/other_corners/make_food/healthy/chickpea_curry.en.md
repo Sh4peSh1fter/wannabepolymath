@@ -80,11 +80,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Rainbow Plant Life: Chickpea curry](https://rainbowplantlife.com/chickpea-curry/): Nisha Vora's recipe, an inspiration for this page from the start
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Nisha Vora, Rainbow Plant Life: Chickpea curry](https://rainbowplantlife.com/chickpea-curry/): an inspiration for this page from the start
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): the rest of the leftovers
 - [Tea and iron study, 2017](https://research-portal.uea.ac.uk/en/publications/a-1-h-time-interval-between-a-meal-containing-iron-and-consumptio/): the hour after dinner
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): saturated fat
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

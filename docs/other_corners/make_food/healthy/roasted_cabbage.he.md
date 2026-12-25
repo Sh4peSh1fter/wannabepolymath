@@ -70,9 +70,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [America's Test Kitchen: איך צולים כרוב](https://www.americastestkitchen.com/articles/7788-how-to-roast-cabbage): קודם מכסים, אחר כך משחימים
+
+### בריאות ובטיחות
+
 - [כרוב בבישול קצר ובבישול מלא, ניסוי עם שנים עשר אנשים](https://www.cambridge.org/core/product/53A08B58EEEB15554919AD9C467CF974/core-reader): מה בישול ארוך עושה
 - [ScienceAlert על מחקר הברוקולי](https://www.sciencealert.com/scientists-found-a-new-healthier-way-to-cook-broccoli): מאיפה הגיעה העצה לתת לו לנוח
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

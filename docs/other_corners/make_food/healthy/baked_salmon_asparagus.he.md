@@ -71,10 +71,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): דגים ב־63 מעלות, ומה המזלג אמור לעשות
-- [America's Test Kitchen: הדבר הלבן על הסלמון](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): אלבומין ומלח
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): אומגה 3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): איפה היא נמצאת, מה ידוע ומה לא
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/): הסלמון בין המאכלים שיש בהם ויטמין D
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: הדבר הלבן על הסלמון](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): אלבומין ומלח

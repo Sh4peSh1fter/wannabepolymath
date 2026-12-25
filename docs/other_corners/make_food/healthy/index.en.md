@@ -11,6 +11,8 @@ tags:
 
 Everyday recipes with beans, fish, chicken, grains and plenty of vegetables. Each page tells you how to cook it, why it works, and what is in a portion, with links to where the facts come from. "Not cooked yet" on a page means exactly that.
 
+**[Where the ideas come from](./inspiration.md):** the people, podcasts, researchers and cooks behind these recipes, and what each one is good for.
+
 - [Overnight Oats](./overnight_oats.md)
 - [Roasted Cabbage with Tahini, Sumac, and Fresh Herbs](./roasted_cabbage.md)
 - [Collagen Yogurt with Kiwi](./collagen_yogurt_kiwi.md)

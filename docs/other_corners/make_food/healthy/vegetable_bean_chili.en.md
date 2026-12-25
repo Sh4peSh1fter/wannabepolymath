@@ -81,13 +81,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen, via AP: Black bean chili](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): plenty of onion and well-fried spices to replace the depth of meat
+
+### Health and safety
+
 - [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): the soak and the 30-minute boil
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): throwing out the soaking water, slow cookers, canned beans
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping leftovers
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): iron from plants, and what heat does
 - [Tufts nutrition letter](https://www.nutritionletter.tufts.edu/?p=1946): why you need not combine proteins in one meal
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): tomatoes slow beans down
-- [America's Test Kitchen, via AP](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): plenty of onion and well-fried spices to replace the depth of meat
-- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): the chili queens
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): tomatoes slow beans down
+- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): the chili queens

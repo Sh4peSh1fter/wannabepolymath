@@ -73,10 +73,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Avocado and carotenoids, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): the salsa study
 - [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): from orange vegetables to vitamin A
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning

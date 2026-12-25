@@ -77,11 +77,16 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [משרד הבריאות הקנדי: לקטינים בקטניות יבשות](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): למה לא סיר בישול איטי
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): חומצה, מלח וזמן בישול
 - [עלון התזונה של אוניברסיטת טאפטס](https://www.nutritionletter.tufts.edu/?p=1946): חלבון לאורך היום
-- [Greek Reporter: פסולאדה](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/): המאכל הלאומי
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): חומצה, מלח וזמן בישול
+- [Greek Reporter: פסולאדה](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/): המאכל הלאומי

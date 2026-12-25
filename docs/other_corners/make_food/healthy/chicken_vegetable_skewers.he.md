@@ -75,10 +75,18 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [בלאנש שאהין, Arab America: שיש טאווק](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): השם, ומרינדת היוגורט ב"בדרך שלכם"
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לכל סוגי העוף
 - [מינהל המזון והתרופות האמריקאי (FDA): יסודות הברביקיו](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): מרינדה, צלחות ובשר נא
-- [Food Network: איך מרכיבים וצולים שיפודים](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): השריית השיפודים והרווחים
-- [Arab America: שיש טאווק](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): השם והמרינדה הקלאסית
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): פלפלים, ומה חום עושה
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Food Network: איך מרכיבים וצולים שיפודים](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): השריית השיפודים והרווחים

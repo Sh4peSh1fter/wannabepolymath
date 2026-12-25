@@ -74,10 +74,15 @@ tags:
 
 ## מקורות
 
-- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): השם שנתנו לה האינקה
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): ספונינים וטעם הסבון
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [רשות התקנים האוסטרלית והניו זילנדית למזון: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): קירור דגנים מבושלים
 - [עלון התזונה של אוניברסיטת טאפטס](https://www.nutritionletter.tufts.edu/?p=1946): למה "מלא" חשוב פחות ממה שחושבים
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): השם שנתנו לה האינקה
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): ספונינים וטעם הסבון

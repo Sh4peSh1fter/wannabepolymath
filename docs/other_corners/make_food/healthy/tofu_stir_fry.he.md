@@ -77,9 +77,17 @@ tags:
 
 ## מקורות
 
-- [Atlanta Journal-Constitution: Just add starch](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): קורנפלור במקום משקולות
-- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): למה מחכים לפני שהופכים
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [קייט ויליאמס, Atlanta Journal-Constitution: טופו מטוגן חריף](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): קורנפלור במקום משקולות
+
+### בריאות ובטיחות
+
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): טופו שמכינים עם סידן גופרתי
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): למה מחכים לפני שהופכים

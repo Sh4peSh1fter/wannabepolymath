@@ -72,8 +72,16 @@ tags:
 
 ## מקורות
 
-- [Yahoo Life: למה אין מקום לחסה בסלט יווני אמיתי](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): מה נכנס לסלט כפרי
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [America's Test Kitchen: סלט יווני אמיתי](https://www.americastestkitchen.com/articles/2453-real-greek-salad): המלחת העגבניות והשריית הבצל
+
+### בריאות ובטיחות
+
 - [מחקר על אבוקדו וקרוטנואידים, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): שומן והצבעים שבירקות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Yahoo Life: למה אין מקום לחסה בסלט יווני אמיתי](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): מה נכנס לסלט כפרי

@@ -81,12 +81,20 @@ tags:
 
 ## מקורות
 
-- [SBS Food: מג'דרה](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): השם, וספר הבישול משנת 1226
-- [ויקיפדיה באנגלית: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): הגרסה עם הבשר
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [America's Test Kitchen: מג'דרה](https://www.americastestkitchen.com/recipes/8035-rice-and-lentils-with-crispy-onions-mujaddara): קודם עדשים, אחר כך אורז
+
+### בריאות ובטיחות
+
 - [מחקר על עדשים במקום אורז, 2018](https://pubmed.ncbi.nlm.nih.gov/29659967/): מחקר הסוכר בדם
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [רשות תקני המזון של סקוטלנד: אורז](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): קירור ושמירה של אורז
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ברזל](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) ו[ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): למה הסלט
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [SBS Food: מג'דרה](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): השם, וספר הבישול משנת 1226
+- [ויקיפדיה באנגלית: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): הגרסה עם הבשר

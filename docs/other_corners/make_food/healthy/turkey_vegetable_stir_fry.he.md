@@ -76,10 +76,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לכל סוגי העופות
 - [רשות תקני המזון של סקוטלנד: אורז](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): כלל השעה
-- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): גרייס יאנג על ווק עמוס מדי
-- [America's Test Kitchen: What is velveting?](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul): למה עמילן מגן על הבשר
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): גרייס יאנג על ווק עמוס מדי
+- [America's Test Kitchen: What is velveting?](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul): למה עמילן מגן על הבשר

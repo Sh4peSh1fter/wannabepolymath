@@ -61,9 +61,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NutraIngredients: The 2025 review, and what the industry says](https://nutraingredients.com/Article/2025/08/26/industry-reacts-to-meta-analysis-concluding-collagen-supplements-show-no-proven-benefit-for-skin-aging): both sides in one place
 - [ScienceAlert: The 2026 review](https://www.sciencealert.com/collagen-supplements-may-offer-real-benefits-large-review-suggests): small gains, weak studies
-- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): kiwi, and what the vitamin does
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)

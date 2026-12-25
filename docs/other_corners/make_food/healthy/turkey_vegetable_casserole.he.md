@@ -77,10 +77,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): עופות, תבשילי תנור ושאריות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): קירור ושמירה
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): קודם מכסים, אחר כך מגלים
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): חום ומים
-- [מילון Merriam-Webster: casserole](https://www.merriam-webster.com/dictionary/casserole): מאיפה באה המילה
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): קודם מכסים, אחר כך מגלים
+- [מילון Merriam-Webster: casserole](https://www.merriam-webster.com/dictionary/casserole): מאיפה באה המילה

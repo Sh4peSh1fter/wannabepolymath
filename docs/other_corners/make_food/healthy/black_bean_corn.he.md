@@ -72,9 +72,14 @@ tags:
 
 ## מקורות
 
-- [ויקיפדיה באנגלית: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): הלן קורביט והבדיחה שבשם
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [עלון התזונה של אוניברסיטת טאפטס: שטיפת שעועית משומרת](https://www.nutritionletter.tufts.edu/?p=379): 41% פחות נתרן
 - [עלון התזונה של אוניברסיטת טאפטס: שילוב חלבונים](https://www.nutritionletter.tufts.edu/?p=1946): שעועית, אורז ובלי לחץ
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [ויקיפדיה באנגלית: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): הלן קורביט והבדיחה שבשם

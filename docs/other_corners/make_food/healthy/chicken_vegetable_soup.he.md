@@ -81,10 +81,12 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): עוף ושאריות
 - [משרד הבריאות של מינסוטה](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): למה לא שוטפים עוף
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): קירור ושמירה
 - [מתכות בציר מעצמות בעלי חיים, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136): כמה מעט סידן יוצא מהעצמות
 - [אוניברסיטת נברסקה: באישור אמא, בבדיקת רופא](https://www.unmc.edu/newsroom/2000/10/17/mother-approved-doctor-tested/): הניסוי במרק העוף
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

@@ -74,11 +74,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [America's Test Kitchen: How to brine beans](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): the salty soak
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): kale, spinach and milk
-- [Visit Tuscany: Ribollita](https://www.visittuscany.com/en/recipes/ribollita/): the famous cousin
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to brine beans](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): the salty soak
+- [Visit Tuscany: Ribollita](https://www.visittuscany.com/en/recipes/ribollita/): the famous cousin

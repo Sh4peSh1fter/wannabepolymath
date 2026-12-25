@@ -65,8 +65,13 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [About Switzerland: Muesli](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): Dr Bircher-Benner and his apples
-- [EFSA: Oat beta-glucan and cholesterol](https://www.efsa.europa.eu/en/efsajournal/pub/1885): how much a day
-- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Health and safety
+
+- [EFSA: Oat beta-glucan and cholesterol](https://www.efsa.europa.eu/en/efsajournal/pub/1885): how much a day
+
+### Cooking and story
+
+- [About Switzerland: Muesli](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): Dr Bircher-Benner and his apples
+- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)

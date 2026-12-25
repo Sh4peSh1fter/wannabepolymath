@@ -75,10 +75,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen: Rescuing turkey meatballs](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): fat, crumbs and chilling
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for minced poultry
 - [USDA: Is pink turkey meat safe?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): why colour is not enough
-- [America's Test Kitchen: Rescuing turkey meatballs](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): fat, crumbs and chilling
-- [Inspiralized: Watery zucchini noodles](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): keeping them dry
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Inspiralized: Watery zucchini noodles](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): keeping them dry

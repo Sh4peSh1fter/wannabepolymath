@@ -75,9 +75,11 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [רשות תקני המזון של סקוטלנד: אורז](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): שעה לקירור, 24 שעות לאכילה
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לכל סוגי העופות
 - [Cleveland Clinic: ארסן באורז](https://health.clevelandclinic.org/arsenic-in-rice): אורז מלא, ובישול בהרבה מים
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): חום, מים ואידוי
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

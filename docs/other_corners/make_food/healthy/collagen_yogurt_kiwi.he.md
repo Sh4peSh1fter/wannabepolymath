@@ -61,9 +61,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [NutraIngredients: הסקירה מ־2025, ומה אומרת התעשייה](https://nutraingredients.com/Article/2025/08/26/industry-reacts-to-meta-analysis-concluding-collagen-supplements-show-no-proven-benefit-for-skin-aging): שני הצדדים במקום אחד
 - [ScienceAlert: הסקירה מ־2026](https://www.sciencealert.com/collagen-supplements-may-offer-real-benefits-large-review-suggests): שיפור קטן, מחקרים חלשים
-- [Öko-Test: למה קיווי עושה את היוגורט מריר](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (בגרמנית)
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): קיווי, ומה הוויטמין עושה
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Öko-Test: למה קיווי עושה את היוגורט מריר](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (בגרמנית)

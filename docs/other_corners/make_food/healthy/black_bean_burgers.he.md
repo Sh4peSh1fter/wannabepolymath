@@ -75,8 +75,13 @@ tags:
 
 ## מקורות
 
-- [Pittsburgh Post-Gazette, דרך The Columbian](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): השעועית המיובשת בתנור של ג'יי קנג'י לופז־אלט, הרעיון שהדף הזה בנוי עליו
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [ג'יי קנג'י לופז־אלט, ב־The Columbian: המבורגר משעועית שחורה](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): ייבוש השעועית בתנור, הרעיון שהדף הזה בנוי עליו
+
+### בריאות ובטיחות
+
 - [עלון התזונה של אוניברסיטת טאפטס: שטיפת שעועית משומרת](https://www.nutritionletter.tufts.edu/?p=379): 41% פחות נתרן
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): כמה זמן הם נשמרים
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

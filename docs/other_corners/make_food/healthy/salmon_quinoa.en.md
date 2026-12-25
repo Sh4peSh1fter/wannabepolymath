@@ -72,9 +72,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what heat and water do to it
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste

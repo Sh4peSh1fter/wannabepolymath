@@ -75,9 +75,11 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): one hour to cool, 24 hours to eat
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [Cleveland Clinic: Arsenic in rice](https://health.clevelandclinic.org/arsenic-in-rice): brown rice, and cooking in lots of water
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): heat, water and steaming
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

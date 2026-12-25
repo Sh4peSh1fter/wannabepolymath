@@ -75,10 +75,18 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [America's Test Kitchen: להציל קציצות הודו](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): שומן, פירורים וקירור
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לעוף והודו טחונים
 - [משרד החקלאות האמריקאי (USDA): האם בשר הודו ורוד בטוח?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): למה הצבע לא מספיק
-- [America's Test Kitchen: Rescuing turkey meatballs](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): שומן, פירורים וקירור
-- [Inspiralized: אטריות קישואים מימיות](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): איך שומרים עליהן יבשות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Inspiralized: אטריות קישואים מימיות](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): איך שומרים עליהן יבשות

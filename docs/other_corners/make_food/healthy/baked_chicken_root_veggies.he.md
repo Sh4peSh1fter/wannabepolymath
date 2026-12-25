@@ -73,10 +73,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לכל סוגי העוף
 - [משרד הבריאות של מינסוטה](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): למה לא שוטפים עוף
-- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה
 - [האוניברסיטה העברית: בטא־קרוטן מגזר חי ומבושל](https://cris.huji.ac.il/en/publications/%CE%B2-carotene-bioavailability-from-differently-processed-carrot-meal/): מחקר הגזר
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה

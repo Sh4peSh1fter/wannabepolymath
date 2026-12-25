@@ -70,9 +70,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: How to roast cabbage](https://www.americastestkitchen.com/articles/7788-how-to-roast-cabbage): cover, then brown
+
+### Health and safety
+
 - [Cabbage cooked lightly and fully, a trial with twelve people](https://www.cambridge.org/core/product/53A08B58EEEB15554919AD9C467CF974/core-reader): what long cooking does
 - [ScienceAlert on the broccoli study](https://www.sciencealert.com/scientists-found-a-new-healthier-way-to-cook-broccoli): where the resting advice comes from
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

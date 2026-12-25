@@ -68,8 +68,13 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Taste: Who really invented avocado toast?](https://tastecooking.com/really-invented-avocado-toast/): Covina, 1920, and Sydney, 1993
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): firm eggs
 - [Purdue University: Eggs on salad](https://www.purdue.edu/newsroom/releases/2015/Q2/study-top-salads-with-eggs-to-better-absorb-vegetables-carotenoids-.html): the study with sixteen men, and who paid
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Taste: Who really invented avocado toast?](https://tastecooking.com/really-invented-avocado-toast/): Covina, 1920, and Sydney, 1993

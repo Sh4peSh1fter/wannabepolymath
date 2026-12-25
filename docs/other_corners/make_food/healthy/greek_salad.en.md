@@ -72,8 +72,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Yahoo Life: Why lettuce doesn't belong in a real Greek salad](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): what goes in a village salad
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: Real Greek salad](https://www.americastestkitchen.com/articles/2453-real-greek-salad): salted tomatoes and soaked onion
+
+### Health and safety
+
 - [Avocado and carotenoids, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): fat and the colours in vegetables
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Yahoo Life: Why lettuce doesn't belong in a real Greek salad](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): what goes in a village salad

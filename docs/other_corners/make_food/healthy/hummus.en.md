@@ -74,12 +74,20 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [New Lines Magazine: The true origins of hummus](https://newlinesmag.com/essays/the-true-origins-of-hummus/): the old Syrian cookbook
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [Yotam Ottolenghi: Hummus](https://ottolenghi.co.uk/recipes/hummus-recipe): baking soda in the soak and in the pot, ice in the machine
-- [Food52: Ottolenghi and Tamimi's basic hummus](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): the half hour of rest
-- [America's Test Kitchen: Baking soda and beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): the three pots
-- [America's Test Kitchen: Hummus, elevated](https://www.americastestkitchen.com/articles/1958-hummus-elevated): garlic in lemon, and the skins
+- [Yotam Ottolenghi and Sami Tamimi, on Food52: Basic hummus](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): the half hour of rest
+- [America's Test Kitchen: Hummus, elevated](https://www.americastestkitchen.com/articles/1958-hummus-elevated): garlic in lemon, and what baking soda does to the skins
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [New Lines Magazine: The true origins of hummus](https://newlinesmag.com/essays/the-true-origins-of-hummus/): the old Syrian cookbook
+- [America's Test Kitchen: Baking soda and beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): the three pots

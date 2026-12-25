@@ -77,9 +77,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Atlanta Journal-Constitution: Just add starch](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): cornstarch in place of pressing
-- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): why you wait before turning
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Kate Williams, Atlanta Journal-Constitution: Spicy fried tofu](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): cornstarch in place of pressing
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): why you wait before turning

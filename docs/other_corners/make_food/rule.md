@@ -15,7 +15,7 @@ Be warm in the words and strict about the facts. Write the way a friend who has 
 1. **Look first.** Read the job card at the end. Read the list of existing recipes, and the full recipe if there is one. If you cannot open the files, ask Sean to paste them. If a page in the folder already follows the format below, read one to match its tone.
 2. **Pitch, then stop.** In about ten short lines, say what you plan, why, and what you are unsure of. For Improve, name the faults that matter and quote the words that are wrong. For New, name the closest existing recipe and say what is really different. Ask only what you cannot settle yourself. If a blank or a loose phrase leaves a choice ("a big pot"), choose, and say what you chose. Then wait for Sean's yes.
    If the job card says "straight through", show the pitch and keep going, with one exception: when a new idea is mostly a dish the collection already has, stop there, say which page, and offer to improve that page or add a variation to it.
-3. **Research.** Collect what you need, with sources, before writing. See "Facts" below.
+3. **Research.** Collect what you need, with sources, before writing. See "Facts" below. For the dish itself, open two or three well reviewed published recipes from different cooks, one of them Israeli if you can. The page "Where the ideas come from" (`healthy/inspiration.en.md`) lists good places to start. Note what they agree on and what ours lacks. Borrow an idea only if it makes the dish better, never the wording, and write down what you borrowed.
 4. **Write the page** in the page format.
 5. **Check it** against the checklist, fix what fails, and give Sean the page and a separate short working note.
 
@@ -81,7 +81,7 @@ Why: a real swap with an amount, for this dish only.
 
 ## Page format
 
-English first, as `name.en.md`, lowercase with underscores. Hebrew is a separate file, `name.he.md`, written after Sean approves the English. Write natural Hebrew, not a word-for-word translation, and use product names found in Israeli shops. Many old recipe files hold the Hebrew under the English: move that text to `name.he.md` before you replace the page, so nothing is lost. For a new dish, also give the line for the recipe index.
+English first, as `name.en.md`, lowercase with underscores. Hebrew is a separate file, `name.he.md`, written after Sean approves the English. Write natural Hebrew, not a word-for-word translation, and use product names found in Israeli shops. The three source groups are called "מתכונים שנתנו השראה", "בריאות ובטיחות" and "בישול וסיפור המנה". Many old recipe files hold the Hebrew under the English: move that text to `name.he.md` before you replace the page, so nothing is lost. For a new dish, also give the line for the recipe index.
 
 ```markdown
 ---
@@ -122,7 +122,18 @@ Energy, protein, carbohydrate, fibre, fat, salt or sodium. Add another only if t
 Empty until Sean cooks it: "Not cooked yet. Notes will go here."
 
 ## Sources
-The eight or fewer that a reader would most want to open, each with a few words on what it supports. A link in the text need not be repeated here. Then one honest line on how the page was made, for example: "Drafted with AI, checked against the sources above, not yet cooked by Sean." Change it to fit what really happened.
+First, one honest line on how the page was made, for example: "Drafted with AI, checked against the sources below, not yet cooked by Sean." Change it to fit what really happened.
+
+Then up to three groups, in this order, ten links at most in all: the ones a reader would most want to open. Give each a few words on what it supports. A link in the text need not be repeated here. Leave out a group that has nothing in it.
+
+### Recipes that inspired it
+Published recipes, or a cook's article about one, that this page really borrowed from. Name the cook or the kitchen, and say what was borrowed. A recipe you only looked at does not go here.
+
+### Health and safety
+Food safety agencies, nutrient facts and studies.
+
+### Cooking and story
+Technique, and where the dish comes from.
 ```
 
 `status:` follows cooking: `seedling` is not cooked yet, `budding` is cooked once, `evergreen` is cooked several times and settled. When you rewrite an old page, set this too.
@@ -136,6 +147,7 @@ The eight or fewer that a reader would most want to open, each with a few words 
 - Spice names are clear. "Chili powder" is a mild blend in some countries and pure hot chili in others.
 - Each safety point above is either in the method or does not apply.
 - Each claim matches its source, and says no more than the source does.
+- Every recipe under "Recipes that inspired it" really gave this page something, and the line says what.
 - Nothing sounds as if somebody cooked it, unless Sean did.
 
 ## The working note (for Sean, not for the site)
