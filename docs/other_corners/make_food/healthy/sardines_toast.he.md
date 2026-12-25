@@ -70,9 +70,14 @@ tags:
 
 ## מקורות
 
-- [Saveur: איך הסרדין הפך לסמל פורטוגלי](https://www.saveur.com/sardine-portuguese-national-icon): נאנט, פורטוגל ומאתיים שנה של קופסאות
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): סרדינים עם העצמות
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): אומגה 3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): באילו מזונות יש אותה
 - [ה־FDA (ארה"ב): המלצות לאכילת דגים](https://www.fda.gov/food/consumers/advice-about-eating-fish): דגים עם פחות כספית
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: איך הסרדין הפך לסמל פורטוגלי](https://www.saveur.com/sardine-portuguese-national-icon): נאנט, פורטוגל ומאתיים שנה של קופסאות

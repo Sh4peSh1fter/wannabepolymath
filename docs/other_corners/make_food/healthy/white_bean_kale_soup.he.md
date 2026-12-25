@@ -74,11 +74,16 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [משרד הבריאות הקנדי: לקטינים בקטניות יבשות](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): למה לא סיר בישול איטי
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-- [America's Test Kitchen: איך משרים שעועית במי מלח](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): ההשריה המלוחה
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): קייל, תרד וחלב
-- [Visit Tuscany: ריבוליטה](https://www.visittuscany.com/en/recipes/ribollita/): הקרובה המפורסמת
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: איך משרים שעועית במי מלח](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): ההשריה המלוחה
+- [Visit Tuscany: ריבוליטה](https://www.visittuscany.com/en/recipes/ribollita/): הקרובה המפורסמת

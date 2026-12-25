@@ -81,9 +81,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה העגבניות מגיעות אחר כך
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): המספר של הבטטה
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה העגבניות מגיעות אחר כך

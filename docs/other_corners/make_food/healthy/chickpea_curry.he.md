@@ -80,11 +80,16 @@ tags:
 
 ## מקורות
 
-- [Rainbow Plant Life: Chickpea curry](https://rainbowplantlife.com/chickpea-curry/): המתכון של נישה וורה, השראה לדף הזה מההתחלה
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [נישה וורה, Rainbow Plant Life: קארי חומוס](https://rainbowplantlife.com/chickpea-curry/): השראה לדף הזה מההתחלה
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [רשות תקני המזון של סקוטלנד: אורז](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): קירור ושמירה של אורז
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאר השאריות
 - [מחקר על תה וברזל, 2017](https://research-portal.uea.ac.uk/en/publications/a-1-h-time-interval-between-a-meal-containing-iron-and-consumptio/): השעה שאחרי הארוחה
 - [ארגון הבריאות העולמי (WHO): תזונה בריאה](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): שומן רווי
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

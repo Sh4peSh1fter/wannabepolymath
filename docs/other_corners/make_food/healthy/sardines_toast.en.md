@@ -70,9 +70,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Saveur: How the sardine became a Portuguese icon](https://www.saveur.com/sardine-portuguese-national-icon): Nantes, Portugal and two centuries of tins
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): fish lower in mercury
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: How the sardine became a Portuguese icon](https://www.saveur.com/sardine-portuguese-national-icon): Nantes, Portugal and two centuries of tins

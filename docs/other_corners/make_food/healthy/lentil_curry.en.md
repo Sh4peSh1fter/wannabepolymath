@@ -78,10 +78,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
-- [America's Test Kitchen: Lentils](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them): which ones hold their shape
 - [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
+- [America's Test Kitchen: Lentils](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them): which ones hold their shape

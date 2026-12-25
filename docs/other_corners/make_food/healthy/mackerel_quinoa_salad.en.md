@@ -74,9 +74,11 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): which mackerel is which
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

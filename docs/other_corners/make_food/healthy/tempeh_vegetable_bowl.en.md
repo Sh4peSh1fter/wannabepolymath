@@ -75,9 +75,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what heat and water do to it
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): the other leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness

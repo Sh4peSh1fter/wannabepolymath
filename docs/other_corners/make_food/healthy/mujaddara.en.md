@@ -81,12 +81,20 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Mujadara](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): the name and the 1226 cookbook
-- [Wikipedia: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): the version with meat
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: Mujaddara](https://www.americastestkitchen.com/recipes/8035-rice-and-lentils-with-crispy-onions-mujaddara): lentils first, then rice
+
+### Health and safety
+
 - [Lentils in place of rice, 2018](https://pubmed.ncbi.nlm.nih.gov/29659967/): the blood sugar study
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the salad
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [SBS Food: Mujadara](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): the name and the 1226 cookbook
+- [Wikipedia: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): the version with meat

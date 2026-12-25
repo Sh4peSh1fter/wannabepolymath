@@ -65,8 +65,13 @@ tags:
 
 ## מקורות
 
-- [About Switzerland: מוזלי](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): ד"ר בירכר־בנר והתפוחים שלו
-- [הרשות האירופית לבטיחות מזון (EFSA): בטא־גלוקן משיבולת שועל וכולסטרול](https://www.efsa.europa.eu/en/efsajournal/pub/1885): כמה ביום
-- [Öko-Test: למה קיווי עושה את היוגורט מריר](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (בגרמנית)
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בריאות ובטיחות
+
+- [הרשות האירופית לבטיחות מזון (EFSA): בטא־גלוקן משיבולת שועל וכולסטרול](https://www.efsa.europa.eu/en/efsajournal/pub/1885): כמה ביום
+
+### בישול וסיפור המנה
+
+- [About Switzerland: מוזלי](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): ד"ר בירכר־בנר והתפוחים שלו
+- [Öko-Test: למה קיווי עושה את היוגורט מריר](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (בגרמנית)

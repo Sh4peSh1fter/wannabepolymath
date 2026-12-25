@@ -81,10 +81,12 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry and leftovers
 - [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
 - [Metals in animal bone broths, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136): how little calcium comes out of bones
 - [University of Nebraska: Mother approved, doctor tested](https://www.unmc.edu/newsroom/2000/10/17/mother-approved-doctor-tested/): the chicken soup experiment
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

@@ -81,11 +81,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Times of Israel: Cholent and hamin](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): the overnight stew
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): the soak and the 30-minute boil
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): slow cookers and canned beans
-- [Popular Science: A guide to braising](https://www.popsci.com/story/diy/basic-braising-guide/): what browning does, and doesn't
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): reheating
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Times of Israel: Cholent and hamin](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): the overnight stew
+- [Popular Science: A guide to braising](https://www.popsci.com/story/diy/basic-braising-guide/): what browning does, and doesn't

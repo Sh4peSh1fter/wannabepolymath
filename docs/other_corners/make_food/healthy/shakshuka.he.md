@@ -77,11 +77,19 @@ tags:
 
 ## מקורות
 
-- [The Irish Times: שקשוקה](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): השם, והדרך שהיא עשתה
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [America's Test Kitchen: ביצים ברוטב בסגנון צפון אפריקה](https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs): רוטב על החלבונים, ומכסה
 - [אוניברסיטת אוקלהומה סטייט: שקשוקה ירוקה](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): כמה זמן הביצים צריכות עם מכסה
+
+### בריאות ובטיחות
+
 - [מינהל המזון והתרופות האמריקאי (FDA): בטיחות ביצים](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): חלבון וחלמון מוצקים
 - [מחקר על עגבניות, שמן זית וליקופן, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): מחקר קטן עם 23 משתתפים
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [The Irish Times: שקשוקה](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): השם, והדרך שהיא עשתה

@@ -75,10 +75,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Why I love fakes](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): the name, the oil and the vinegar
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [SBS Food: Fakes, a Greek family's lentil soup](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): the name, and the oil and vinegar at the end
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 - [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait

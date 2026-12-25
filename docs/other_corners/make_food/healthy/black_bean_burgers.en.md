@@ -75,8 +75,13 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Pittsburgh Post-Gazette, in The Columbian](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): J. Kenji López-Alt's oven-dried beans, the idea this page is built on
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [J. Kenji López-Alt, in The Columbian: Black bean burgers](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): drying the beans in the oven, the idea this page is built on
+
+### Health and safety
+
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): how long they keep
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

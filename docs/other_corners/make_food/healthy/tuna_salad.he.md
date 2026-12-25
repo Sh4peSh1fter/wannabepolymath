@@ -73,8 +73,10 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [ה־FDA (ארה"ב): המלצות לאכילת דגים](https://www.fda.gov/food/consumers/advice-about-eating-fish): טונה בהירה, אלבקור וכמה מנות בשבוע
 - [הסוכנות הקנדית לפיקוח על המזון: הרעלת סקומברואיד](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): היסטמין, ולמה שומרים דגים בקור
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): ביצים קשות
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

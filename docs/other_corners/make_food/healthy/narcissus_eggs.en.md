@@ -83,13 +83,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-1. [FDA: egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety). Firm yolks, and 2 hours at most out of the fridge.
-2. [UK government: chilling food](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Leftovers within 2 days.
-3. [NHS: foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/). Well-cooked eggs, pasteurised soft cheese.
-4. [Calcium absorbability from spinach](https://pubmed.ncbi.nlm.nih.gov/3354496/). The spinach and milk comparison.
-5. [Eggs and carotenoid absorption, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4480671). The salad study.
-6. [Hami Sharafi: Nargesi-e Esfenaj](https://hamisharafi.com/free-recipes/nargesi-e-esfenaj). The Persian dish, its name, and cooking off the water.
-7. [Daniel Newman: Andalusian Narjisiyya](https://eatlikeasultan.com/andalusian-narjisiyya/). The medieval relative.
-8. [Oklahoma State University: Green Shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html). Egg timing under a lid.
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Recipes that inspired it
+
+- [Hami Sharafi: Nargesi-e Esfenaj](https://hamisharafi.com/free-recipes/nargesi-e-esfenaj): the Persian dish, its name, and cooking off the water
+- [Oklahoma State University: Green shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): egg timing under a lid
+
+### Health and safety
+
+- [FDA: egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): firm yolks, and 2 hours at most out of the fridge
+- [UK government: chilling food](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers within 2 days
+- [NHS: foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/): well-cooked eggs, pasteurised soft cheese
+- [Calcium absorbability from spinach](https://pubmed.ncbi.nlm.nih.gov/3354496/): the spinach and milk comparison
+- [Eggs and carotenoid absorption, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4480671): the salad study
+
+### Cooking and story
+
+- [Daniel Newman: Andalusian Narjisiyya](https://eatlikeasultan.com/andalusian-narjisiyya/): the medieval relative

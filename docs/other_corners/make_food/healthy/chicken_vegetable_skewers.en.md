@@ -75,10 +75,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Blanche Shaheen, Arab America: Shish tawook](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): the name, and the yogurt marinade in "Make it yours"
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinade, plates and raw meat
-- [Food Network: How to assemble and cook kebabs](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): soaking sticks and leaving gaps
-- [Arab America: Shish tawook](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): the name and the classic marinade
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): peppers, and what heat does
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to assemble and cook kebabs](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): soaking sticks and leaving gaps

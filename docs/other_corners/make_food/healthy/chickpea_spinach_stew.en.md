@@ -77,10 +77,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen: Espinacas con garbanzos](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): the dish itself, and the fried bread you can add
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [America's Test Kitchen: Southern Spain's best-kept secret](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): the dish and the fried bread
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): spinach against milk
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): iron and heat
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

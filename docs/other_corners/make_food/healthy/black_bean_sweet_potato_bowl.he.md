@@ -73,10 +73,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [מחקר על אבוקדו וקרוטנואידים, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): המחקר עם הסלסה
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): מירקות כתומים לוויטמין A
-- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה
 - [עלון התזונה של אוניברסיטת טאפטס: שטיפת שעועית משומרת](https://www.nutritionletter.tufts.edu/?p=379): 41% פחות נתרן
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה

@@ -73,10 +73,18 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
 - [America's Test Kitchen: בריאם](https://www.americastestkitchen.com/articles/3479-briam-is-for-evoo-lovers): תבשיל הירקות היווני שהמתכון נשען עליו
+
+### בריאות ובטיחות
+
 - [הסוכנות הקנדית לפיקוח על המזון: הרעלת סקומברואיד](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): היסטמין, ולמה שומרים דגים בקור
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): דגים ב־63 מעלות, ומה המזלג אמור לעשות
-- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה

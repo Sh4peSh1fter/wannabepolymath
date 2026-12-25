@@ -77,11 +77,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Saveur: Cuban-style black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): the sofrito
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 - [Black bean processing study, 2008](https://pubmed.ncbi.nlm.nih.gov/18298732/): what ends up in the water
-- [Saveur: Cuban-style black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): the sofrito
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the lime helps
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.

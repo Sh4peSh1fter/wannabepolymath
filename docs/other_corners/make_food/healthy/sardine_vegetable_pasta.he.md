@@ -77,10 +77,15 @@ tags:
 
 ## מקורות
 
-- [ויקיפדיה: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): המנה מפלרמו
-- [America's Test Kitchen: מי פסטה](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): מה העמילן עושה
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): סרדינים עם העצמות
-- [Milk Street: פסטה מחיטה מלאה בקלבריה](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): פסטה חזקה, רוטב חזק
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [ויקיפדיה: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): המנה מפלרמו
+- [America's Test Kitchen: מי פסטה](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): מה העמילן עושה
+- [Milk Street: פסטה מחיטה מלאה בקלבריה](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): פסטה חזקה, רוטב חזק

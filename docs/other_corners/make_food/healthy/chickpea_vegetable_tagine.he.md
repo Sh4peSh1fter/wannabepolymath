@@ -81,9 +81,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
-- [Food Network: What is a tagine?](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): הסיר, המכסה והשם
 - [ארגון הבריאות העולמי (WHO): תזונה בריאה](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): 25 גרם סיבים ביום
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Food Network: What is a tagine?](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): הסיר, המכסה והשם

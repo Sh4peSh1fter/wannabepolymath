@@ -74,10 +74,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): the Incas' name for it
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked grains
 - [Tufts nutrition letter: Combining proteins](https://www.nutritionletter.tufts.edu/?p=1946): why "complete" matters less than you think
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): the Incas' name for it
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste

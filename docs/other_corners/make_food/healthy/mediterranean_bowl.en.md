@@ -74,9 +74,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): walnuts and rose hips
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): salt
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked grains
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): walnuts and rose hips

@@ -74,10 +74,15 @@ tags:
 
 ## מקורות
 
-- [The Forward: עדשים בתנ"ך ובקערה](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): העסקה הגרועה של עשו
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ברזל](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) ו[ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): למה לימון
 - [NCCIH (המרכז לבריאות משלימה בארה"ב): כורכום](https://www.nccih.nih.gov/health/turmeric): מה ידוע ומה לא
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [The Forward: עדשים בתנ"ך ובקערה](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): העסקה הגרועה של עשו

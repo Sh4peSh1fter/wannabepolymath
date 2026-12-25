@@ -77,11 +77,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Irish Times: Shakshuka](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): the name, and how it travelled
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: North African-style poached eggs](https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs): sauce over the whites, and the lid
 - [Oklahoma State University: Green shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): egg timing under a lid
+
+### Health and safety
+
 - [FDA: Egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): firm whites and yolks
 - [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Irish Times: Shakshuka](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): the name, and how it travelled

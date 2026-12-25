@@ -77,11 +77,16 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [Saveur: שעועית שחורה בסגנון קובני](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): הסופריטו
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
 - [משרד הבריאות הקנדי: לקטינים בקטניות יבשות](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): למה לא סיר בישול איטי
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 - [מחקר על עיבוד שעועית שחורה, 2008](https://pubmed.ncbi.nlm.nih.gov/18298732/): מה עובר למים
-- [Saveur: שעועית שחורה בסגנון קובני](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): הסופריטו
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ברזל](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) ו[ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): למה הליים עוזר
-
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.

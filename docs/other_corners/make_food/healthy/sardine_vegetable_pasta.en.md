@@ -77,10 +77,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Wikipedia: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): the dish from Palermo
-- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
-- [Milk Street: Wholewheat pasta in Calabria](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): strong pasta, strong sauce
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Wikipedia: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): the dish from Palermo
+- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+- [Milk Street: Wholewheat pasta in Calabria](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): strong pasta, strong sauce

@@ -75,8 +75,13 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
-- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): the colour and the egg smell
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): the colour and the egg smell

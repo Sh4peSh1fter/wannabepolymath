@@ -75,10 +75,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Google Arts & Culture: 400 years of tempeh](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): its first mention, in Java
-- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/): the table with tempeh in it
-- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Google Arts & Culture: 400 years of tempeh](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): its first mention, in Java
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok

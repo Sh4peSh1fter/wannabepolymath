@@ -73,9 +73,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): דגים ב־63 מעלות, ומה המזלג אמור לעשות
-- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה
 - [מינהל המזון והתרופות האמריקאי (FDA): עצות על אכילת דגים](https://www.fda.gov/food/consumers/advice-about-eating-fish): כספית, ומי צריך לספור מנות
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: איך צולים כל ירק](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): אדים, רווחים והשחמה

@@ -72,9 +72,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Wikipedia: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): Helen Corbitt and the joke in the name
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [Tufts nutrition letter: Combining proteins](https://www.nutritionletter.tufts.edu/?p=1946): beans, rice and no rush
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Wikipedia: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): Helen Corbitt and the joke in the name

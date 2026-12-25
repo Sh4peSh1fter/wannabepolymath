@@ -73,9 +73,14 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): דגים ב־63 מעלות, ומה המזלג אמור לעשות
-- [כלל עשר הדקות לדגים, עם הסבר](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): עובי וזמן
 - [עגבניות, שמן זית וליקופן, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): מחקר קטן של 23 אנשים
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [כלל עשר הדקות לדגים, עם הסבר](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): עובי וזמן

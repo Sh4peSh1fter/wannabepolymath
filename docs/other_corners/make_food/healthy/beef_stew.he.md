@@ -81,11 +81,16 @@ tags:
 
 ## מקורות
 
-- [The Times of Israel: צ'ולנט וחמין](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): התבשיל של כל הלילה
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [מינהל המזון והתרופות האמריקאי (FDA): רעלנים טבעיים במזון](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): ההשריה ו־30 דקות הרתיחה
 - [משרד הבריאות הקנדי: לקטינים בקטניות יבשות](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): סירים לבישול איטי ושעועית משומרת
-- [Popular Science: מדריך לבישול ארוך](https://www.popsci.com/story/diy/basic-braising-guide/): מה השחמה עושה, ומה לא
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): חימום חוזר
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): קירור ושמירת שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [The Times of Israel: צ'ולנט וחמין](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): התבשיל של כל הלילה
+- [Popular Science: מדריך לבישול ארוך](https://www.popsci.com/story/diy/basic-braising-guide/): מה השחמה עושה, ומה לא

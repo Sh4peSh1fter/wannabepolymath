@@ -75,8 +75,13 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): סידן](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): טופו שמכינים עם סידן גופרתי
-- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): הצבע וריח הביצה
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): הצבע וריח הביצה

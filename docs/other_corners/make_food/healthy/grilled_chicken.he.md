@@ -75,10 +75,15 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74 מעלות לכל סוגי העוף
 - [מינהל המזון והתרופות האמריקאי (FDA): יסודות הברביקיו](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): משרים במקרר, שומרים קצת בצד, ולא משתמשים שוב במרינדה
 - [משרד הבריאות של מינסוטה](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): למה לא שוטפים עוף
 - [המכון הלאומי לסרטן בארה"ב: כימיקלים בבשר מבושל](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet): מה ידוע, מה לא, ואיך מפחיתים אותם
-- [America's Test Kitchen: מיתוסים על מרינדות](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): כמה עמוק מרינדה נכנסת
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: מיתוסים על מרינדות](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): כמה עמוק מרינדה נכנסת

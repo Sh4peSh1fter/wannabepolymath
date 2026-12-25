@@ -74,10 +74,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Great British Chefs: How to cook mackerel](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel): freshness and dry skin
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Great British Chefs: How to cook mackerel](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel): freshness and dry skin

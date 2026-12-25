@@ -74,9 +74,14 @@ tags:
 
 ## מקורות
 
-- [America's Test Kitchen: מי פסטה](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): מה העמילן עושה
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [ארגון הבריאות העולמי (WHO): תזונה בריאה](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): סיבים
 - [רשות התקנים האוסטרלית והניו זילנדית למזון: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): קירור פסטה מבושלת
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [America's Test Kitchen: מי פסטה](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): מה העמילן עושה

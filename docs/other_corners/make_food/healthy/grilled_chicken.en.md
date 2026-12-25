@@ -75,10 +75,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinate in the fridge, set some aside, never reuse it
 - [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
 - [National Cancer Institute: Chemicals in cooked meat](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet): what is known, what is not, and how to lower them
-- [America's Test Kitchen: Marinating myths](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): how deep a marinade goes
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: Marinating myths](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): how deep a marinade goes

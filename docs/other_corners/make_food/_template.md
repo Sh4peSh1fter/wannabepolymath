@@ -36,4 +36,15 @@ Energy, protein, carbohydrate, fibre, fat, salt or sodium. Add another only if t
 Empty until Sean cooks it: "Not cooked yet. Notes will go here."
 
 ## Sources
-The eight or fewer that a reader would most want to open, each with a few words on what it supports. A link in the text need not be repeated here. Then one honest line on how the page was made, for example: "Drafted with AI, checked against the sources above, not yet cooked by Sean." Change it to fit what really happened.
+First, one honest line on how the page was made, for example: "Drafted with AI, checked against the sources below, not yet cooked by Sean." Change it to fit what really happened.
+
+Then up to three groups, in this order, ten links at most in all: the ones a reader would most want to open. Give each a few words on what it supports. A link in the text need not be repeated here. Leave out a group that has nothing in it.
+
+### Recipes that inspired it
+Published recipes, or a cook's article about one, that this page really borrowed from. Name the cook or the kitchen, and say what was borrowed. A recipe you only looked at does not go here.
+
+### Health and safety
+Food safety agencies, nutrient facts and studies.
+
+### Cooking and story
+Technique, and where the dish comes from.

@@ -68,8 +68,13 @@ tags:
 
 ## מקורות
 
-- [Taste: מי באמת המציא את טוסט האבוקדו?](https://tastecooking.com/really-invented-avocado-toast/): קובינה, 1920, וסידני, 1993
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### בריאות ובטיחות
+
 - [FoodSafety.gov (ארה"ב): טמפרטורות בישול בטוחות](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): ביצים יציבות
 - [אוניברסיטת פרדו: ביצים על סלט](https://www.purdue.edu/newsroom/releases/2015/Q2/study-top-salads-with-eggs-to-better-absorb-vegetables-carotenoids-.html): המחקר עם שישה עשר הגברים, ומי שילם
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Taste: מי באמת המציא את טוסט האבוקדו?](https://tastecooking.com/really-invented-avocado-toast/): קובינה, 1920, וסידני, 1993

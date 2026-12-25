@@ -74,10 +74,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Forward: Lentils in the Bible and the bowl](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): Esau's bad deal
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why lemon
 - [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Forward: Lentils in the Bible and the bowl](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): Esau's bad deal

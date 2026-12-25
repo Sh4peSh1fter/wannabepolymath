@@ -81,13 +81,21 @@ tags:
 
 ## מקורות
 
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [America's Test Kitchen, דרך AP: צ'ילי משעועית שחורה](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): הרבה בצל ותבלינים מטוגנים היטב במקום העומק של הבשר
+
+### בריאות ובטיחות
+
 - [מינהל המזון והתרופות האמריקאי (FDA): רעלנים טבעיים במזון](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): ההשריה ו־30 דקות הרתיחה
 - [משרד הבריאות הקנדי: לקטינים בקטניות יבשות](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): שפיכת מי ההשריה, סירים לבישול איטי ושעועית משומרת
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): קירור ושמירת שאריות
 - [המכונים הלאומיים לבריאות בארה"ב (NIH): ויטמין C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): ברזל מהצומח, ומה חום עושה
 - [עלון התזונה של אוניברסיטת טאפטס](https://www.nutritionletter.tufts.edu/?p=1946): למה לא חייבים לשלב חלבונים באותה ארוחה
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): עגבניות מאטות את השעועית
-- [America's Test Kitchen, דרך AP](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): הרבה בצל ותבלינים מטוגנים היטב במקום העומק של הבשר
-- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): מלכות הצ'ילי
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): עגבניות מאטות את השעועית
+- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): מלכות הצ'ילי

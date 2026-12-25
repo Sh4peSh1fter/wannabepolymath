@@ -75,10 +75,18 @@ tags:
 
 ## מקורות
 
-- [SBS Food: Why I love fakes](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): השם, השמן והחומץ
+הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמטה. עדיין לא בושל.
+
+### מתכונים שנתנו השראה
+
+- [SBS Food: פאקס, מרק העדשים של משפחה יוונית](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): השם, והשמן והחומץ בסוף
+
+### בריאות ובטיחות
+
 - [המכון הפדרלי הגרמני להערכת סיכונים (BfR): לקטינים במזון מהצומח](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): להשרות, להחליף מים, להרתיח 30 דקות
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה כל מה שחומצי מחכה
 - [עגבניות, שמן זית וליקופן, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): מחקר קטן של 23 אנשים
 - [ממשלת בריטניה: קירור, הקפאה והפשרה](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): שאריות
 
-הטיוטה נכתבה בעזרת AI ונבדקה מול המקורות שלמעלה. עדיין לא בושל.
+### בישול וסיפור המנה
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): למה כל מה שחומצי מחכה

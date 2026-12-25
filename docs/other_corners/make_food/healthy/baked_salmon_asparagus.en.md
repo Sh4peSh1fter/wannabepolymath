@@ -71,10 +71,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [America's Test Kitchen: That white stuff on salmon](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): albumin and salt
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): where they are, and what is and isn't known
 - [NIH: Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/): salmon among the foods that have it
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: That white stuff on salmon](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): albumin and salt

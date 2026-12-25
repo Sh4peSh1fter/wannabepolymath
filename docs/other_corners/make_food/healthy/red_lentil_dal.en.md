@@ -77,10 +77,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Tadka](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): what it is and when it goes in
-- [Daily Meal: Why red lentils cook faster](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): no skin, split in half
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [SBS Food: Tadka](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): what it is and when it goes in
+- [Daily Meal: Why red lentils cook faster](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): no skin, split in half
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait

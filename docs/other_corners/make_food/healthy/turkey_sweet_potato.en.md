@@ -75,10 +75,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for minced poultry
 - [USDA: Is pink turkey meat safe?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): why colour is not enough
 - [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): the sweet potato number
-- [Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): the battle-axe
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): the battle-axe
