@@ -62,3 +62,6 @@ Everyday recipes with beans, fish, chicken, grains and plenty of vegetables. Eac
 - [Black Bean and Vegetable Soup](./black_bean_vegetable_soup.md)
 - [Baked Fish with Vegetables](./baked_fish_vegetables.md)
 - [Narcissus Eggs with Leeks and Spinach](./narcissus_eggs.en.md)
+- [Shakshuka](./shakshuka.md)
+- [Hummus from Scratch](./hummus.md)
+- [Mujaddara (Lentils and Rice with Dark Onions)](./mujaddara.md)

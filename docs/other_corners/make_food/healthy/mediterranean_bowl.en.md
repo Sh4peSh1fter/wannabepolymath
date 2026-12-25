@@ -28,7 +28,7 @@ A salad you can eat with a spoon, and hardly any cooking: boiling water over bul
 - 20 g parsley or mint (a small bunch), chopped
 - 40 g (3 tablespoons) olive oil
 - ½ teaspoon black pepper
-- 300 g hummus, bought or your own
+- 300 g hummus, bought or [your own](./hummus.md)
 - 80 g olives, pitted
 - 150 g feta
 
