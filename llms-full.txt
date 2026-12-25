@@ -31770,6 +31770,8 @@ with a full table of contents in the sidebar.
 
 Everyday recipes with beans, fish, chicken, grains and plenty of vegetables. Each page tells you how to cook it, why it works, and what is in a portion, with links to where the facts come from. "Not cooked yet" on a page means exactly that.
 
+**[Where the ideas come from](./inspiration.md):** the people, podcasts, researchers and cooks behind these recipes, and what each one is good for.
+
 - [Overnight Oats](./overnight_oats.md)
 - [Roasted Cabbage with Tahini, Sumac, and Fresh Herbs](./roasted_cabbage.md)
 - [Collagen Yogurt with Kiwi](./collagen_yogurt_kiwi.md)
@@ -31894,13 +31896,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 - [Hebrew University: beta-carotene from raw and cooked carrots](https://cris.huji.ac.il/en/publications/%CE%B2-carotene-bioavailability-from-differently-processed-carrot-meal/): the carrot study
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 
 ## Baked Cod with Sweet Potato
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/baked_cod_sweet_potato/ -->
@@ -31970,12 +31977,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): mercury, and who should count servings
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
 
 ## Baked Fish with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/baked_fish_vegetables/ -->
@@ -32046,12 +32058,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
 - [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The 10-minute rule for fish, explained](https://www.aol.com/articles/10-minute-rule-cooking-fish-162500832.html): thickness and time
 
 ## Baked Salmon with Asparagus
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/baked_salmon_asparagus/ -->
@@ -32120,13 +32137,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [America's Test Kitchen: That white stuff on salmon](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): albumin and salt
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): where they are, and what is and isn't known
 - [NIH: Vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/): salmon among the foods that have it
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: That white stuff on salmon](https://www.americastestkitchen.com/articles/3158-two-tricks-to-rid-salmon-of-that-white-stuff): albumin and salt
 
 ## Beef Stew with Red Beans, Wheat, and Root Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/beef_stew/ -->
@@ -32205,14 +32227,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Times of Israel: Cholent and hamin](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): the overnight stew
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): the soak and the 30-minute boil
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): slow cookers and canned beans
-- [Popular Science: A guide to braising](https://www.popsci.com/story/diy/basic-braising-guide/): what browning does, and doesn't
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): reheating
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Times of Israel: Cholent and hamin](https://www.timesofisrael.com/ancient-jewish-dish-of-cholent-is-now-a-melting-pot-of-israeli-cuisine/): the overnight stew
+- [Popular Science: A guide to braising](https://www.popsci.com/story/diy/basic-braising-guide/): what browning does, and doesn't
 
 ## Black Bean Burgers
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/black_bean_burgers/ -->
@@ -32285,11 +32312,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Pittsburgh Post-Gazette, in The Columbian](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): J. Kenji López-Alt's oven-dried beans, the idea this page is built on
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [J. Kenji López-Alt, in The Columbian: Black bean burgers](https://www.columbian.com/news/2022/may/11/black-bean-burger-recipe-gets-the-mush-out/): drying the beans in the oven, the idea this page is built on
+
+### Health and safety
+
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): how long they keep
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Black Bean and Corn Salad
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/black_bean_corn/ -->
@@ -32359,12 +32391,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Wikipedia: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): Helen Corbitt and the joke in the name
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [Tufts nutrition letter: Combining proteins](https://www.nutritionletter.tufts.edu/?p=1946): beans, rice and no rush
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Wikipedia: Texas caviar](https://en.wikipedia.org/wiki/Texas_caviar): Helen Corbitt and the joke in the name
 
 ## Black Bean and Sweet Potato Bowl
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/black_bean_sweet_potato_bowl/ -->
@@ -32435,13 +32472,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Avocado and carotenoids, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): the salsa study
 - [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): from orange vegetables to vitamin A
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 - [Tufts nutrition letter: Rinsing canned beans](https://www.nutritionletter.tufts.edu/?p=379): 41% less sodium
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 
 ## Black Bean and Vegetable Soup
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/black_bean_vegetable_soup/ -->
@@ -32516,14 +32558,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Saveur: Cuban-style black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): the sofrito
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 - [Black bean processing study, 2008](https://pubmed.ncbi.nlm.nih.gov/18298732/): what ends up in the water
-- [Saveur: Cuban-style black beans](https://www.saveur.com/article/Recipes/Cuban-Style-Black-Beans/): the sofrito
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the lime helps
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Chicken and Barley Soup
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chicken_barley_soup/ -->
@@ -32598,12 +32645,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry and leftovers
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
 - [EFSA: Barley beta-glucans and blood cholesterol](https://efsa.europa.eu/en/efsajournal/pub/2471): the 3 g a day
-- [My Jewish Learning: Mushroom barley soup](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/): krupnik and the proverb
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [My Jewish Learning: Mushroom barley soup](https://www.myjewishlearning.com/the-nosher/the-surprising-jewish-history-of-mushroom-barley-soup/): krupnik and the proverb
 
 ## Chicken and Brown Rice Bowl
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chicken_brown_rice_bowl/ -->
@@ -32676,12 +32728,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): one hour to cool, 24 hours to eat
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [Cleveland Clinic: Arsenic in rice](https://health.clevelandclinic.org/arsenic-in-rice): brown rice, and cooking in lots of water
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): heat, water and steaming
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Chicken and Vegetable Skewers
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chicken_vegetable_skewers/ -->
@@ -32754,13 +32808,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Blanche Shaheen, Arab America: Shish tawook](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): the name, and the yogurt marinade in "Make it yours"
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinade, plates and raw meat
-- [Food Network: How to assemble and cook kebabs](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): soaking sticks and leaving gaps
-- [Arab America: Shish tawook](https://www.arabamerica.com/shish-tawook-the-chicken-kebab-that-conquered-the-levant-and-our-taste-buds): the name and the classic marinade
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): peppers, and what heat does
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to assemble and cook kebabs](https://www.foodnetwork.com/how-to/articles/how-to-assemble-and-cook-kebabs-a-step-by-step-guide): soaking sticks and leaving gaps
 
 ## Chicken and Vegetable Soup
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chicken_vegetable_soup/ -->
@@ -32839,13 +32901,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry and leftovers
 - [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
 - [Metals in animal bone broths, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136): how little calcium comes out of bones
 - [University of Nebraska: Mother approved, doctor tested](https://www.unmc.edu/newsroom/2000/10/17/mother-approved-doctor-tested/): the chicken soup experiment
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Chickpea Curry with Brown Rice
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chickpea_curry/ -->
@@ -32923,14 +32987,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Rainbow Plant Life: Chickpea curry](https://rainbowplantlife.com/chickpea-curry/): Nisha Vora's recipe, an inspiration for this page from the start
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Nisha Vora, Rainbow Plant Life: Chickpea curry](https://rainbowplantlife.com/chickpea-curry/): an inspiration for this page from the start
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): the rest of the leftovers
 - [Tea and iron study, 2017](https://research-portal.uea.ac.uk/en/publications/a-1-h-time-interval-between-a-meal-containing-iron-and-consumptio/): the hour after dinner
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): saturated fat
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Chickpea and Spinach Stew
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chickpea_spinach_stew/ -->
@@ -33005,13 +33074,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen: Espinacas con garbanzos](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): the dish itself, and the fried bread you can add
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [America's Test Kitchen: Southern Spain's best-kept secret](https://www.americastestkitchen.com/articles/2939-southern-spain-s-best-kept-secret): the dish and the fried bread
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): spinach against milk
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): iron and heat
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Chickpea and Vegetable Curry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chickpea_vegetable_curry/ -->
@@ -33090,12 +33164,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why tomatoes come later
 - [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): the sweet potato number
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why tomatoes come later
 
 ## Chickpea and Vegetable Tagine
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/chickpea_vegetable_tagine/ -->
@@ -33174,12 +33253,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [Food Network: What is a tagine?](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): the pot, the lid and the name
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): 25 g of fibre a day
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: What is a tagine?](https://www.foodnetwork.com/how-to/packages/shopping/articles/what-is-a-tagine): the pot, the lid and the name
 
 ## Collagen Yogurt with Kiwi
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/collagen_yogurt_kiwi/ -->
@@ -33238,12 +33322,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NutraIngredients: The 2025 review, and what the industry says](https://nutraingredients.com/Article/2025/08/26/industry-reacts-to-meta-analysis-concluding-collagen-supplements-show-no-proven-benefit-for-skin-aging): both sides in one place
 - [ScienceAlert: The 2026 review](https://www.sciencealert.com/collagen-supplements-may-offer-real-benefits-large-review-suggests): small gains, weak studies
-- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): kiwi, and what the vitamin does
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
 
 ## Egg and Avocado Toast
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/egg_avocado_toast/ -->
@@ -33309,11 +33398,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Taste: Who really invented avocado toast?](https://tastecooking.com/really-invented-avocado-toast/): Covina, 1920, and Sydney, 1993
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): firm eggs
 - [Purdue University: Eggs on salad](https://www.purdue.edu/newsroom/releases/2015/Q2/study-top-salads-with-eggs-to-better-absorb-vegetables-carotenoids-.html): the study with sixteen men, and who paid
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Taste: Who really invented avocado toast?](https://tastecooking.com/really-invented-avocado-toast/): Covina, 1920, and Sydney, 1993
 
 ## Greek Salad with Feta and Olives
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/greek_salad/ -->
@@ -33383,11 +33477,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Yahoo Life: Why lettuce doesn't belong in a real Greek salad](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): what goes in a village salad
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: Real Greek salad](https://www.americastestkitchen.com/articles/2453-real-greek-salad): salted tomatoes and soaked onion
+
+### Health and safety
+
 - [Avocado and carotenoids, 2005](https://researchportal.lih.lu/en/publications/carotenoid-absorption-from-salad-and-salsa-by-humans-is-enhanced-/): fat and the colours in vegetables
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Yahoo Life: Why lettuce doesn't belong in a real Greek salad](https://www.yahoo.com/lifestyle/articles/why-lettuce-doesn-t-belong-150000155.html): what goes in a village salad
 
 ## Grilled Chicken with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/grilled_chicken/ -->
@@ -33460,13 +33562,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [FDA: Barbecue basics](https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness): marinate in the fridge, set some aside, never reuse it
 - [Minnesota Department of Health](https://www.health.mn.gov/people/foodsafety/clean/dontwashchix.html): why not to wash chicken
 - [National Cancer Institute: Chemicals in cooked meat](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet): what is known, what is not, and how to lower them
-- [America's Test Kitchen: Marinating myths](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): how deep a marinade goes
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: Marinating myths](https://www.americastestkitchen.com/how-tos/5562-marinating-myths): how deep a marinade goes
 
 ## Hummus from Scratch
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/hummus/ -->
@@ -33538,15 +33645,88 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [New Lines Magazine: The true origins of hummus](https://newlinesmag.com/essays/the-true-origins-of-hummus/): the old Syrian cookbook
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [Yotam Ottolenghi: Hummus](https://ottolenghi.co.uk/recipes/hummus-recipe): baking soda in the soak and in the pot, ice in the machine
-- [Food52: Ottolenghi and Tamimi's basic hummus](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): the half hour of rest
-- [America's Test Kitchen: Baking soda and beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): the three pots
-- [America's Test Kitchen: Hummus, elevated](https://www.americastestkitchen.com/articles/1958-hummus-elevated): garlic in lemon, and the skins
+- [Yotam Ottolenghi and Sami Tamimi, on Food52: Basic hummus](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): the half hour of rest
+- [America's Test Kitchen: Hummus, elevated](https://www.americastestkitchen.com/articles/1958-hummus-elevated): garlic in lemon, and what baking soda does to the skins
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [New Lines Magazine: The true origins of hummus](https://newlinesmag.com/essays/the-true-origins-of-hummus/): the old Syrian cookbook
+- [America's Test Kitchen: Baking soda and beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): the three pots
+
+## Where the Ideas Come From
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/inspiration/ -->
+
+# Where the ideas come from
+
+The people, places and pages behind [these recipes](./index.en.md), and a few worth following for their own sake. Being on this list doesn't mean being right about everything. Where somebody sells something or has a tie to a company, it says so, because that's worth knowing before you take advice about dinner.
+
+## Official sources, the ones used most
+
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Why leftovers here get 48 hours. It's behind 47 of the recipes.
+- [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). When chicken, fish and eggs are really done.
+- [US National Institutes of Health: nutrient fact sheets](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). One long, dry, excellent page per vitamin and mineral. This link opens the one on iron.
+- [German Federal Institute for Risk Assessment: Lectins](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Why the beans get soaked and boiled so strictly.
+- [Efshari Bari, Israel's Ministry of Health](https://efsharibari.health.gov.il/eat-healthy/) (in Hebrew). National food advice, shopping tips and simple recipes.
+
+## People and podcasts to follow
+
+- [Yarden Ovadia, ירדן עובדיה](https://jordan-rd.co.il/) (in Hebrew). A clinical dietitian who writes recipes and explains studies without panic. Start with [the recipes](https://jordan-rd.co.il/recipes/). *Good to know: runs a paid clinic, and the recommended products page uses affiliate links, which it says openly.*
+- [עכשיו זה מדעי](https://open.spotify.com/show/1VOgsNt1J3N2SkXhQpDsRq) (in Hebrew, "Now it's scientific"). A nutrition and fitness podcast by Gali Kariv and Yarden Ovadia, sorting headlines and myths from evidence.
+- [אוכלים את הראש](https://atid.podbean.com) (in Hebrew). The podcast of Atid, the Israeli dietitians' association, hosted by clinical dietitian Netta Kailler.
+- [Nutrition Made Simple, Gil Carvalho](https://podcasts.apple.com/us/podcast/nutrition-made-simple/id6796605817). Calm episodes that weigh the evidence on one question at a time. Says it has no sponsors or industry ties.
+- [Sigma Nutrition Radio, Danny Lennon](https://sigmanutrition.libsyn.com/). Weekly talks with researchers. The most technical one here.
+
+## Researchers
+
+- [Iris Shai, Ben-Gurion University](https://cris.bgu.ac.il/en/persons/iris-shai/). Long trials of whole eating patterns, like the Mediterranean diet, and not single nutrients. *Good to know: [a 2022 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8908597) lists advising the company Hinoman, and the California Walnuts Commission among its funders.*
+- [Eran Segal, Weizmann Institute](https://weizmann.ac.il/lsc/lab/prof-eran-segal). Why the same food affects people differently. *Good to know: [a 2022 trial](https://weizmann.elsevierpure.com/ws/portalfiles/portal/103840511/es_JAMANetwork_EffectofaPersonalizedDiet_PV_2022.pdf) found that a personalised diet didn't bring more weight loss than a low-fat one. It also lists consulting for a company called DayTwo.*
+- [Kevin Hall](https://undark.org/2025/09/19/interview-food-intelligence/). Ran the 2019 trial in which people ate about 500 more calories a day on ultra-processed food. This interview explains it well.
+- [Christopher Gardner, Stanford](https://pmc.ncbi.nlm.nih.gov/articles/PMC10690456). Compared a vegan and a mixed diet in 22 pairs of identical twins. *Good to know: leads [a Stanford programme](https://med.stanford.edu/content/sm/nutrition/programs-and-initiatives/plant-based-diet-initiative.html/) paid for by a gift from Beyond Meat.*
+- [Marion Nestle, Food Politics](https://www.foodpolitics.com/author/marion/). A blog that teaches you to ask who paid for the study.
+
+## Places to check a claim
+
+- [The Nutrition Source, Harvard](https://nutritionsource.hsph.harvard.edu/legumes-pulses/). Plain pages about one food at a time. This one is on legumes. *Good to know: [JAMA reported in 2020](https://www.tamus.edu/wp-content/uploads/2020/01/JAMA-Article-1.15.20.pdf) that the school has received money from a walnut industry group.*
+- [Examine](https://examine.com/). Open it before buying any powder or pill. The basics are free, the details are paid, and it sells no supplements.
+- [McGill Office for Science and Society](https://www.mcgill.ca/oss/our-articles). Short, readable pieces on food and health myths.
+- [Davidson Institute](https://davidson.org.il/read-experience/sciencenews/how-dangerous-is-processed-food/) (in Hebrew). Good at saying how sure we are. This link is about ultra-processed food.
+- [Red Pen Reviews](https://www.redpenreviews.org/reviews/good-energy/). Scores popular diet books on how accurate they are.
+
+## Moving as well as eating
+
+- [Brad Schoenfeld, Lehman College](https://www.lehman.cuny.edu/news/2026/Fitness-or-Fad-Brad-Schoenfeld-Explains-it-All.php). Studies how muscles grow. One comforting finding: within broad limits, light and heavy weights build similar muscle.
+- [Stronger by Science, Greg Nuckols](https://www.strongerbyscience.com/?p=61198). Long training articles that show the working. *Good to know: shares staff with MacroFactor, a paid diet app.*
+- [מדברים תזונה וספורט](https://schneidernir.podbean.com) (in Hebrew). Sports nutritionists Nir Schneider and Roni Zeidenbaum, with guests. *Good to know: recent episodes carry discount codes for supplement brands.*
+
+## Cooks to learn from
+
+- [Yotam Ottolenghi](https://ottolenghi.co.uk/recipes/hummus-recipe). Vegetables, pulses and tahini, treated as the main event. This hummus helped with [ours](./hummus.md).
+- [Ori Shavit, Vegans on Top](https://vegansontop.co.il/) (in Hebrew). Free vegan recipes, with a whole shelf of legumes.
+- [השולחן](https://www.hashulchan.co.il/topic/%D7%90%D7%95%D7%9B%D7%9C-%D7%91%D7%A8%D7%99%D7%90/) (in Hebrew). Recipes signed by chefs, with a healthy section. "Healthy" is the magazine's own label.
+- [Nagi Maehashi, RecipeTin Eats](https://www.recipetineats.com/). Everyday cooking that explains each step, with long reader comments worth a look.
+- [Nisha Vora, Rainbow Plant Life](https://rainbowplantlife.com/chickpea-curry/). Careful vegan cooking. This chickpea curry inspired [ours](./chickpea_curry.md).
+- [Nik Sharma](https://niksharmacooks.com/bhindi-masala/). A former molecular biologist who explains why a recipe works.
+- [America's Test Kitchen](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable). They cook a thing many ways and tell you what happened. It's behind 19 of the recipes. *Good to know: many pages are for members.*
+
+## Three good reads to start with
+
+- [Rice and arsenic](https://www.mako.co.il/news-tip12/2026_q4/Article-482366d9cd8e1a1027.htm), Yarden Ovadia, N12 (in Hebrew). What the studies say, and how to cook rice with less of it.
+- [What may be inaccurate in the warnings about processed food](https://davidson.org.il/read-experience/sciencenews/how-dangerous-is-processed-food/), Davidson Institute (in Hebrew). How to read a frightening number.
+- [An interview about *Food Intelligence*](https://undark.org/2025/09/19/interview-food-intelligence/), Undark. What the ultra-processed food trial found, from one of the people who ran it.
+
+For the science behind it all, see the [Nutrition field](../../../observatory/other/nutrition/index.en.md) in the Observatory.
+
+Drafted with AI. The links, jobs and company ties were checked in December 2026, and any of them can change.
 
 ## Lentil and Vegetable Curry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_curry/ -->
@@ -33622,13 +33802,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
-- [America's Test Kitchen: Lentils](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them): which ones hold their shape
 - [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
+- [America's Test Kitchen: Lentils](https://www.americastestkitchen.com/articles/8075-lentils-what-they-are-and-what-to-do-with-them): which ones hold their shape
 
 ## Lentil Soup with Spinach and Turmeric
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_soup/ -->
@@ -33700,13 +33885,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Forward: Lentils in the Bible and the bowl](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): Esau's bad deal
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why lemon
 - [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric): what is known and what isn't
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Forward: Lentils in the Bible and the bowl](https://forward.com/food/334392/lentils-in-the-bible-and-the-bowl): Esau's bad deal
 
 ## Lentil and Spinach Curry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_spinach_curry/ -->
@@ -33782,13 +33972,15 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): spinach against milk
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/): iron from plants
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what it does for iron, and what heat does to it
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Lentil and Vegetable Soup
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_vegetable_soup/ -->
@@ -33861,13 +34053,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Why I love fakes](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): the name, the oil and the vinegar
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [SBS Food: Fakes, a Greek family's lentil soup](https://www.sbs.com.au/food/article/why-i-love-fakes-the-powerhouse-greek-lentil-soup/60zwfg393): the name, and the oil and vinegar at the end
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 - [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 
 ## Mackerel Salad with Quinoa
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mackerel_quinoa_salad/ -->
@@ -33939,12 +34139,14 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): which mackerel is which
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Mackerel with Quinoa and Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mackerel_quinoa_veggies/ -->
@@ -34016,13 +34218,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Great British Chefs: How to cook mackerel](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel): freshness and dry skin
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Great British Chefs: How to cook mackerel](https://www.greatbritishchefs.com/how-to-cook/how-to-cook-mackerel): freshness and dry skin
 
 ## Mackerel with Roasted Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mackerel_roasted_veggies/ -->
@@ -34093,13 +34300,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: Briam](https://www.americastestkitchen.com/articles/3479-briam-is-for-evoo-lovers): the Greek vegetable dish this leans on
+
+### Health and safety
+
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 
 ## Mediterranean Bowl with Hummus
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mediterranean_bowl/ -->
@@ -34171,12 +34386,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): walnuts and rose hips
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): salt
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked grains
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Atlas Obscura: Medieval hummus](https://www.atlasobscura.com/articles/medieval-hummus): walnuts and rose hips
 
 ## Mujaddara (Lentils and Rice with Dark Onions)
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mujaddara/ -->
@@ -34255,15 +34475,23 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Mujadara](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): the name and the 1226 cookbook
-- [Wikipedia: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): the version with meat
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: Mujaddara](https://www.americastestkitchen.com/recipes/8035-rice-and-lentils-with-crispy-onions-mujaddara): lentils first, then rice
+
+### Health and safety
+
 - [Lentils in place of rice, 2018](https://pubmed.ncbi.nlm.nih.gov/29659967/): the blood sugar study
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the salad
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [SBS Food: Mujadara](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): the name and the 1226 cookbook
+- [Wikipedia: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): the version with meat
 
 ## Narcissus Eggs with Leeks and Spinach
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/narcissus_eggs/ -->
@@ -34344,16 +34572,24 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-1. [FDA: egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety). Firm yolks, and 2 hours at most out of the fridge.
-2. [UK government: chilling food](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Leftovers within 2 days.
-3. [NHS: foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/). Well-cooked eggs, pasteurised soft cheese.
-4. [Calcium absorbability from spinach](https://pubmed.ncbi.nlm.nih.gov/3354496/). The spinach and milk comparison.
-5. [Eggs and carotenoid absorption, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4480671). The salad study.
-6. [Hami Sharafi: Nargesi-e Esfenaj](https://hamisharafi.com/free-recipes/nargesi-e-esfenaj). The Persian dish, its name, and cooking off the water.
-7. [Daniel Newman: Andalusian Narjisiyya](https://eatlikeasultan.com/andalusian-narjisiyya/). The medieval relative.
-8. [Oklahoma State University: Green Shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html). Egg timing under a lid.
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Recipes that inspired it
+
+- [Hami Sharafi: Nargesi-e Esfenaj](https://hamisharafi.com/free-recipes/nargesi-e-esfenaj): the Persian dish, its name, and cooking off the water
+- [Oklahoma State University: Green shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): egg timing under a lid
+
+### Health and safety
+
+- [FDA: egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): firm yolks, and 2 hours at most out of the fridge
+- [UK government: chilling food](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers within 2 days
+- [NHS: foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/): well-cooked eggs, pasteurised soft cheese
+- [Calcium absorbability from spinach](https://pubmed.ncbi.nlm.nih.gov/3354496/): the spinach and milk comparison
+- [Eggs and carotenoid absorption, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4480671): the salad study
+
+### Cooking and story
+
+- [Daniel Newman: Andalusian Narjisiyya](https://eatlikeasultan.com/andalusian-narjisiyya/): the medieval relative
 
 ## Overnight Oats
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/overnight_oats/ -->
@@ -34416,11 +34652,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [About Switzerland: Muesli](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): Dr Bircher-Benner and his apples
-- [EFSA: Oat beta-glucan and cholesterol](https://www.efsa.europa.eu/en/efsajournal/pub/1885): how much a day
-- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Health and safety
+
+- [EFSA: Oat beta-glucan and cholesterol](https://www.efsa.europa.eu/en/efsajournal/pub/1885): how much a day
+
+### Cooking and story
+
+- [About Switzerland: Muesli](https://www.aboutswitzerland.eda.admin.ch/en/muesli-the-world-famous-swiss-breakfast-classic): Dr Bircher-Benner and his apples
+- [Öko-Test: Why kiwi makes yogurt bitter](https://www.oekotest.de/essen-trinken/Warum-Ananas-und-Kiwi-den-Joghurt-bitter-machen_15157_1.html) (in German)
 
 ## Quinoa Salad with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/quinoa_salad/ -->
@@ -34492,13 +34733,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): the Incas' name for it
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked grains
 - [Tufts nutrition letter: Combining proteins](https://www.nutritionletter.tufts.edu/?p=1946): why "complete" matters less than you think
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [NPR: Quinoa, a sacred super crop](https://www.npr.org/2007/10/31/15749697/quinoa-a-sacred-super-crop): the Incas' name for it
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
 
 ## Red Lentil Dal with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/red_lentil_dal/ -->
@@ -34573,13 +34819,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [SBS Food: Tadka](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): what it is and when it goes in
-- [Daily Meal: Why red lentils cook faster](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): no skin, split in half
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [SBS Food: Tadka](https://www.sbs.com.au/food/article/tadka-the-simple-indian-cooking-technique-you-should-know/8nucpkdcu): what it is and when it goes in
+- [Daily Meal: Why red lentils cook faster](https://www.thedailymeal.com/1520823/reason-red-lentils-cook-faster): no skin, split in half
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): why sour things wait
 
 ## Roasted Cabbage with Tahini, Sumac, and Fresh Herbs
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/roasted_cabbage/ -->
@@ -34647,12 +34898,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: How to roast cabbage](https://www.americastestkitchen.com/articles/7788-how-to-roast-cabbage): cover, then brown
+
+### Health and safety
+
 - [Cabbage cooked lightly and fully, a trial with twelve people](https://www.cambridge.org/core/product/53A08B58EEEB15554919AD9C467CF974/core-reader): what long cooking does
 - [ScienceAlert on the broccoli study](https://www.sciencealert.com/scientists-found-a-new-healthier-way-to-cook-broccoli): where the resting advice comes from
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Salmon with Quinoa and Broccoli
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/salmon_quinoa/ -->
@@ -34722,12 +34978,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what heat and water do to it
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to rinse quinoa](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-rinse-quinoa0): saponin and its soapy taste
 
 ## Sardine and Vegetable Pasta
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/sardine_vegetable_pasta/ -->
@@ -34802,13 +35063,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Wikipedia: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): the dish from Palermo
-- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
-- [Milk Street: Wholewheat pasta in Calabria](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): strong pasta, strong sauce
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Wikipedia: Pasta con le sarde](https://en.wikipedia.org/wiki/Pasta_con_le_sarde): the dish from Palermo
+- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+- [Milk Street: Wholewheat pasta in Calabria](https://www.177milkstreet.com/stories/in-calabria-whole-wheat-pasta-gets-what-it-deserves): strong pasta, strong sauce
 
 ## Sardines on Whole Grain Toast
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/sardines_toast/ -->
@@ -34876,12 +35142,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Saveur: How the sardine became a Portuguese icon](https://www.saveur.com/sardine-portuguese-national-icon): Nantes, Portugal and two centuries of tins
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): fish lower in mercury
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: How the sardine became a Portuguese icon](https://www.saveur.com/sardine-portuguese-national-icon): Nantes, Portugal and two centuries of tins
 
 ## Shakshuka
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/shakshuka/ -->
@@ -34956,14 +35227,22 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [The Irish Times: Shakshuka](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): the name, and how it travelled
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
 - [America's Test Kitchen: North African-style poached eggs](https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs): sauce over the whites, and the lid
 - [Oklahoma State University: Green shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): egg timing under a lid
+
+### Health and safety
+
 - [FDA: Egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): firm whites and yolks
 - [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Irish Times: Shakshuka](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): the name, and how it travelled
 
 ## Tempeh and Vegetable Stir-Fry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/tempeh_stir_fry/ -->
@@ -35036,13 +35315,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Google Arts & Culture: 400 years of tempeh](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): its first mention, in Java
-- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/): the table with tempeh in it
-- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Google Arts & Culture: 400 years of tempeh](https://artsandculture.google.com/story/400-years-of-tempeh-indonesia-gastronomy-network/ewVxU_e7OUS4_Q): its first mention, in Java
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
 
 ## Tempeh and Vegetable Bowl
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/tempeh_vegetable_bowl/ -->
@@ -35115,12 +35399,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): what heat and water do to it
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): the other leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Food Network: How to cook tempeh](https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-cook-tempeh): simmering and bitterness
 
 ## Tofu Scramble with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/tofu_scramble/ -->
@@ -35193,11 +35482,16 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
-- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): the colour and the egg smell
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Chowhound: Turmeric and black salt](https://www.chowhound.com/1769162/use-turmeric-black-salt-in-vegan-eggs/): the colour and the egg smell
 
 ## Tofu Stir-Fry with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/tofu_stir_fry/ -->
@@ -35272,12 +35566,20 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [Atlanta Journal-Constitution: Just add starch](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): cornstarch in place of pressing
-- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): why you wait before turning
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [Kate Williams, Atlanta Journal-Constitution: Spicy fried tofu](https://www.ajc.com/things-to-do/food-and-recipes/recipe-for-faster-fried-tofu-just-add-starch/IEQJWNILDJCFHDM5Q6X6BH4C34): cornstarch in place of pressing
+
+### Health and safety
+
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): tofu made with calcium sulfate
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [The Kitchn: Crispy tofu without deep-frying](https://www.thekitchn.com/how-to-make-crispy-tofu-without-deepfrying-cooking-lessons-from-the-kitchn-201265): why you wait before turning
 
 ## Tuna Salad with Mixed Greens
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/tuna_salad/ -->
@@ -35348,11 +35650,13 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): light tuna, albacore and servings a week
 - [Canadian Food Inspection Agency: Scombroid poisoning](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid): histamine, and keeping fish cold
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): firm eggs
-
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
 ## Turkey Meatballs with Zucchini Noodles
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/turkey_meatballs_zoodles/ -->
@@ -35425,13 +35729,21 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen: Rescuing turkey meatballs](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): fat, crumbs and chilling
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for minced poultry
 - [USDA: Is pink turkey meat safe?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): why colour is not enough
-- [America's Test Kitchen: Rescuing turkey meatballs](https://www.americastestkitchen.com/articles/305-rescuing-turkey-meatballs): fat, crumbs and chilling
-- [Inspiralized: Watery zucchini noodles](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): keeping them dry
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Inspiralized: Watery zucchini noodles](https://inspiralized.com/how-to-avoid-watery-and-soggy-zucchini-noodles/): keeping them dry
 
 ## Turkey and Sweet Potato Hash
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/turkey_sweet_potato/ -->
@@ -35504,13 +35816,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for minced poultry
 - [USDA: Is pink turkey meat safe?](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/pink-turkey-meat-safe): why colour is not enough
 - [NIH: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): the sweet potato number
-- [Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): the battle-axe
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Merriam-Webster: hash](https://www.merriam-webster.com/dictionary/hash): the battle-axe
 
 ## Turkey and Vegetable Casserole
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/turkey_vegetable_casserole/ -->
@@ -35585,13 +35902,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): poultry, casseroles and leftovers
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): cover first, uncover later
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): heat and water
-- [Merriam-Webster: casserole](https://www.merriam-webster.com/dictionary/casserole): where the word comes from
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): cover first, uncover later
+- [Merriam-Webster: casserole](https://www.merriam-webster.com/dictionary/casserole): where the word comes from
 
 ## Turkey and Vegetable Stir-Fry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/turkey_vegetable_stir_fry/ -->
@@ -35665,13 +35987,18 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): 74°C for all poultry
 - [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): the one-hour rule
-- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
-- [America's Test Kitchen: What is velveting?](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul): why starch protects the meat
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Bring on the Heat](https://www.saveur.com/article/Techniques/Bring-on-the-Heat): Grace Young on crowding the wok
+- [America's Test Kitchen: What is velveting?](https://www.americastestkitchen.com/articles/6803-what-is-velveting-ask-paul): why starch protects the meat
 
 ## Vegetable and Bean Chili
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/vegetable_bean_chili/ -->
@@ -35750,16 +36077,24 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Recipes that inspired it
+
+- [America's Test Kitchen, via AP: Black bean chili](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): plenty of onion and well-fried spices to replace the depth of meat
+
+### Health and safety
+
 - [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food): the soak and the 30-minute boil
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): throwing out the soaking water, slow cookers, canned beans
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): cooling and keeping leftovers
 - [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): iron from plants, and what heat does
 - [Tufts nutrition letter](https://www.nutritionletter.tufts.edu/?p=1946): why you need not combine proteins in one meal
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): tomatoes slow beans down
-- [America's Test Kitchen, via AP](https://www.yahoo.com/news/bean-chili-thats-rich-savory-meat-chili-141743876.html): plenty of onion and well-fried spices to replace the depth of meat
-- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): the chili queens
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): tomatoes slow beans down
+- [UTSA Texan Cultures](https://texancultures.utsa.edu/node/69): the chili queens
 
 ## White Bean and Kale Soup
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/white_bean_kale_soup/ -->
@@ -35831,14 +36166,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [America's Test Kitchen: How to brine beans](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): the salty soak
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): kale, spinach and milk
-- [Visit Tuscany: Ribollita](https://www.visittuscany.com/en/recipes/ribollita/): the famous cousin
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to brine beans](https://www.americastestkitchen.com/articles/7720-how-to-brine-beans): the salty soak
+- [Visit Tuscany: Ribollita](https://www.visittuscany.com/en/recipes/ribollita/): the famous cousin
 
 ## White Bean and Vegetable Stew
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/white_bean_vegetable_stew/ -->
@@ -35913,14 +36253,19 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
 - [Health Canada: Lectins in dry legumes](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html): why not a slow cooker
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
-- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): acid, salt and cooking time
 - [Tufts nutrition letter](https://www.nutritionletter.tufts.edu/?p=1946): protein through the day
-- [Greek Reporter: Fasolada](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/): the national dish
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [Saveur: Good Beans](https://www.saveur.com/article/Techniques/Good-Beans): acid, salt and cooking time
+- [Greek Reporter: Fasolada](https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/): the national dish
 
 ## White Fish with Roasted Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/white_fish_roasted_veggies/ -->
@@ -35991,12 +36336,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [FoodSafety.gov: Safe temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): fish at 63°C, and what the fork should do
-- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): mercury, and who should count servings
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: How to roast any vegetable](https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable): steam, space and browning
 
 ## Whole Grain Pasta with Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/whole_grain_pasta/ -->
@@ -36068,12 +36418,17 @@ Not cooked yet. Notes will go here.
 
 ## Sources
 
-- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
+Drafted with AI, checked against the sources below, not yet cooked by Sean.
+
+### Health and safety
+
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): fibre
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked pasta
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
-Drafted with AI, checked against the sources above, not yet cooked by Sean.
+### Cooking and story
+
+- [America's Test Kitchen: Pasta water](https://www.americastestkitchen.com/articles/7773-how-to-use-cooking-water-to-make-pasta-sauce): what the starch does
 
 ## Storing Food
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/store_food/how_to_store_food/ -->

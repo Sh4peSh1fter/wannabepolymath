@@ -293,6 +293,7 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 - [Greek Salad with Feta and Olives](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/greek_salad/)
 - [Grilled Chicken with Vegetables](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/grilled_chicken/)
 - [Hummus from Scratch](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/hummus/)
+- [Where the Ideas Come From](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/inspiration/)
 - [Lentil and Vegetable Curry](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_curry/)
 - [Lentil Soup with Spinach and Turmeric](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_soup/)
 - [Lentil and Spinach Curry](https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_spinach_curry/)
