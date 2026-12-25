@@ -45,12 +45,6 @@ This section contains all furniture projects currently in the incubator.
 
     A practical guide to building a bench for shoe storage.
 
--   [**Smart Robotic Arm**](./smart_robotic_arm.en.md)
-
-    ---
-
-    Developing a smart robotic arm for home automation tasks.
-
 -   [**Wall Storage**](./wall_storage.en.md)
 
     ---

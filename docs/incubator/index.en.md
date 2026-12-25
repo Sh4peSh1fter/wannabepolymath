@@ -30,9 +30,14 @@ The `projects` are grouped into different `themes`.
 
     Exploring electronics, home automation, and other tech-based DIY projects.
 
-    - [Anti-pigeon](./tech/anti-pigeon.en.md)
-    - [Flying Dog](./tech/flying_dog.en.md)
+    - [LED Hourglass](./tech/led_hourglass.en.md)
+    - [CS:GO Prop](./tech/csgo_prop.en.md)
     - [Smart Home Automation](./tech/smart-home-automation.en.md)
+    - [Anti-pigeon](./tech/anti-pigeon.en.md)
+    - [Smart Robotic Arm](./tech/smart_robotic_arm.en.md)
+    - [Ultrasonic Radar](./tech/ultrasonic_radar.en.md)
+    - [Wi-Fi People Detection](./tech/wifi_people_detection.en.md)
+    - [All 26 projects](./tech/index.en.md)
 
 -   [**Furniture**](./furniture/index.en.md)
 

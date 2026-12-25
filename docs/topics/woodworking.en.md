@@ -121,7 +121,7 @@ A hallway has room for a bench of 120 cm instead of 100 cm. Which parts change?
 
     A hanging lantern for the smart home.
 
--   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/furniture/smart_robotic_arm.en.md)
+-   [![](../assets/sketches/hello.svg#only-light){ .sk-blank loading=lazy }![](../assets/sketches/hello_dark.svg#only-dark){ .sk-blank loading=lazy }**Smart Robotic Arm**](../incubator/tech/smart_robotic_arm.en.md)
 
     A robotic arm, still being explored.
 

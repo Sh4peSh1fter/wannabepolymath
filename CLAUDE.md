@@ -67,6 +67,10 @@ The front pages (`index.en.md`, `index.he.md`) and topic pages use the `sk-` blo
 
 The Hebrew side has its own `nav:` (under the `he` locale of the `i18n` plugin) that lists only pages with a `.he.md` file. Add a page there when its Hebrew version exists.
 
+### The Incubator Tech projects
+
+`docs/incubator/tech/` holds the electronics and smart-home projects from the owner's project sheet, one page per project. Copy `_template.md` (not published) for a new one, and keep its three rules: the idea stays word for word at the top, every part and feature says whether it came from the sheet or was added, and nothing is called built or tested before it was. Then add the page to `nav:` under its group, link its name in `tech/index.en.md` (which lists all 26, with or without a page) and in `incubator/index.en.md`, and add its sources to `tech/sources.en.md`.
+
 ### The Academy content-type pattern
 
 The Academy is organized by **content type**, following the **[Diátaxis](https://diataxis.fr/)** framework — each type serves a distinct reader need (learning / doing / understanding) and must stay out of the others' way (blurring the modes is the #1 failure mode). The *reference* quadrant of Diátaxis lives in the Observatory, not the Academy. Six top-level types, one folder each under `docs/academy/`:

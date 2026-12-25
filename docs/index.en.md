@@ -40,6 +40,7 @@ The goal is simple - I want to be a polymath, I want to document things I learn 
 <div id="wander-pages" hidden markdown>
 
 - [Shoe Bench](./incubator/furniture/shoe_bench.en.md)
+- [LED Hourglass](./incubator/tech/led_hourglass.en.md)
 - [Astronomy](./observatory/natural_sciences/astronomy/index.en.md)
 - [Rambam](./hall_of_fame/polymaths/rambam.en.md)
 - [Sourdough](./incubator/other/sourdough_starter.en.md)
