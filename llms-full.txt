@@ -31821,6 +31821,9 @@ Everyday recipes with beans, fish, chicken, grains and plenty of vegetables. Eac
 - [Black Bean and Vegetable Soup](./black_bean_vegetable_soup.md)
 - [Baked Fish with Vegetables](./baked_fish_vegetables.md)
 - [Narcissus Eggs with Leeks and Spinach](./narcissus_eggs.en.md)
+- [Shakshuka](./shakshuka.md)
+- [Hummus from Scratch](./hummus.md)
+- [Mujaddara (Lentils and Rice with Dark Onions)](./mujaddara.md)
 
 ## Baked Chicken with Root Vegetables
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/baked_chicken_root_veggies/ -->
@@ -33465,6 +33468,86 @@ Not cooked yet. Notes will go here.
 
 Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
+## Hummus from Scratch
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/hummus/ -->
+
+# Hummus from Scratch
+
+*Hummus* is [the Arabic word for chickpeas](https://newlinesmag.com/essays/the-true-origins-of-hummus/). Who first mashed them with tahini is a long argument. What is on paper: [a Syrian cookbook from the 13th century has a recipe with chickpeas, tahini and lemon](https://newlinesmag.com/essays/the-true-origins-of-hummus/). This one is a pot of soft chickpeas, a food processor and some patience. Use it on bread, with vegetables, or in the [Mediterranean bowl](./mediterranean_bowl.md).
+
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 8 as a dip (about 900 g), or 4 as a meal | 25 minutes | About 2 hours, plus a night of soaking | 2 days in the fridge | Not cooked yet |
+
+**Contains:** sesame (tahini).
+
+## What you need
+
+- 250 g (1¼ cups) dried chickpeas, small ones if you can find them
+- 1¼ teaspoons baking soda, in two parts (not baking powder)
+- 45 g (3 tablespoons) lemon juice, from about 1 large lemon
+- 2 garlic cloves, crushed
+- 6 g (1 teaspoon) fine salt
+- 150 g (about ⅔ cup) raw tahini, stirred well in the jar
+- ½ teaspoon ground cumin
+- 3 ice cubes (about 60 g)
+- To serve: 27 g (2 tablespoons) olive oil, and paprika or chopped parsley if you like
+
+A 4-litre pot, a sieve, and a food processor that holds about 2 litres.
+
+## How to make it
+
+1. **Soak.** The night before, cover the chickpeas with 1.5 litres of cold water and stir in ¾ teaspoon of the baking soda. Leave 8 to 12 hours, in the fridge if it's hot. Pour the water away and rinse well.
+2. **Boil for at least 30 minutes.** Put the chickpeas in the pot with 2 litres of fresh water and the other ½ teaspoon of baking soda. Bring to a boil. It foams up fast, so stay close and skim. Keep it bubbling for 30 minutes. Raw chickpeas carry lectins, natural proteins that can make you sick, and [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf).
+3. **Go past done.** Try one now. It should turn to paste between two fingers with hardly any push. If not, keep simmering, up to 40 minutes more. Old chickpeas take longest. Top up with boiling water if they start to show. Skim off any skins that float up.
+4. **Calm the garlic.** While they cook, stir the garlic, lemon juice and salt together in a cup and leave for at least 10 minutes.
+5. **Drain, and keep a cup of the cooking water.** Let the chickpeas cool for 10 to 15 minutes, until warm and no longer steaming. A sealed machine full of steaming food can spit.
+6. **Blend the chickpeas alone** for 1 to 2 minutes, scraping down the sides, until you have a thick, stiff paste.
+7. **Add the rest.** Put in the garlic and lemon mix, the tahini, the cumin and the ice. Blend for 3 to 5 minutes. Add cooled cooking water a tablespoon at a time, about 4 tablespoons in all, until it is a little looser than you'd like to serve it. It thickens as it stands.
+8. **Rest it for 30 minutes**, covered, then taste. It may want more lemon or a pinch of salt.
+9. **Serve** in a shallow bowl. Make a hollow with the back of a spoon, and pour in the olive oil.
+10. **Chill what's left** within two hours, [and eat it within 48](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Take out what you need with a clean spoon, and leave the rest cold.
+
+## Why it works
+
+**Baking soda softens the skins.** It makes the water alkaline, the opposite of sour. [America's Test Kitchen timed three pots of beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): about 45 minutes with baking soda, an hour in plain water, and an hour and 45 minutes in sour water. Too much tastes of soap, so measure it. And keep the lemon for the end.
+
+**Lemon takes the edge off garlic.** Raw garlic gets its bite from an enzyme that starts working when you crush it. [Sitting in lemon juice and salt stops much of that](https://www.americastestkitchen.com/articles/1958-hummus-elevated).
+
+**Do you have to peel them?** No. [The baking soda helps the skins break down](https://www.americastestkitchen.com/articles/1958-hummus-elevated), and you skim off the ones that float.
+
+## Make it yours
+
+- **No time to soak?** Use 2 cans (400 g each) of chickpeas, drained and rinsed. Simmer them for 20 minutes in 1 litre of water with ½ teaspoon of baking soda, skim off loose skins, and go on from step 4. Start with ½ teaspoon of salt, since cans are often salted, and 2 tablespoons of cooking water in step 7.
+- **As a meal for 4:** give each person a double portion with a hard-boiled egg, chopped tomato and cucumber, and a wholemeal pita. That adds egg and gluten, and maybe soy or milk, so check the pita label.
+- **Hot on top:** stir ½ teaspoon of pure hot chilli flakes into the olive oil before you pour it.
+
+## What's in a portion
+
+One of 8 portions, about 110 g, with the oil on top and all the salt counted. Bread is extra:
+
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 260 kcal | 10 g | 24 g, fibre included | 6 g | 15 g | 320 mg (0.8 g salt) |
+
+Added up from USDA figures for each ingredient, using dried chickpeas. Paprika and herbs are left out, and so is the little baking soda that stays in the chickpeas, which adds some sodium.
+
+## From my kitchen
+
+Not cooked yet. Notes will go here.
+
+## Sources
+
+- [New Lines Magazine: The true origins of hummus](https://newlinesmag.com/essays/the-true-origins-of-hummus/): the old Syrian cookbook
+- [Yotam Ottolenghi: Hummus](https://ottolenghi.co.uk/recipes/hummus-recipe): baking soda in the soak and in the pot, ice in the machine
+- [Food52: Ottolenghi and Tamimi's basic hummus](https://food52.com/blog/7305-yotam-ottolenghi-sami-tamimi-s-basic-hummus): the half hour of rest
+- [America's Test Kitchen: Baking soda and beans](https://www.americastestkitchen.com/articles/1745-can-baking-soda-make-beans-cook-faster): the three pots
+- [America's Test Kitchen: Hummus, elevated](https://www.americastestkitchen.com/articles/1958-hummus-elevated): garlic in lemon, and the skins
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
+
 ## Lentil and Vegetable Curry
 <!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/lentil_curry/ -->
 
@@ -34042,7 +34125,7 @@ A salad you can eat with a spoon, and hardly any cooking: boiling water over bul
 - 20 g parsley or mint (a small bunch), chopped
 - 40 g (3 tablespoons) olive oil
 - ½ teaspoon black pepper
-- 300 g hummus, bought or your own
+- 300 g hummus, bought or [your own](./hummus.md)
 - 80 g olives, pitted
 - 150 g feta
 
@@ -34092,6 +34175,93 @@ Not cooked yet. Notes will go here.
 - [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet): salt
 - [Food Standards Australia New Zealand: Bacillus cereus](https://www.foodstandards.gov.au/consumer/safety/foodborne-illness/bacillus-cereus): cooling cooked grains
 - [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
+
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
+
+## Mujaddara (Lentils and Rice with Dark Onions)
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/mujaddara/ -->
+
+# Mujaddara (Lentils and Rice with Dark Onions)
+
+Lentils, rice, and far more onion than seems reasonable. The name means ["pockmarked" in Arabic](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food), because of the lentils dotted through the rice. It is old, too: [an Iraqi cookbook from 1226](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food) has a recipe, though [that one had meat in it](https://en.wikipedia.org/wiki/Mujaddara). The other lentil pages here are soups and curries. This one you eat with a fork.
+
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 1 hour | About 1 hour 30 minutes, plus 5 hours of soaking | 1 day in the fridge | Not cooked yet |
+
+**Contains:** none of the common ones. If gluten matters to you, check the lentil bag, since stray wheat grains can get in.
+
+## What you need
+
+- 200 g (1 cup) green or small brown lentils, not red
+- 200 g (1 cup) white basmati or other long-grain rice
+- 800 g onions (4 large)
+- 60 g (4½ tablespoons) olive oil
+- 6 g (1 teaspoon) fine salt, in two halves
+- 2 teaspoons ground cumin
+- ½ teaspoon black pepper
+- 450 ml boiling water
+
+For the salad:
+
+- 300 g tomatoes (3 medium), diced small
+- 200 g cucumber (2 small), diced small
+- 20 g (a small bunch) parsley, chopped
+- 30 g (2 tablespoons) lemon juice
+
+A wide 30 cm frying pan, a heavy 3-litre pot with a tight lid, and a sieve.
+
+## How to make it
+
+1. **Soak the lentils.** Pick out little stones and stray grains, rinse, and cover with 1 litre of cold water for 5 hours or overnight, in the fridge if it's hot. Raw lentils carry lectins, natural proteins that can make you sick. [Germany's food safety institute recommends soaking dried pulses at least 5 hours, then boiling them 30 minutes in fresh water](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf). Here the 30 minutes come in two halves, one alone and one with the rice.
+2. **Start the onions.** Peel, halve and slice them about 5 mm thick. Warm the oil in the wide pan over medium-high heat and add the onions with half the salt. The pan will look too full, but they shrink.
+3. **Take them dark.** Cook for 35 to 45 minutes, stirring every few minutes, more often near the end. They go limp, then golden, then deep brown with crisp edges. If they stick or darken in patches, turn the heat down and add a spoonful of water. Stop before black, which is bitter.
+4. **Boil the lentils for 15 minutes** while the onions cook. Drain and rinse them, put them in the pot with 1.5 litres of fresh water, and count from when it bubbles. Drain, and tip them into a bowl. Some kinds will be soft already. That's fine, just stir them gently from here.
+5. **Rinse the rice** in the sieve until the water runs almost clear. Leave it in a bowl of cold water until you need it, then drain well.
+6. **Put it together.** Lift half the onions onto a plate for the top. Scrape the other half, with all the oil, into the pot. Add the cumin and pepper and stir over medium heat for 30 seconds. Stir in the rice, lentils, the rest of the salt and the 450 ml of boiling water.
+7. **Bubble gently for 15 minutes.** Bring to a full boil, put the lid on, and turn the heat to low, so that you still hear it bubbling. Taste: lentils and rice should both be soft. If not, add 50 ml of boiling water and give it 5 minutes more.
+8. **Rest it for 10 minutes** off the heat with the lid on, then loosen with a fork.
+9. **Make the salad** while it rests: tomatoes, cucumber, parsley and lemon. Taste before you salt it.
+10. **Serve** with the saved onions on top and the salad beside it.
+11. **Cool leftovers fast.** Rice goes in the fridge [quickly, ideally within an hour, and is eaten within 24. Reheat it only once](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice), until steaming all through. Spread it in a shallow box, and keep the salad apart.
+
+## Why it works
+
+**The onions are the sauce.** There is no stock here. The brown onions and their oil do that job, so half of them go in with the rice.
+
+**Lentils get a head start.** They need longer than rice. [America's Test Kitchen cooks them first](https://www.americastestkitchen.com/recipes/8035-rice-and-lentils-with-crispy-onions-mujaddara) too, so that both are ready together.
+
+**Lentils soften the sugar rise.** In [a study of 24 healthy adults](https://pubmed.ncbi.nlm.nih.gov/29659967/), people ate white rice, or a version where lentils replaced half the carbohydrate. With lentils, the rise in blood sugar was about 20% smaller, though for one of the three kinds the result was less certain. That was one meal, in young and healthy people.
+
+## Make it yours
+
+- **Brown rice:** use 200 g and 550 ml of boiling water. Leave the lentils out in step 6. Cook the rice 25 minutes with the lid on, then stir in the lentils and cook 15 minutes more.
+- **Bulgur instead of rice:** use 200 g of coarse bulgur. Boil the lentils 20 minutes in step 4, then 12 minutes with the bulgur and 400 ml of boiling water. That adds gluten.
+- **With yogurt:** 50 g of plain yogurt a person adds about 30 kcal and 2 g of protein, and milk to the allergens.
+
+## What's in a portion
+
+One of 4 portions, salad included, with all the oil and salt counted:
+
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 600 kcal | 19 g | 96 g, fibre included | 11 g | 17 g | 600 mg (1.6 g salt) |
+
+Added up from USDA figures for each ingredient, using dry lentils and dry rice. Pepper is left out. There are also between 5 and 6 mg of iron, [in a form the body finds harder to take up](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). [Vitamin C helps](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/), and the salad has some.
+
+## From my kitchen
+
+Not cooked yet. Notes will go here.
+
+## Sources
+
+- [SBS Food: Mujadara](https://www.sbs.com.au/food/article/2021/09/30/three-ingredient-middle-eastern-specialty-pure-comfort-food): the name and the 1226 cookbook
+- [Wikipedia: Mujaddara](https://en.wikipedia.org/wiki/Mujaddara): the version with meat
+- [America's Test Kitchen: Mujaddara](https://www.americastestkitchen.com/recipes/8035-rice-and-lentils-with-crispy-onions-mujaddara): lentils first, then rice
+- [Lentils in place of rice, 2018](https://pubmed.ncbi.nlm.nih.gov/29659967/): the blood sugar study
+- [German Federal Institute for Risk Assessment: Lectins in plant-based foods](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Stellungnahmen_englisch/lectins-in-plant-based-foods-is-there-a-health-risk.pdf): soak, change the water, boil 30 minutes
+- [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice): cooling and keeping rice
+- [NIH: Iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) and [NIH: Vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/): why the salad
 
 Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
@@ -34710,6 +34880,88 @@ Not cooked yet. Notes will go here.
 - [NIH: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/): sardines with their bones
 - [NIH: Omega-3 fats](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/): which foods have them
 - [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish): fish lower in mercury
+
+Drafted with AI, checked against the sources above, not yet cooked by Sean.
+
+## Shakshuka
+<!-- https://Sh4peSh1fter.github.io/wannabepolymath/other_corners/make_food/healthy/shakshuka/ -->
+
+# Shakshuka
+
+Red sauce, eggs, one pan in the middle of the table. The name roughly means ["all mixed up"](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350), and so is its history. It comes from North Africa, where Tunisians and Libyans both claim it. Jews from Libya and Tunisia brought it to Israel in the 1950s and 60s, and it became a regular on menus there only in the 1990s. The green cousin, with leeks and spinach, is on [the Narcissus Eggs page](./narcissus_eggs.md).
+
+| Serves | Hands-on | Total | Keeps | Cooked by Sean |
+|---|---|---|---|---|
+| 4 | 30 minutes | About 50 minutes | Sauce 2 days in the fridge, or freeze it. Eggs are best fresh | Not cooked yet |
+
+**Contains:** egg, gluten (bread). Check the bread label for sesame, soy and milk.
+
+## What you need
+
+- 40 g (3 tablespoons) olive oil
+- 200 g onion (1 large), diced
+- 300 g red peppers (2 medium), in 1 cm strips
+- 4.5 g (¾ teaspoon) fine salt
+- 4 garlic cloves, sliced
+- 33 g (2 tablespoons) tomato paste
+- 1 teaspoon ground cumin
+- 2 teaspoons sweet paprika
+- ¼ teaspoon cayenne or other pure hot chilli powder, or none
+- 800 g (2 cans) chopped tomatoes
+- 8 eggs
+- Optional: a handful of chopped parsley or coriander
+- 160 g wholewheat bread (4 slices)
+
+A deep 30 cm frying pan with a lid, and a small bowl for the eggs.
+
+## How to make it
+
+1. **Soften the vegetables.** Warm the oil over medium heat. Cook the onion, peppers and salt for 12 to 15 minutes, stirring now and then, until the peppers are floppy and the onion is golden at the edges.
+2. **Wake up the spices.** Stir in the garlic for 1 minute. Add the tomato paste, cumin, paprika and cayenne, and stir for 1 minute more, until the paste turns a darker red.
+3. **Cook the sauce down.** Add the tomatoes and squash any big lumps. Bubble gently for 12 to 15 minutes with the lid off, stirring now and then. It's ready when a spoon dragged across the pan leaves a path that closes slowly. Taste, and add a pinch of salt if it needs one.
+4. **Add the eggs off the heat**, so the first one doesn't get a head start. Make eight hollows with the back of a spoon. Crack each egg into the small bowl, then slide it into a hollow. A bit of shell is easier to fish out of a bowl.
+5. **Spoon some sauce over the whites**, and leave the yolks showing.
+6. **Cover and cook.** Put the pan back on low heat with the lid on, and wash your hands and the bowl. Give the eggs [6 to 10 minutes](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html), until the whites are solid and the yolks feel firm when you press them. Many people stop at runny, but [US advice is to cook the white and the yolk until firm](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety), because eggs can carry salmonella. If anyone at the table is pregnant, very young, old or ill, go for firm.
+7. **Finish** with the herbs, and put the pan on the table with the bread.
+8. **Leftovers:** put them in the fridge within two hours, [eat within 48](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely), and reheat until steaming all through. If you know you'll have extra, set some sauce aside before the eggs go in. The sauce freezes well.
+
+## Why it works
+
+**The white needs more help than the yolk.** The eggs cook mostly from below, so the top of the white is the last part to set. [America's Test Kitchen spoons sauce over the whites and puts a lid on](https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs), so heat comes from above as well.
+
+**A thick sauce holds a hollow.** If it is watery, the eggs slide into each other and the whites spread out thin. Those minutes with the lid off are doing real work.
+
+**Tomatoes like oil.** The red in tomatoes is called lycopene. In a small study, people ate a plate of cooked tomatoes a day for five days. [With olive oil in the pan, the main form of it in their blood rose by 82%. Without oil, it hardly changed](https://pubmed.ncbi.nlm.nih.gov/15927929/). What that does for your health is still an open question.
+
+## Make it yours
+
+- **Feta:** crumble 100 g over the pan at the end. It adds about 65 kcal and 4 g of protein a portion, and 0.7 g of salt, so use only ¼ teaspoon of salt in step 1. It also adds milk. For someone pregnant, check that it's pasteurised.
+- **More filling:** add 1 can (400 g) of chickpeas, drained and rinsed, with the tomatoes. That's about 100 kcal and 5 g of protein more a portion. Use a deeper pan if yours is close to full.
+- **Summer version:** 900 g of ripe tomatoes, chopped, in place of the cans. Give them 5 to 10 minutes more to cook down.
+- **For two:** halve everything and use a 24 cm pan. The sauce thickens a little sooner.
+
+## What's in a portion
+
+Two eggs, a quarter of the sauce and one slice of bread, with all the oil and salt counted:
+
+| Energy | Protein | Carbohydrate | Fibre | Fat | Sodium |
+|---|---|---|---|---|---|
+| 420 kcal | 21 g | 38 g, fibre included | 10 g | 22 g | 1000 mg (2.6 g salt) |
+
+Added up from USDA figures for each ingredient. Cayenne and herbs are left out. Canned tomatoes and bread differ a lot in salt, so check the labels if you're watching it.
+
+## From my kitchen
+
+Not cooked yet. Notes will go here.
+
+## Sources
+
+- [The Irish Times: Shakshuka](https://www.irishtimes.com/life-and-style/food-and-drink/shakshuka-all-mixed-up-over-a-brilliant-breakfast-1.4526350): the name, and how it travelled
+- [America's Test Kitchen: North African-style poached eggs](https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs): sauce over the whites, and the lid
+- [Oklahoma State University: Green shakshuka](https://extension.okstate.edu/programs/oklahoma-gardening/recipes/green-shakshuka.html): egg timing under a lid
+- [FDA: Egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): firm whites and yolks
+- [Tomatoes, olive oil and lycopene, 2005](https://pubmed.ncbi.nlm.nih.gov/15927929/): a small study of 23 people
+- [UK government: Chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely): leftovers
 
 Drafted with AI, checked against the sources above, not yet cooked by Sean.
 
