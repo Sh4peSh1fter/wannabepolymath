@@ -69,7 +69,7 @@ The Hebrew side has its own `nav:` (under the `he` locale of the `i18n` plugin) 
 
 ### The Incubator Tech projects
 
-`docs/incubator/tech/` holds the electronics and smart-home projects from the owner's project sheet, one page per project. Copy `_template.md` (not published) for a new one, and keep its three rules: the idea stays word for word at the top, every part and feature says whether it came from the sheet or was added, and nothing is called built or tested before it was. Then add the page to `nav:` under its group, link its name in `tech/index.en.md` (which lists all 26, with or without a page) and in `incubator/index.en.md`, and add its sources to `tech/sources.en.md`.
+`docs/incubator/tech/` holds the electronics and smart-home projects from the owner's project sheet, one page per project. Copy `_template.md` (not published) for a new one, and keep its three rules: the idea stays word for word at the top, every part and feature says whether it came from the sheet or was added, and nothing is called built or tested before it was. Then add the page to `nav:` under its group, link its name in `tech/index.en.md` (which lists all 27, with or without a page; Albert Micro is the one that isn't from the sheet) and in `incubator/index.en.md`, and add its sources to `tech/sources.en.md`.
 
 ### The Academy content-type pattern
 
