@@ -371,6 +371,7 @@ nav:
         - "Smart Home Automation": incubator/tech/smart-home-automation.en.md
         - "Anti-pigeon": incubator/tech/anti-pigeon.en.md
       - Robots:
+        - "Albert Micro": incubator/tech/albert_micro.en.md
         - "Smart Robotic Arm": incubator/tech/smart_robotic_arm.en.md
       - Sensing and Radio:
         - "Ultrasonic Radar": incubator/tech/ultrasonic_radar.en.md

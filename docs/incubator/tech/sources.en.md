@@ -27,6 +27,7 @@ Where the [tech projects](./index.en.md) come from. Everything from the project 
 - [Paul Lagier](https://www.youtube.com/@PaulLagierEN/videos). 3D printing and tidy, minimal electronics.
 - [SkySpin FPV](https://www.youtube.com/@jupiterjs031/videos). Flying small drones with a camera on the front.
 - [GabeFPV](https://www.youtube.com/@gabefpv/videos). For the drone project.
+- [Thinking Things](https://www.youtube.com/@ThinkingThings-q4p) (added). Small walking robots, with the files to build them.
 
 ## Guides and code
 
@@ -35,6 +36,8 @@ Where the [tech projects](./index.en.md) come from. Everything from the project 
 - [Bluetooth Controlled Car](https://projecthub.arduino.cc/samanfern/bluetooth-controlled-car-c71cd0), samanfern. For the car.
 - [Counter Strike C4 Prop](https://www.instructables.com/Counter-Strike-C4-Prop-1/), aidanq, and [a CS:GO prop in Arduino](https://github.com/ArTDsL/CSPROPBOMB), ArTDsL. For the [game prop](./csgo_prop.en.md). The second one is free to reuse under the MIT license.
 - [Animate a Billy Bass Mouth With Any Audio Source](https://www.instructables.com/Animate-a-Billy-Bass-Mouth-With-Any-Audio-Source/), Donald Bell. For the fish.
+- [AlbertMicro](https://github.com/thinking0things/AlbertMicro) (added), Thinking Things. Code and printing files for [Albert Micro](./albert_micro.en.md).
+- [Sesame](https://github.com/dorianborian/sesame-robot) (added), Dorian Todd. A bigger walking robot with full build guides. Free to reuse under the Apache 2.0 license.
 
 ## Videos
 
@@ -47,6 +50,7 @@ Where the [tech projects](./index.en.md) come from. Everything from the project 
 - [My First Robot: Building a Hexapod From Scratch](https://youtu.be/VC1T4whJ0OY), Tazer. Robotic spider.
 - [Rick and Morty "Pass the Butter" Robot](https://youtu.be/vNci1JlskhE), Peanutmoose H. Kitchen robot.
 - [Building Your Own Autonomous Navigation Robot](https://youtu.be/1H47OObKevA), Muhammad Luqman. Kitchen robot, for staying on the countertop.
+- [I Created a Tiny Robot Companion](https://www.youtube.com/watch?v=wfRH5ZKH8sY) (added), Thinking Things. Albert Micro.
 
 ## Try it before you buy it
 
@@ -73,5 +77,6 @@ A 3D printer, a soldering kit, a soldering fume extractor, an adjustable power s
 - [LeRobot SO-101](https://huggingface.co/docs/lerobot/so101). Parts, motors, assembly and calibration for the [robotic arm](./smart_robotic_arm.en.md).
 - [Home Assistant, ways to install](https://www.home-assistant.io/installation/). For the [smart home](./smart-home-automation.en.md).
 - [What Wokwi can simulate](https://docs.wokwi.com/getting-started/supported-hardware). Check here before you choose parts.
+- Espressif, how the [ESP32-C3](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/boot-mode-selection.html) and the [ESP32-S3](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html) start up. Check here before you choose pins, like for [Albert Micro](./albert_micro.en.md).
 
-*Drafted with AI. Links checked on December 25, 2026.*
+*Drafted with AI. Links checked on December 25, 2026, and the Albert Micro ones on December 28.*

@@ -35,9 +35,10 @@ The `projects` are grouped into different `themes`.
     - [Smart Home Automation](./tech/smart-home-automation.en.md)
     - [Anti-pigeon](./tech/anti-pigeon.en.md)
     - [Smart Robotic Arm](./tech/smart_robotic_arm.en.md)
+    - [Albert Micro](./tech/albert_micro.en.md)
     - [Ultrasonic Radar](./tech/ultrasonic_radar.en.md)
     - [Wi-Fi People Detection](./tech/wifi_people_detection.en.md)
-    - [All 26 projects](./tech/index.en.md)
+    - [All 27 projects](./tech/index.en.md)
 
 -   [**Furniture**](./furniture/index.en.md)
 

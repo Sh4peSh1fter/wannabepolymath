@@ -1,6 +1,6 @@
 ---
 title: Tech Projects
-description: "Electronics and smart things I want to build: 26 projects, from a weekend hourglass to a robot arm that learns."
+description: "Electronics and smart things I want to build: 27 projects, from a weekend hourglass to a robot arm that learns."
 ---
 
 # Tech projects
@@ -38,6 +38,7 @@ The people, guides, videos and tools behind all of them are in [Sources and tool
 | Project | As first written | Level | State |
 | --- | --- | --- | --- |
 | Bluetooth car | bluetooth controlled car | 2 | Idea |
+| [Albert Micro](./albert_micro.en.md) | tiny robot companion | 2 | Started |
 | [Robotic arm](./smart_robotic_arm.en.md) | robotic arm (lerobot so101) | 3 | Started |
 | Drone | drone | 3 | Idea |
 | Robotic snake | robotic snake | 3 | Idea |
