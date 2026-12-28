@@ -20612,19 +20612,23 @@ It's designed by [Thinking Things](https://www.youtube.com/@ThinkingThings-q4p),
 
 ## Which board?
 
-Start here, because the guide says two different things. The video uses an **ESP32-C3**, picked because it's tiny. The files page says **ESP32-S3**. The legs are on pins 0, 1, 2 and 3, and that suits only one of them:
+Mine is an **ESP32-S3**, the board the files page names. The video uses an **ESP32-C3**, picked because it's tiny. The guide puts the legs on pins 0, 1, 2 and 3, and that suits only the C3:
 
-| | ESP32-C3 | ESP32-S3 |
+| | ESP32-C3, in the video | ESP32-S3, mine |
 | --- | --- | --- |
-| Legs on pins 0 to 3 | Fine, and what the video built | Pin 0 is a problem |
+| Legs on pins 0 to 3 | Fine as they are | Pin 0 is a problem |
 | Why | [The servo library](https://github.com/madhephaestus/ESP32Servo/blob/master/src/ESP32PWM.h) allows all four | The library refuses pin 0, so the front left leg never moves |
 | When it starts up | [Pin 9 must not be held low](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/boot-mode-selection.html). The screen is on it | [Pin 0 must not be held low](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html), or the board waits for new code instead of starting |
 
-With a C3, follow the guide as it is. With an S3, move the front left leg to a free pin, like 4, and change one line in the code:
+So on the S3 the front left leg moves to pin 4, and one line in the code changes with it:
 
 ```cpp
 const int SERVO_PINS[NUM_SERVOS] = {4, 1, 2, 3};
 ```
+
+The other three legs and the screen stay where the guide puts them. With a C3, change nothing.
+
+One more thing to check: the body was drawn around the tiny C3. Some S3 boards are much longer, so measure yours against the 3D model before printing.
 
 ## How it works
 
@@ -20643,7 +20647,7 @@ The eyes come from a library called [RoboEyes](https://github.com/FluxGarage/Rob
 
 | Part | How many | What it does | From |
 | --- | --- | --- | --- |
-| ESP32-C3 board | 1 | The brain, with Wi-Fi and Bluetooth | Video |
+| ESP32-S3 board | 1 | The brain, with Wi-Fi and Bluetooth. The video has an ESP32-C3 here | Guide |
 | SG90 micro servo | 4 | One for each leg | Guide |
 | SH1106 screen, 128×64, I2C | 1 | The face. The SSD1306 looks the same but needs a different library | Guide |
 | Small USB-C power bank | 1 | Its battery and charging board power the robot | Video |
@@ -20658,7 +20662,7 @@ The eyes come from a library called [RoboEyes](https://github.com/FluxGarage/Rob
 | Screen SDA | Pin 8 |
 | Screen SCL | Pin 9 |
 | Screen VCC and GND | 3V3 and GND |
-| Front left leg, signal | Pin 0 (or 4 on an S3) |
+| Front left leg, signal | Pin 4 (the guide says 0, for a C3) |
 | Front right leg, signal | Pin 1 |
 | Back left leg, signal | Pin 2 |
 | Back right leg, signal | Pin 3 |
@@ -20673,14 +20677,15 @@ The eyes come from a library called [RoboEyes](https://github.com/FluxGarage/Rob
 ## Build it
 
 1. **Get the eyes working.** Only the board and the screen. It's the smallest version that already has a personality.
-2. **Set up Arduino.** Install the ESP32 boards and the five libraries from [the guide](https://github.com/thinking0things/AlbertMicro#software-setup). Turn on **USB CDC On Boot** in the Tools menu, or the code [won't compile](https://github.com/espressif/arduino-esp32/issues/9172). If Arduino says the sketch is too big, choose **Huge APP** under Partition Scheme.
+2. **Set up Arduino.** Install the ESP32 boards and the five libraries from [the guide](https://github.com/thinking0things/AlbertMicro#software-setup). Choose your S3 board, and put the front left leg on pin 4 in the code (above). Turn on **USB CDC On Boot** in the Tools menu, or the code [won't compile](https://github.com/espressif/arduino-esp32/issues/9172). If Arduino says the sketch is too big, choose **Huge APP** under Partition Scheme.
+    - Some S3 boards have [two USB ports](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html). With that setting on, the robot talks through the one marked USB, not the one marked UART.
 3. **Add one leg, then four, still on the table.** Send `UP` from the Serial Monitor. Every motor turns to the middle. Put the legs on now, pointing straight down, and they'll all agree on what "standing" means.
 4. **Print and assemble.** The video says it clicks together, with no screws in the main body.
 5. **Send `WALK`.** If it goes backwards or sideways, swap two leg plugs.
 6. **Talk to it by phone.** Any Bluetooth serial app works, like nRF Connect. The robot calls itself `AlbertMini`, so don't look for Albert Micro.
 7. **Fix the clock and the weather** (below), and only then add the battery and close the shell.
 
-No parts yet? [Wokwi](https://docs.wokwi.com/guides/esp32) can simulate a C3, servos and Wi-Fi. It has no Bluetooth, and [its parts list](https://docs.wokwi.com/getting-started/supported-hardware) has the SSD1306 screen but not the SH1106.
+No parts yet? [Wokwi](https://docs.wokwi.com/guides/esp32) can simulate an S3, servos and Wi-Fi. It has no Bluetooth, and [its parts list](https://docs.wokwi.com/getting-started/supported-hardware) has the SSD1306 screen but not the SH1106.
 
 ### Moving it from Rome to Israel
 
@@ -20745,7 +20750,7 @@ Ideas added:
 ## Careful with
 
 - **The battery.** This is the risky part. The video opens a power bank and swaps its battery for a thinner one. [Adafruit's guide](https://learn.adafruit.com/li-ion-and-lipoly-batteries) says never to puncture or take apart a battery, and not to charge one faster than about 1C: a 400 mAh battery shouldn't get more than 400 mA. A power bank's board can push more than that, so check it first. The safer way is a LiPo with its own protection board and a charger made for its size.
-- **Two power sources.** Espressif says of [its own C3 board](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html) that you should power it by USB or by the 5 V pin, never both. Unplug the battery before you connect the computer.
+- **Two power sources.** Espressif says of [its own S3 board](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html) that you should power it by USB or by the 5 V pin, never both. Unplug the battery before you connect the computer.
 - **Hungry motors.** If the board restarts when the legs move, the voltage is dropping. Give the servos their own 5 V.
 - **Passwords in the code.** The Wi-Fi password and the keys for weather and YouTube sit in the file. Don't upload that file to GitHub.
 - **Who made it.** The video says to copy and remix it, but the files have no license. So I link to them here instead of copying them.
@@ -20756,11 +20761,11 @@ Ideas added:
 
 **To build from, added:** [ESP32Servo](https://github.com/madhephaestus/ESP32Servo), [RoboEyes](https://github.com/FluxGarage/RoboEyes) (GPL-3.0), [Sesame](https://github.com/dorianborian/sesame-robot) (Apache 2.0).
 
-**To check, added:** Espressif on starting up the [C3](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/boot-mode-selection.html) and the [S3](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html), [Adafruit on LiPo batteries](https://learn.adafruit.com/li-ion-and-lipoly-batteries), [time zones for small boards](https://github.com/nayarsystems/posix_tz_db).
+**To check, added:** Espressif on starting up the [S3](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html) and the [C3](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/boot-mode-selection.html), [Adafruit on LiPo batteries](https://learn.adafruit.com/li-ion-and-lipoly-batteries), [time zones for small boards](https://github.com/nayarsystems/posix_tz_db).
 
 ## Build log
 
-Started. What's already done goes here.
+Started, with an ESP32-S3. What's already done goes here.
 
 *Drafted with AI from the video's transcript, the robot's code and the sources above. The code was read, not run. Links checked on December 28, 2026.*
 
