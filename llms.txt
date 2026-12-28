@@ -157,6 +157,7 @@ Wannabe Polymath is a personal knowledge base documenting one learner's journey 
 - [Sourdough](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/other/sourdough_starter/)
 - [Workout Plan](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/other/workout_plan/)
 - [Overview](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/)
+- [Albert Micro](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/albert_micro/)
 - [Anti-pigeon](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/anti-pigeon/)
 - [CS:GO Prop](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/csgo_prop/)
 - [LED Hourglass](https://Sh4peSh1fter.github.io/wannabepolymath/incubator/tech/led_hourglass/)
